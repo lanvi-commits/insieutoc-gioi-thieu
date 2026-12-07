@@ -41,6 +41,8 @@ Kiểm 07/12/2026: chiều cao desktop 1366px = 7.274px, bằng trang thật; mo
 - 07/12/2026: **Dịch vụ của chúng tôi** = thẻ ảnh như bản trang chủ (18 thẻ, nút Chi tiết / Báo giá, rê chuột hiện mô tả, tự trượt 5 giây, trang cuối quay về đầu) nhưng **slide 1 hàng** (trang chủ 2 hàng); nút Báo giá mở popup + điền sẵn tên dịch vụ; mô tả dưới H2 giới hạn 760px. Script `svc_fix.py` (lấy nguyên văn khối thẻ + JS từ bản trang chủ GitHub, chỉ lọc CSS `.ist-svc*`).
 - 07/12/2026: đoạn mô tả ngay dưới H2 cùng cỡ mô tả dưới H1 hero (15px, cao dòng 1,7; mobile 14px): Giá trị cốt lõi, Hành trình, Dịch vụ, Định hướng, Cảm nhận, Khách hàng tiêu biểu, Hoạt động. Không đổi: Về chúng tôi, Tầm nhìn, Sứ mệnh.
 - 07/12: Giá trị cốt lõi — rút khoảng trống phía trên khối (101px → 61px), thẻ ôm sát chữ (đệm 28/24px, bỏ lề dưới đoạn cuối).
+- 07/12: Hành trình trên mobile trình bày ngang như desktop, vuốt ngang từng mốc (tl_mobile_fix.py).
+- 07/12: Về CEO — rút khoảng trống phía trên (100px → 60px); desktop ảnh cao bằng cột chữ, bo 24px, 2 cột cách 40px (ceo_fix.py).
 
 ## Sửa trang
 
