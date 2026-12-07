@@ -22,6 +22,7 @@ Kiểm 07/12/2026: chiều cao desktop 1366px = 7.274px, bằng trang thật; mo
 - 07/12/2026: trong khối Sứ mệnh/Tầm nhìn đưa **Tầm nhìn lên trước Sứ mệnh** (flow: Giới thiệu → Tầm nhìn → Sứ mệnh).
 - 07/12/2026: **hero banner** (sketch user duyệt), chèn sau breadcrumb. Nền xanh nhạt #EAF5FE + font/nút theo hero bản sao trang chủ. Nội dung lấy từ chính trang: H1 "Giới thiệu về Công ty In Siêu Tốc VN" (theo thẻ title), câu đầu khối Giới thiệu, 3 chỉ số khối Thành tựu (200.000+ · 50.000+ · 10+ năm), 3 ảnh khối Các hoạt động; điểm Google 5,0/5 (364 lượt) theo số user gửi 06/12. Nút Chat Zalo 0903 79 68 29 + "Xem video giới thiệu" (cuộn tới video khối Giới thiệu). Tiêu đề cũ "Giới thiệu In Siêu Tốc" đổi H1 → H2, giữ nguyên cỡ chữ và in hoa. Mobile chỉ hiện 1 ảnh. Script dựng: `hero_fix.py` (ngoài repo).
 - 07/12/2026: cỡ chữ hero theo hero trang chủ — H1 40/34/26px đậm 700 · mô tả 15px (mobile 14) · đánh giá 15px (mobile 13), sao 18px (mobile 16) · số chỉ số 20px đậm 800, nhãn 13px · nút 16px.
+- 07/12/2026: H1 hero nhỏ lại (user "H1 hơi to"): 40/34/26 → 36/31/24px; các chữ khác giữ theo trang chủ.
 
 ## Sửa trang
 
