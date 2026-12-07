@@ -35,6 +35,7 @@ Kiểm 07/12/2026: chiều cao desktop 1366px = 7.274px, bằng trang thật; mo
 - 07/12/2026: khối Tầm nhìn / Sứ mệnh làm lại: 2 thẻ trắng bo góc có icon (mắt / hồng tâm), ảnh bo góc 24px + bóng, cách cột chữ 32px; mobile icon nằm trên tiêu đề. Chữ giữ nguyên văn, chỉ thêm dấu cách thiếu "phục vụ. In Siêu Tốc". Script `mv_fix.py` (ngoài repo).
 - 07/12/2026: **hoàn tác** khối Tầm nhìn / Sứ mệnh dạng thẻ (user "để như cũ"), khối về lại như trước commit d6886a9.
 - 07/12/2026: mobile (≤849px) ẩn thanh trên cùng chỉ có email, như trang chủ · khối Về chúng tôi trên mobile: chữ trước, video sau.
+- 07/12/2026: Giá trị cốt lõi — icon trong 3 ô icon trống sẵn có (tia chớp / huy hiệu / nhóm người), rê chuột thẻ nhích lên 6px + bóng + icon đổi nền xanh, thêm đoạn mô tả dưới H2 (ghép từ câu "ba nguyên tắc chính" + ý của 3 thẻ). Script `cv_fix.py` (ngoài repo).
 
 ## Sửa trang
 

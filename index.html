@@ -1809,6 +1809,23 @@ html:has(.ist-dlg[open]){overflow:hidden}
   #ve-cong-ty .col-text p{font-size:15px}
 }
 </style>
+<style id="ist-gt-cv-css">
+/* CHANGE #gt-cv: Giá trị cốt lõi — icon, hover nhích thẻ, mô tả dưới H2 (user 07/12) */
+#gia-tri-cot-loi .ist-cv-lead{max-width:760px; margin:0 auto 36px; padding:0 15px; font-size:16px; line-height:1.7; text-align:center; color:#2B2B2B}
+#gia-tri-cot-loi .ist-cv-ic{display:flex; align-items:center; justify-content:center; width:64px; height:64px; margin:0 auto 18px; border-radius:50%; background:#EAF5FE; color:#1673DD; transition:background-color .25s ease-out, color .25s ease-out}
+#gia-tri-cot-loi .ist-cv-ic svg{width:30px; height:30px}
+#gia-tri-cot-loi .core-value-item{transition:transform .25s ease-out, box-shadow .25s ease-out}
+#gia-tri-cot-loi .core-value-item:hover .ist-cv-ic{background:#1673DD; color:#FFFFFF}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  #gia-tri-cot-loi .core-value-item:hover{transform:translateY(-6px); box-shadow:0 14px 30px rgba(11,79,168,.16)}
+}
+@media (prefers-reduced-motion:reduce){#gia-tri-cot-loi .core-value-item, #gia-tri-cot-loi .ist-cv-ic{transition:none}}
+@media (max-width:549px){
+  #gia-tri-cot-loi .ist-cv-lead{margin-bottom:24px; font-size:15px}
+  #gia-tri-cot-loi .ist-cv-ic{width:56px; height:56px; margin-bottom:14px}
+  #gia-tri-cot-loi .ist-cv-ic svg{width:26px; height:26px}
+}
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-blank page-template-page-blank-php page page-id-2 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
@@ -2208,20 +2225,22 @@ document.addEventListener('focusout',function(e){var t=e.target; if(t.matches &&
 </div>
 </section>
 <section id="gia-tri-cot-loi" style="padding: 40px 0;">
-<h2 style="text-align: center; margin-bottom: 50px;"><span style="color: #079fe0;">GIÁ TRỊ CỐT LÕI </span></h2>
+<!-- CHANGE #gt-cv: icon + hover + mô tả dưới H2 (user 07/12) -->
+<h2 style="text-align: center; margin-bottom: 12px;"><span style="color: #079fe0;">GIÁ TRỊ CỐT LÕI</span></h2>
+<p class="ist-cv-lead">In Siêu Tốc vận hành dịch vụ dựa trên ba nguyên tắc chính là Tốc độ nhanh, Chất lượng tốt và Chi phí hợp lý, để mỗi đơn hàng được giao đúng hẹn, sản phẩm in sắc nét và khách hàng tối ưu hiệu quả đầu tư.</p>
 <div id="core-values-container" style="display: flex; justify-content: center; gap: 30px; max-width: 1200px; margin: 0 auto; padding: 0 15px;">
 <div class="core-value-item" style="flex: 1; max-width: 350px; border: 2px solid #079fe0; border-radius: 15px; padding: 30px; text-align: center; background-color: #ffffff;">
-<div style="font-size: 50px; color: #079fe0; margin-bottom: 15px;"></div>
+<div class="ist-cv-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></div>
 <h3 style="color: #333; margin-bottom: 15px;">Tốc độ và Hiệu quả</h3>
 <p style="color: #555; font-size: 1em;">In Siêu Tốc tối ưu hóa mọi công đoạn sản xuất để đảm bảo thời gian giao hàng nhanh nhất mà không ảnh hưởng đến kết quả cuối cùng. Quy trình làm việc linh hoạt giúp In Siêu Tốc xử lý các đơn hàng gấp một cách chính xác và đúng hẹn.</p>
 </div>
 <div class="core-value-item" style="flex: 1; max-width: 350px; border: 2px solid #079fe0; border-radius: 15px; padding: 30px; text-align: center; background-color: #ffffff;">
-<div style="font-size: 50px; color: #079fe0; margin-bottom: 15px;"></div>
+<div class="ist-cv-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="m8.5 13.5-1.5 8 5-3 5 3-1.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m9.5 9 1.7 1.7L14.5 7.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
 <h3 style="color: #333; margin-bottom: 15px;">Chất lượng &amp; Chuyên nghiệp</h3>
 <p style="color: #555; font-size: 1em;">In Siêu Tốc sử dụng trang thiết bị hiện đại cùng đội ngũ kỹ thuật lành nghề để tạo ra những sản phẩm in ấn sắc nét và chỉn chu. Thái độ phục vụ tận tâm và quy trình kiểm soát chặt chẽ đảm bảo sự hài lòng tuyệt đối cho khách hàng.</p>
 </div>
 <div class="core-value-item" style="flex: 1; max-width: 350px; border: 2px solid #079fe0; border-radius: 15px; padding: 30px; text-align: center; background-color: #ffffff;">
-<div style="font-size: 50px; color: #079fe0; margin-bottom: 15px;"></div>
+<div class="ist-cv-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="17" cy="9" r="2.6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 14.2c2.6.2 4.5 2.5 4.5 5.3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
 <h3 style="color: #333; margin-bottom: 15px;">Lấy khách hàng làm trọng tâm</h3>
 <p style="color: #555; font-size: 1em;">In Siêu Tốc cung cấp các giải pháp in ấn với chi phí hợp lý, phù hợp với ngân sách của đa số doanh nghiệp vừa và nhỏ. Mức giá cạnh tranh đi kèm với chất lượng tốt giúp khách hàng tối ưu hiệu quả đầu tư.</p>
 </div>
