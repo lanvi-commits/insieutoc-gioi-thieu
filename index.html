@@ -1609,7 +1609,7 @@ table th, table td {
 .ist-gt-hero{--brand-primary:#1673DD; --brand-primary-dark:#0B4FA8; --brand-hero-bg:#EAF5FE; --brand-ink:#111111; --brand-text:#2B2B2B; --brand-muted:#5B6470; --brand-line:#D9E2EC; --brand-surface:#FFFFFF; --brand-star:#FBBC04; --brand-zalo:#007FF7; --brand-red:#E53935; --brand-red-dark:#C4161C; --brand-radius:14px; --brand-radius-lg:24px;
   display:block; margin:0 0 28px; padding:32px 0 36px; background:var(--brand-hero-bg); /* CHANGE #gt-compact: hero gọn lại (user 07/12 "hơi lớn") */ font-family:Montserrat,Tahoma,Geneva,sans-serif}
 .ist-gt-wrap{display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,1fr); gap:40px; align-items:center; max-width:1200px; margin:0 auto; padding:0 15px; box-sizing:border-box}
-.ist-gt-hero h1{margin:0 0 16px; font-size:32px; font-weight:700; line-height:1.15; letter-spacing:-.01em; text-transform:none; color:var(--brand-ink)} /* CHANGE #gt-type: cỡ chữ theo hero trang chủ; H1 40/34/26 → 36/31/24 → 32/28/22 (user 07/12 "H1 hơi to", "nhỏ lại xíu") */
+.ist-gt-hero h1{margin:0 0 16px; font-size:36px; /* desktop 36px (user 07/12) */ font-weight:700; line-height:1.15; letter-spacing:-.01em; text-transform:none; color:var(--brand-ink)} /* CHANGE #gt-type: cỡ chữ theo hero trang chủ; H1 40/34/26 → 36/31/24 → 32/28/22 (user 07/12 "H1 hơi to", "nhỏ lại xíu") */
 .ist-gt-lead{margin:0 0 16px; max-width:none; font-size:15px; line-height:1.7; color:var(--brand-text)}
 .ist-gt-hero ul.ist-gt-stats{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; max-width:600px; margin:0 0 20px; padding:0; list-style:none}
 .ist-gt-hero ul.ist-gt-stats li{display:flex; flex-direction:column; gap:4px; margin:0; padding:10px 14px; border:1px solid var(--brand-line); border-radius:var(--brand-radius); background:var(--brand-surface)}
@@ -1636,6 +1636,9 @@ table th, table td {
 .ist-gt-media img{display:block; width:100%; height:100%; min-height:0; margin:0; object-fit:cover; object-position:0 0}
 .ist-gt-m1{grid-row:1 / span 2}
 .ist-gt-m1 img{object-position:58% 0}
+/* CHANGE #gt-crumb: breadcrumb gọn, bớt khoảng trống trên hero (user 07/12) */
+.page-breadcrumb-wrap{padding-top:0}
+.page-breadcrumb-wrap nav.breadcrumbs{margin-bottom:0; padding-top:10px; padding-bottom:10px}
 #ve-cong-ty h2.ist-gt-was-h1{font-size:27.2px; line-height:1.3; margin:0 0 13.6px; text-transform:uppercase}
 @media (prefers-reduced-motion:no-preference){.ist-gt-btn:hover{transform:translateY(-2px)}}
 @media (max-width:1199px){.ist-gt-media{height:340px}}
@@ -2034,7 +2037,7 @@ sales.insieutoc@gmail.com
   <div class="ist-gt-wrap">
     <div class="ist-gt-text">
       <p class="ist-rating"><span class="ist-g"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg><span class="ist-g-label">Đánh giá Google</span></span><span class="ist-score"><span>Điểm <strong>5,0/5</strong> (<a class="ist-rating-link" href="https://maps.app.goo.gl/TiiY1ZoHibLPGK7Q7" target="_blank" rel="nofollow noopener" aria-label="364 lượt đánh giá trên Google Maps (mở tab mới)">364 lượt đánh giá</a>)</span><!-- CHANGE #rating-maps: link nofollow tới Google Maps (user 07/12) --><span class="ist-stars" aria-hidden="true">★★★★★</span></span></p><!-- CHANGE #gt-rating-home: y hệt hero trang chủ (user 07/12) -->
-      <h1 id="ist-gt-h1">Giới thiệu về Công ty In Siêu Tốc VN</h1>
+      <h1 id="ist-gt-h1">Giới thiệu Công ty In Siêu Tốc VN</h1>
       <p class="ist-gt-lead">In Siêu Tốc được ông Phạm Đăng Hưng thành lập vào ngày 15/1/2015 nhằm giải quyết nhu cầu in ấn cấp thiết của các doanh nghiệp vừa và nhỏ. Từ năm 2022, In Siêu Tốc mở rộng quy mô, đầu tư đồng bộ dây chuyền công nghệ hiện đại và vận hành theo ba nguyên tắc: Tốc độ nhanh, Chất lượng tốt, Chi phí hợp lý. In Siêu Tốc cung cấp dịch vụ in decal, tem nhãn, túi giấy, hộp giấy, catalogue và 12+ ấn phẩm quảng cáo khác cho doanh nghiệp tại TP.HCM.</p>
       <ul class="ist-gt-stats">
         <li><strong>50.000+</strong><span>Khách hàng đã phục vụ</span><span class="ist-gt-tip"><button type="button" aria-describedby="ist-gt-tip-2" aria-label="Chi tiết: 50.000+ khách hàng"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M12 11v6M12 7.5v.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg></button><span role="tooltip" id="ist-gt-tip-2">In Siêu Tốc tự hào đã đồng hành cùng hơn 50.000 khách hàng.</span></span></li>

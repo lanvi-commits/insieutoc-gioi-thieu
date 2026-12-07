@@ -29,6 +29,7 @@ Kiểm 07/12/2026: chiều cao desktop 1366px = 7.274px, bằng trang thật; mo
 - 07/12/2026: hero gọn lại (user "hơi lớn"): đệm 48/52 → 32/36px, cột chữ rộng hơn (mô tả 7 → 5 dòng), ảnh 430 → 400px; desktop 622 → 549px, tablet 860 → 786px.
 - 07/12/2026: bỏ khối **Thành tựu đạt được** (3 chỉ số đã có ở hero) · chuyển khối **Dịch vụ của chúng tôi** lên ngay dưới Hành trình phát triển. Thứ tự hiện tại: Hero → Giới thiệu → Tầm nhìn/Sứ mệnh → Giá trị cốt lõi → Hành trình → Dịch vụ → CEO → Định hướng → Cảm nhận → KH tiêu biểu → Hoạt động.
 - 07/12/2026: khối Giới thiệu → **"Về chúng tôi"** (H2 canh trái), viết 2 đoạn văn; bỏ câu thành lập 2015 + đoạn năm 2022/3 nguyên tắc vì đã có ở hero; câu "tự tin đáp ứng…" gộp vào đoạn 1; video bo góc 24px + bóng; mobile video lên trên. · H1 hero nhỏ lại 32/28/22px (desktop vừa 1 dòng, hero 549 → 503px).
+- 07/12/2026: breadcrumb gọn 72 → 42px (bớt khoảng trống trên hero) · H1 đổi thành "Giới thiệu Công ty In Siêu Tốc VN", desktop 36px (tablet 28, mobile 22), vừa 1 dòng.
 
 ## Sửa trang
 
