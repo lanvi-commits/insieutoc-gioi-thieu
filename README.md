@@ -55,6 +55,7 @@ Kiểm 07/12/2026: chiều cao desktop 1366px = 7.274px, bằng trang thật; mo
 - 07/12: 5 khối cuối (Định hướng → Liên hệ) bỏ giới hạn 1000px, rộng bằng các khối trên (1170px); lưới thẻ + hộp nhấn Định hướng giãn theo.
 - 07/12: Hero — 1 ảnh chìm dưới nền bên trái (ảnh xưởng Komori như trang chủ, mờ tan dần, chỉ màn ≥1200px) (bgart_fix.py).
 - 07/12: Hero — thêm ảnh chìm bên phải đối xứng bên trái (ảnh máy cắt giấy như trang chủ).
+- 07/12: Hành trình phát triển — timeline bỏ giới hạn 1000px, rộng bằng các khối khác.
 
 ## Sửa trang
 
