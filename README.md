@@ -38,6 +38,8 @@ Kiểm 07/12/2026: chiều cao desktop 1366px = 7.274px, bằng trang thật; mo
 - 07/12/2026: Giá trị cốt lõi — icon trong 3 ô icon trống sẵn có (tia chớp / huy hiệu / nhóm người), rê chuột thẻ nhích lên 6px + bóng + icon đổi nền xanh, thêm đoạn mô tả dưới H2 (ghép từ câu "ba nguyên tắc chính" + ý của 3 thẻ). Script `cv_fix.py` (ngoài repo).
 - 07/12/2026: **Hành trình phát triển dạng section** thay 2 ảnh timeline (desktop + mobile): chữ chép nguyên văn từ ảnh, màu nhãn lấy đúng từ ảnh; desktop bậc thang 4 mốc + đường gấp khúc SVG, mobile trục giữa so le trái/phải. Năm là H3. Thêm mô tả dưới H2 (tóm từ 4 mốc). Script `tl_fix.py` (ngoài repo).
 - 07/12/2026: hiệu ứng Hành trình phát triển — cuộn tới thì đường gấp khúc tự vẽ trái → phải, từng mốc hiện theo thứ tự (nhãn trượt lên, vạch nối mọc, chấm nảy, chữ hiện); mobile trục dọc vẽ từ trên xuống; rê chuột mốc thì nhãn nhích lên. Chỉ opacity/transform/clip-path (không xê dịch bố cục); tắt khi bật giảm chuyển động. Script `tl_anim_fix.py`.
+- 07/12/2026: **Dịch vụ của chúng tôi** = thẻ ảnh như bản trang chủ (18 thẻ, nút Chi tiết / Báo giá, rê chuột hiện mô tả, tự trượt 5 giây, trang cuối quay về đầu) nhưng **slide 1 hàng** (trang chủ 2 hàng); nút Báo giá mở popup + điền sẵn tên dịch vụ; mô tả dưới H2 giới hạn 760px. Script `svc_fix.py` (lấy nguyên văn khối thẻ + JS từ bản trang chủ GitHub, chỉ lọc CSS `.ist-svc*`).
+- 07/12/2026: đoạn mô tả ngay dưới H2 cùng cỡ mô tả dưới H1 hero (15px, cao dòng 1,7; mobile 14px): Giá trị cốt lõi, Hành trình, Dịch vụ, Định hướng, Cảm nhận, Khách hàng tiêu biểu, Hoạt động. Không đổi: Về chúng tôi, Tầm nhìn, Sứ mệnh.
 
 ## Sửa trang
 
