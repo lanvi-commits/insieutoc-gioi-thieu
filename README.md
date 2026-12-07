@@ -27,6 +27,7 @@ Kiểm 07/12/2026: chiều cao desktop 1366px = 7.274px, bằng trang thật; mo
 - 07/12/2026: zoom ảnh khi rê chuột cho toàn bộ ảnh trang (scale 1.06, như trang chủ; chỉ máy có chuột, tắt khi bật giảm chuyển động); ảnh luôn phóng trong khung. Script `zoom_fix.py` (ngoài repo, chạy sau `hero_fix.py`).
 - 07/12/2026: đánh giá Google trong hero = nguyên văn hero trang chủ (G + "Đánh giá Google" | Điểm 5,0/5 + link 364 lượt tới Google Maps + sao) · nút "Nhận báo giá nhanh" mở **popup báo giá như trang chủ** (cùng ô, cùng nút gửi đỏ; bản demo không gửi dữ liệu đi đâu) — script `popup_fix.py` lấy nguyên văn từ bản trang chủ trên GitHub · ô chỉ số: 50.000+ → 200.000+ → **12 năm** kinh nghiệm in ấn (theo trang chủ).
 - 07/12/2026: hero gọn lại (user "hơi lớn"): đệm 48/52 → 32/36px, cột chữ rộng hơn (mô tả 7 → 5 dòng), ảnh 430 → 400px; desktop 622 → 549px, tablet 860 → 786px.
+- 07/12/2026: bỏ khối **Thành tựu đạt được** (3 chỉ số đã có ở hero) · chuyển khối **Dịch vụ của chúng tôi** lên ngay dưới Hành trình phát triển. Thứ tự hiện tại: Hero → Giới thiệu → Tầm nhìn/Sứ mệnh → Giá trị cốt lõi → Hành trình → Dịch vụ → CEO → Định hướng → Cảm nhận → KH tiêu biểu → Hoạt động.
 
 ## Sửa trang
 
