@@ -25,6 +25,7 @@ Kiểm 07/12/2026: chiều cao desktop 1366px = 7.274px, bằng trang thật; mo
 - 07/12/2026: H1 hero nhỏ lại (user "H1 hơi to"): 40/34/26 → 36/31/24px; các chữ khác giữ theo trang chủ.
 - 07/12/2026 hero: bỏ dòng "Về chúng tôi", đánh giá Google lên trên H1 như trang chủ · đoạn mô tả dài thêm (câu năm 2022 + 3 nguyên tắc, câu danh sách dịch vụ — đều lấy từ trang) · tooltip ⓘ cho 3 chỉ số (câu khối Thành tựu; 10+ năm = ngày thành lập 15/1/2015 + GPKD ở footer) · 2 nút: "Nhận báo giá nhanh" đỏ bên trái (→ insieutoc.vn/bao-gia/) + "Chat Zalo" chỉ viền, bỏ nút Xem video · nút bo 12px như trang chủ.
 - 07/12/2026: zoom ảnh khi rê chuột cho toàn bộ ảnh trang (scale 1.06, như trang chủ; chỉ máy có chuột, tắt khi bật giảm chuyển động); ảnh luôn phóng trong khung. Script `zoom_fix.py` (ngoài repo, chạy sau `hero_fix.py`).
+- 07/12/2026: đánh giá Google trong hero = nguyên văn hero trang chủ (G + "Đánh giá Google" | Điểm 5,0/5 + link 364 lượt tới Google Maps + sao) · nút "Nhận báo giá nhanh" mở **popup báo giá như trang chủ** (cùng ô, cùng nút gửi đỏ; bản demo không gửi dữ liệu đi đâu) — script `popup_fix.py` lấy nguyên văn từ bản trang chủ trên GitHub · ô chỉ số: 50.000+ → 200.000+ → **12 năm** kinh nghiệm in ấn (theo trang chủ).
 
 ## Sửa trang
 
