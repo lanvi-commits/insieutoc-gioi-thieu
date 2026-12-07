@@ -33,6 +33,7 @@ Kiểm 07/12/2026: chiều cao desktop 1366px = 7.274px, bằng trang thật; mo
 - 07/12/2026: hero mobile (≤767px) đổi thứ tự: đánh giá → H1 → mô tả → **ảnh** → 3 chỉ số → 2 nút CTA (tablet giữ nguyên).
 - 07/12/2026: H2 "Về chúng tôi" về cỡ H2 chuẩn của theme (25,6px desktop / 19,2px mobile), bằng các H2 khác.
 - 07/12/2026: khối Tầm nhìn / Sứ mệnh làm lại: 2 thẻ trắng bo góc có icon (mắt / hồng tâm), ảnh bo góc 24px + bóng, cách cột chữ 32px; mobile icon nằm trên tiêu đề. Chữ giữ nguyên văn, chỉ thêm dấu cách thiếu "phục vụ. In Siêu Tốc". Script `mv_fix.py` (ngoài repo).
+- 07/12/2026: **hoàn tác** khối Tầm nhìn / Sứ mệnh dạng thẻ (user "để như cũ"), khối về lại như trước commit d6886a9.
 
 ## Sửa trang
 
