@@ -1819,6 +1819,11 @@ html:has(.ist-dlg[open]){overflow:hidden}
 @media (hover:hover) and (prefers-reduced-motion:no-preference){
   #gia-tri-cot-loi .core-value-item:hover{transform:translateY(-6px); box-shadow:0 14px 30px rgba(11,79,168,.16)}
 }
+/* rút khoảng trống phía trên khối + thẻ ôm sát chữ (user 07/12) */
+#gia-tri-cot-loi{padding-top:0!important}
+#gia-tri-cot-loi .core-value-item{padding:28px 24px!important}
+#gia-tri-cot-loi .core-value-item h3{margin-bottom:10px!important}
+#gia-tri-cot-loi .core-value-item p:last-child{margin-bottom:0}
 @media (prefers-reduced-motion:reduce){#gia-tri-cot-loi .core-value-item, #gia-tri-cot-loi .ist-cv-ic{transition:none}}
 @media (max-width:549px){
   #gia-tri-cot-loi .ist-cv-lead{margin-bottom:24px; font-size:15px}
