@@ -1609,7 +1609,7 @@ table th, table td {
 .ist-gt-hero{--brand-primary:#1673DD; --brand-primary-dark:#0B4FA8; --brand-hero-bg:#EAF5FE; --brand-ink:#111111; --brand-text:#2B2B2B; --brand-muted:#5B6470; --brand-line:#D9E2EC; --brand-surface:#FFFFFF; --brand-star:#FBBC04; --brand-zalo:#007FF7; --brand-red:#E53935; --brand-red-dark:#C4161C; --brand-radius:14px; --brand-radius-lg:24px;
   display:block; margin:0 0 28px; padding:32px 0 36px; background:var(--brand-hero-bg); /* CHANGE #gt-compact: hero gọn lại (user 07/12 "hơi lớn") */ font-family:Montserrat,Tahoma,Geneva,sans-serif}
 .ist-gt-wrap{display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,1fr); gap:40px; align-items:center; max-width:1200px; margin:0 auto; padding:0 15px; box-sizing:border-box}
-.ist-gt-hero h1{margin:0 0 16px; font-size:36px; font-weight:700; line-height:1.15; letter-spacing:-.01em; text-transform:none; color:var(--brand-ink)} /* CHANGE #gt-type: cỡ chữ theo hero trang chủ; H1 40/34/26 → 36/31/24 (user 07/12 "H1 hơi to") */
+.ist-gt-hero h1{margin:0 0 16px; font-size:32px; font-weight:700; line-height:1.15; letter-spacing:-.01em; text-transform:none; color:var(--brand-ink)} /* CHANGE #gt-type: cỡ chữ theo hero trang chủ; H1 40/34/26 → 36/31/24 → 32/28/22 (user 07/12 "H1 hơi to", "nhỏ lại xíu") */
 .ist-gt-lead{margin:0 0 16px; max-width:none; font-size:15px; line-height:1.7; color:var(--brand-text)}
 .ist-gt-hero ul.ist-gt-stats{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; max-width:600px; margin:0 0 20px; padding:0; list-style:none}
 .ist-gt-hero ul.ist-gt-stats li{display:flex; flex-direction:column; gap:4px; margin:0; padding:10px 14px; border:1px solid var(--brand-line); border-radius:var(--brand-radius); background:var(--brand-surface)}
@@ -1641,13 +1641,13 @@ table th, table td {
 @media (max-width:1199px){.ist-gt-media{height:340px}}
 @media (max-width:1023px){
   .ist-gt-wrap{grid-template-columns:1fr; gap:28px}
-  .ist-gt-hero h1{font-size:31px}
+  .ist-gt-hero h1{font-size:28px}
   .ist-gt-lead, .ist-gt-hero ul.ist-gt-stats{max-width:none}
   .ist-gt-media{height:300px}
 }
 @media (max-width:767px){
   .ist-gt-hero{padding:22px 0 26px; margin-bottom:20px}
-  .ist-gt-hero h1{font-size:24px}
+  .ist-gt-hero h1{font-size:22px}
   .ist-gt-lead{font-size:14px}
   .ist-gt-hero ul.ist-gt-stats{gap:8px}
   .ist-gt-hero ul.ist-gt-stats li{padding:26px 10px 12px}
@@ -1781,6 +1781,20 @@ html:has(.ist-dlg[open]){overflow:hidden}
   .ist-dlg .ist-actions-q{grid-template-columns:minmax(0,1fr) 48px; gap:10px; margin-top:2px}  /* 1fr không co dưới độ dài chữ nút -> Zalo lố mép */
   .ist-dlg .ist-actions-q .ist-btn{height:48px; padding:0 12px; font-size:16px}
   .ist-dlg .ist-actions-q .ist-zalo{width:48px; height:48px}
+}
+</style>
+<style id="ist-gt-about-css">
+/* CHANGE #gt-about: khối Về chúng tôi gọn, video bo góc (user 07/12) */
+#ve-cong-ty{padding:8px 0 28px}
+#ve-cong-ty .row{align-items:center}
+#ve-cong-ty .rll-youtube-player, #ve-cong-ty iframe{border-radius:24px; overflow:hidden; box-shadow:0 10px 30px rgba(11,79,168,.12)}
+#ve-cong-ty h2.ist-gt-about-h{margin:0 0 16px; text-align:left}
+#ve-cong-ty .col-text p{margin:0 0 14px; font-size:16px; line-height:1.75; color:#2B2B2B}
+#ve-cong-ty .col-text p:last-child{margin-bottom:0}
+@media (max-width:767px){
+  #ve-cong-ty .col-iframe{order:1}
+  #ve-cong-ty .col-text{order:2}
+  #ve-cong-ty .col-text p{font-size:15px}
 }
 </style>
 </head>
@@ -2145,10 +2159,10 @@ document.addEventListener('focusout',function(e){var t=e.target; if(t.matches &&
 				<div class="col-inner"  >
 			
 			
-<h2 class="ist-gt-was-h1" style="text-align: center;"><span style="color: #079fe0;">Giới thiệu In Siêu Tốc</span></h2>
-<p>In Siêu Tốc được ông Phạm Đăng Hưng thành lập vào ngày 15/1/2015 nhằm giải quyết nhu cầu in ấn cấp thiết của các doanh nghiệp vừa và nhỏ. In Siêu Tốc cung cấp các giải pháp in ấn linh hoạt, ưu tiên tối đa vào tốc độ và sự thuận tiện. In Siêu Tốc cam kết tạo ra những sản phẩm chất lượng để hỗ trợ khách hàng hiệu quả trong hoạt động kinh doanh.</p>
+<!-- CHANGE #gt-about: cột phải = "Về chúng tôi" dạng đoạn văn; bỏ câu thành lập 2015 + đoạn 2022/3 nguyên tắc (đã ở hero) (user 07/12) -->
+<h2 class="ist-gt-was-h1 ist-gt-about-h"><span style="color: #079fe0;">Về chúng tôi</span></h2>
+<p>In Siêu Tốc cung cấp các giải pháp in ấn linh hoạt, ưu tiên tối đa vào tốc độ và sự thuận tiện. In Siêu Tốc tự tin đáp ứng tốt mọi đơn hàng có yêu cầu cao về kỹ thuật cũng như tiến độ bàn giao, cam kết tạo ra những sản phẩm chất lượng để hỗ trợ khách hàng hiệu quả trong hoạt động kinh doanh.</p>
 <p>Trải qua giai đoạn khởi nghiệp và đại dịch Covid-19, In Siêu Tốc vẫn duy trì hoạt động ổn định nhờ sự đồng lòng của tập thể. Ban lãnh đạo đã giữ vững đội ngũ và không cắt giảm nhân sự trong những thời điểm khó khăn nhất. Chính nền tảng con người này đã giúp doanh nghiệp vượt qua thử thách và phát triển bền vững.</p>
-<p>Từ năm 2022, In Siêu Tốc đã mở rộng quy mô và đầu tư đồng bộ vào dây chuyền công nghệ hiện đại. In Siêu Tốc vận hành dịch vụ dựa trên ba nguyên tắc chính là Tốc độ nhanh, Chất lượng tốt và Chi phí hợp lý. In Siêu Tốc tự tin đáp ứng tốt mọi đơn hàng có yêu cầu cao về kỹ thuật cũng như tiến độ bàn giao.</p>
 		</div>
 					</div>
 
