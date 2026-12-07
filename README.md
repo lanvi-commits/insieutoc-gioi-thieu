@@ -15,6 +15,10 @@ Lỗi sẵn có trên site thật cũng giữ nguyên, ví dụ `foogallery.min.
 
 Kiểm 07/12/2026: chiều cao desktop 1366px = 7.274px, bằng trang thật; mobile 390px từng khối cao bằng trang thật; 0 ảnh hỏng, 0 lỗi JS.
 
+## Đã chỉnh
+
+- 07/12/2026: bỏ breadcrumb thứ hai (dòng "Trang chủ / Giới thiệu" gõ tay ở đầu nội dung, không có schema, link `/` trỏ nhầm trên GitHub Pages); giữ breadcrumb của theme (có `BreadcrumbList`).
+
 ## Sửa trang
 
 Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
