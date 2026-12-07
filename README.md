@@ -44,6 +44,7 @@ Kiểm 07/12/2026: chiều cao desktop 1366px = 7.274px, bằng trang thật; mo
 - 07/12: Hành trình trên mobile trình bày ngang như desktop, vuốt ngang từng mốc (tl_mobile_fix.py).
 - 07/12: Về CEO — rút khoảng trống phía trên (100px → 60px); desktop ảnh cao bằng cột chữ, bo 24px, 2 cột cách 40px (ceo_fix.py).
 - 07/12: H2 "HÀNH TRÌNH PHÁT TRIỂN CỦA IN SIÊU TỐC" → "HÀNH TRÌNH PHÁT TRIỂN".
+- 07/12: Định hướng phát triển — gom 3 mảnh rời về 1 section; mô tả canh giữa 760px, 3 ý thành 3 thẻ (icon + 01/02/03), đoạn kết thành hộp nhấn; chữ nguyên văn (dh_fix.py).
 
 ## Sửa trang
 

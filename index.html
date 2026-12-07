@@ -2013,6 +2013,29 @@ html:has(.ist-dlg[open]){overflow:hidden}
   #col-1340089558 > .col-inner > :last-child{margin-bottom:0}
 }
 </style>
+<style id="ist-gt-dh-css">
+/* CHANGE #gt-dh: Định hướng phát triển công ty (user 07/12) */
+#dinh-huong-phat-trien .ist-dh-lead{max-width:760px; margin:0 auto 32px; text-align:center}
+#dinh-huong-phat-trien ul.ist-dh-list{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; max-width:1000px; margin:0 auto 28px; padding:0; list-style:none}
+#dinh-huong-phat-trien li.ist-dh-item{margin:0; padding:24px; list-style:none; border:2px solid #079FE0; border-radius:15px; background:#FFFFFF; transition:transform .25s ease-out, box-shadow .25s ease-out}
+.ist-dh-top{display:flex; align-items:center; justify-content:space-between; margin-bottom:14px}
+.ist-dh-ic{display:flex; align-items:center; justify-content:center; width:52px; height:52px; border-radius:50%; background:#EAF5FE; color:#1673DD; transition:background-color .25s ease-out, color .25s ease-out}
+.ist-dh-ic svg{width:26px; height:26px}
+.ist-dh-no{font-size:28px; font-weight:700; line-height:1; color:#CFE6FB}
+#dinh-huong-phat-trien li.ist-dh-item p{margin:0; font-size:15px; line-height:1.65; color:#333333}
+#dinh-huong-phat-trien li.ist-dh-item:hover .ist-dh-ic{background:#1673DD; color:#FFFFFF}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  #dinh-huong-phat-trien li.ist-dh-item:hover{transform:translateY(-6px); box-shadow:0 14px 30px rgba(11,79,168,.16)}
+}
+@media (prefers-reduced-motion:reduce){#dinh-huong-phat-trien li.ist-dh-item, .ist-dh-ic{transition:none}}
+#dinh-huong-phat-trien .ist-dh-close{max-width:1000px; margin:0 auto; padding:20px 24px; border-left:4px solid #1673DD; border-radius:12px; background:#EAF5FE; font-size:16px; line-height:1.7; color:#2B2B2B}
+@media (max-width:849px){#dinh-huong-phat-trien ul.ist-dh-list{grid-template-columns:minmax(0,1fr); gap:16px}}
+@media (max-width:767px){
+  #dinh-huong-phat-trien .ist-dh-lead{margin-bottom:24px}
+  #dinh-huong-phat-trien li.ist-dh-item{padding:20px}
+  #dinh-huong-phat-trien .ist-dh-close{padding:16px 18px; font-size:15px}
+}
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-blank page-template-page-blank-php page page-id-2 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
@@ -2662,26 +2685,16 @@ document.addEventListener('focusout',function(e){var t=e.target; if(t.matches &&
 	
 <div style="max-width: 1000px; margin: 0 auto;"><!-- giữ bề rộng 1000px như bản gốc (trước đây do div ảnh Hành trình không đóng) -->
 <section id="dinh-huong-phat-trien" style="padding: 40px 0;">
+<!-- CHANGE #gt-dh: gom 3 mảnh về 1 section, 3 ý thành thẻ, đoạn kết thành hộp nhấn; chữ nguyên văn (user 07/12) -->
 <h2 style="text-align: center;"><strong><span style="color: #079fe0;">ĐỊNH HƯỚNG PHÁT TRIỂN CÔNG TY</span></strong></h2>
-<p>Ngay từ trước khi In Siêu Tốc chính thức ra mắt, CEO Phạm Đăng Hưng đã hoạch định sẵn một lộ trình phát triển bài bản và chi tiết. Chiến lược này được chia thành hai giai đoạn rõ rệt: 5 năm đầu tiên tập trung xây dựng nền tảng vững chắc và 10 năm tiếp theo hướng tới sự tăng trưởng bền vững. Cụ thể:</p>
-</section>
-<div class="row"  id="row-902710406">
-
-	<div id="col-1001324568" class="col small-12 large-12"  >
-				<div class="col-inner"  >
-			
-			
-<ul>
-<li>Trong giai đoạn 5 năm tới, In Siêu Tốc kiên định tập trung nguồn lực vào việc đầu tư đổi mới công nghệ in ấn hiện đại và chuẩn hóa hoàn toàn hệ thống kiểm soát chất lượng.</li>
-<li>Công ty cam kết duy trì ba giá trị cốt lõi không thay đổi là Chất lượng ổn định, Giá cả phải chăng và Tốc độ nhanh chóng để phục vụ tốt nhất cho các dòng sản phẩm bao bì và tem nhãn.</li>
-<li>Chúng tôi hướng tới mục tiêu trở thành giải pháp in ấn tối ưu nhất, giúp thương hiệu của khách hàng luôn sẵn sàng và không bao giờ bỏ lỡ bất kỳ cơ hội kinh doanh nào trên thị trường.</li>
+<p class="ist-dh-lead">Ngay từ trước khi In Siêu Tốc chính thức ra mắt, CEO Phạm Đăng Hưng đã hoạch định sẵn một lộ trình phát triển bài bản và chi tiết. Chiến lược này được chia thành hai giai đoạn rõ rệt: 5 năm đầu tiên tập trung xây dựng nền tảng vững chắc và 10 năm tiếp theo hướng tới sự tăng trưởng bền vững. Cụ thể:</p>
+<ul class="ist-dh-list">
+  <li class="ist-dh-item"><div class="ist-dh-top" aria-hidden="true"><span class="ist-dh-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="7" fill="none" stroke="currentColor" stroke-width="2"/></svg></span><span class="ist-dh-no">01</span></div><p>Trong giai đoạn 5 năm tới, In Siêu Tốc kiên định tập trung nguồn lực vào việc đầu tư đổi mới công nghệ in ấn hiện đại và chuẩn hóa hoàn toàn hệ thống kiểm soát chất lượng.</p></li>
+  <li class="ist-dh-item"><div class="ist-dh-top" aria-hidden="true"><span class="ist-dh-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="ist-dh-no">02</span></div><p>Công ty cam kết duy trì ba giá trị cốt lõi không thay đổi là Chất lượng ổn định, Giá cả phải chăng và Tốc độ nhanh chóng để phục vụ tốt nhất cho các dòng sản phẩm bao bì và tem nhãn.</p></li>
+  <li class="ist-dh-item"><div class="ist-dh-top" aria-hidden="true"><span class="ist-dh-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 22V3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M5 4h12l-2.5 4L17 12H5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="ist-dh-no">03</span></div><p>Chúng tôi hướng tới mục tiêu trở thành giải pháp in ấn tối ưu nhất, giúp thương hiệu của khách hàng luôn sẵn sàng và không bao giờ bỏ lỡ bất kỳ cơ hội kinh doanh nào trên thị trường.</p></li>
 </ul>
-		</div>
-					</div>
-
-	
-</div>
-<p>Với những bước đi đột phá về năng lực sản xuất sau đại dịch cùng nền tảng quản trị nhân văn, In Siêu Tốc đã tạo dựng được uy tín vững chắc trong lòng đối tác. Chúng tôi tin tưởng rằng, với định hướng đúng đắn này, công ty sẽ tiếp tục là người bạn đồng hành tin cậy, cùng cộng đồng doanh nghiệp Việt Nam phát triển bền vững trong tương lai.</p>
+<p class="ist-dh-close">Với những bước đi đột phá về năng lực sản xuất sau đại dịch cùng nền tảng quản trị nhân văn, In Siêu Tốc đã tạo dựng được uy tín vững chắc trong lòng đối tác. Chúng tôi tin tưởng rằng, với định hướng đúng đắn này, công ty sẽ tiếp tục là người bạn đồng hành tin cậy, cùng cộng đồng doanh nghiệp Việt Nam phát triển bền vững trong tương lai.</p>
+</section>
 
 	<section class="section" id="section_2023425463">
 		<div class="section-bg fill" >
