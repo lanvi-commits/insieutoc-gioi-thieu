@@ -18,6 +18,7 @@ Kiểm 07/12/2026: chiều cao desktop 1366px = 7.274px, bằng trang thật; mo
 ## Đã chỉnh
 
 - 07/12/2026: bỏ breadcrumb thứ hai (dòng "Trang chủ / Giới thiệu" gõ tay ở đầu nội dung, không có schema, link `/` trỏ nhầm trên GitHub Pages); giữ breadcrumb của theme (có `BreadcrumbList`).
+- 07/12/2026: đổi thứ tự khối theo flow user: Giới thiệu → Sứ mệnh → Tầm nhìn → Giá trị cốt lõi → Hành trình phát triển → Về CEO Phạm Đăng Hưng → Thành tựu đạt được → Định hướng phát triển công ty → Cảm nhận khách hàng → Khách hàng tiêu biểu → Các hoạt động tại In Siêu Tốc. Khối "Dịch vụ của chúng tôi" không có trong flow nên tạm để cuối. Bản gốc có thẻ `<div>` ảnh Hành trình không đóng, làm 4 khối Định hướng → Hoạt động nằm lọt trong nó (rộng 1000px); nay đóng đúng chỗ và bọc 4 khối đó trong khung 1000px để giữ nguyên bề rộng.
 
 ## Sửa trang
 
