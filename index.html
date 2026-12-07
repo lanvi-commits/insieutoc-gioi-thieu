@@ -2109,6 +2109,160 @@ html:has(.ist-dlg[open]){overflow:hidden}
 #section_1062644557 figure.img{margin:0}
 #section_1062644557 .ist-fac-cap{display:block; padding:10px 12px 12px; font-size:14px; font-weight:600; line-height:1.4; color:#2B2B2B; text-align:center}
 </style>
+<style id="ist-gt-ct-css">
+/* CHANGE #gt-ct: nguyên văn #ist-contact-css bản trang chủ */
+/* CHANGE #contact-ui */
+#section_2012878433{--c-primary:#1673DD; --c-dark:#0B4FA8; --c-line:#D9E2EC; --c-muted:#5B6470; --c-ink:#111; --c-tint:#EAF5FE; background-color:#F4F8FD!important}
+#section_2012878433 #row-712739634{align-items:stretch}
+#section_2012878433 #col-1875495416, #section_2012878433 #col-1980111223{padding-bottom:0}
+#section_2012878433 #col-1875495416 > .col-inner, #section_2012878433 #col-1980111223 > .col-inner{height:100%; padding:30px 30px 28px!important; border:1px solid var(--c-line); border-radius:20px; background:#fff; box-shadow:0 10px 30px rgba(11,79,168,.08)}
+#section_2012878433 #col-1980111223 .is-border{display:none}
+#section_2012878433 h3.sem-title{margin:0 0 8px; font-size:20px; line-height:1.35; color:var(--c-ink); text-transform:none}
+#section_2012878433 h3.sem-title-form{color:var(--c-dark)}
+#section_2012878433 #col-1875495416 h3 + p{margin:0 0 20px!important; font-size:15px; line-height:1.7; color:#2B2B2B}
+address.ist-ct-list{display:grid; gap:12px; margin:0 0 22px; font-style:normal}  /* address.ist-nap (review_fix) đặt margin 0 */
+.ist-ct-row{display:flex; align-items:flex-start; gap:14px; margin:0}
+.ist-ct-row > span:last-child{display:flex; flex-wrap:wrap; align-items:baseline; gap:2px 6px; font-size:15px; line-height:1.5}
+.ist-ct-row small{flex:1 1 100%; font-size:12px; font-weight:600; letter-spacing:.04em; text-transform:uppercase; color:var(--c-muted)}
+.ist-ct-row a{color:var(--c-ink); font-weight:600}
+.ist-ct-row a:hover{color:var(--c-primary)}
+.ist-ct-sep{color:var(--c-muted)}
+.ist-ct-ico{flex:none; display:flex; align-items:center; justify-content:center; width:42px; height:42px; border-radius:12px; background:var(--c-tint)}
+.ist-ct-ico svg, .ist-ct-acts svg{width:20px; height:20px; fill:none; stroke:var(--c-primary); stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
+.ist-ct-acts{display:flex; flex-wrap:wrap; gap:10px; margin-top:auto}  /* nút xuống đáy thẻ, cân với thẻ form */
+#section_2012878433 #col-1875495416 > .col-inner{display:flex; flex-direction:column}
+.ist-ct-acts .ist-btn{flex:1 1 200px; min-height:48px; margin:0; padding:0 18px; border:0; border-radius:12px; background:linear-gradient(90deg,var(--c-primary),var(--c-dark)); color:#fff!important; font:700 15px/1.2 Montserrat,sans-serif; text-transform:none; letter-spacing:0; display:inline-flex; align-items:center; justify-content:center; gap:8px; text-decoration:none}
+.ist-ct-acts .ist-btn svg{stroke:#fff}
+.ist-ct-acts .ist-ct-ghost{border:1.5px solid var(--c-primary); background:#fff; color:var(--c-dark)!important}
+.ist-ct-acts .ist-ct-ghost svg{stroke:var(--c-primary)}
+.ist-ct-acts .ist-btn:hover{filter:brightness(1.06); box-shadow:0 8px 20px rgba(22,115,221,.25)}
+.ist-ct-acts .ist-ct-ghost:hover{background:var(--c-tint); filter:none}
+.ist-ct-acts .ist-btn:focus-visible, .ist-ct-row a:focus-visible{outline:2px solid var(--c-primary); outline-offset:2px}
+/* form CF7: 2 cột (Tên | Email), SĐT, Nội dung, nút — giữ nguyên trường */
+#section_2012878433 .wpcf7-form{display:grid; grid-template-columns:1fr 1fr; gap:14px 16px; margin-top:14px}
+#section_2012878433 .wpcf7-form > p{margin:0; grid-column:1 / -1}
+#section_2012878433 .wpcf7-form > p.ist-f2{grid-column:auto}
+#section_2012878433 .ist-req{color:#C4161C}
+#section_2012878433 .wpcf7-form input::placeholder{color:#9AA5B1}
+#section_2012878433 .wpcf7-form input[type=date]{color:var(--c-ink)}
+#section_2012878433 .wpcf7-form input[type=date]:invalid, #section_2012878433 .wpcf7-form input[type=date]:in-range:not(:valid){color:#9AA5B1}
+/* tải file: nút "Chọn file" + gợi ý định dạng + tên file đã chọn */
+.ist-ct-file{display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px}
+.ist-ct-flabel{flex:1 1 100%; font-size:14px; font-weight:600; color:var(--c-ink)}
+#section_2012878433 .ist-ct-file .wpcf7-form-control-wrap{margin:0}
+.ist-ct-fbtn{position:relative; display:inline-flex!important; align-items:center; min-height:42px; padding:0 18px; border:1px dashed var(--c-primary); border-radius:10px; background:var(--c-tint); color:var(--c-dark)!important; font-weight:600; cursor:pointer}
+.ist-ct-fbtn input{position:absolute; inset:0; width:100%; height:100%; opacity:0; cursor:pointer}
+.ist-ct-fbtn:focus-within{outline:2px solid var(--c-primary); outline-offset:2px}
+.ist-ct-fhint{font-size:13px; line-height:1.5; color:var(--c-muted)}
+.ist-ct-fhint b{color:var(--c-ink); font-weight:600}
+#section_2012878433 .wpcf7-form label{display:block; margin:0; font-size:14px; font-weight:600; color:var(--c-ink)}
+#section_2012878433 .wpcf7-form label br{display:none}
+#section_2012878433 .wpcf7-form-control-wrap{display:block; margin-top:6px}
+#section_2012878433 .wpcf7-form input.wpcf7-text, #section_2012878433 .wpcf7-form textarea{width:100%; height:46px; margin:0; padding:10px 14px; border:1px solid var(--c-line); border-radius:12px; background:#F8FAFD; box-shadow:none; font-size:15px; color:var(--c-ink); transition:border-color .2s, box-shadow .2s, background .2s}
+#section_2012878433 .wpcf7-form textarea{height:96px; min-height:96px; resize:vertical; line-height:1.5}
+#section_2012878433 .wpcf7-form input.wpcf7-text:focus, #section_2012878433 .wpcf7-form textarea:focus{border-color:var(--c-primary); background:#fff; box-shadow:0 0 0 3px rgba(22,115,221,.15); outline:0}
+#section_2012878433 .wpcf7-submit{width:100%; min-height:50px; margin:4px 0 0; border:0; border-radius:12px; background:linear-gradient(90deg,#E53935,#C4161C)!important; color:#fff; font:700 16px/1.2 Montserrat,sans-serif; text-transform:none; letter-spacing:0; box-shadow:0 8px 20px rgba(196,22,28,.25); cursor:pointer}  /* nút gửi màu đỏ (user 07/12) */
+#section_2012878433 .wpcf7-submit:hover{filter:brightness(1.06)}
+#section_2012878433 .wpcf7-form > p{position:relative}
+#section_2012878433 .wpcf7-spinner{position:absolute; top:50%; right:16px; margin:-12px 0 0}  /* CF7 chèn spinner inline sau nút 100% -> rơi xuống dòng, dư 32px */
+#section_2012878433 .wpcf7-submit:focus-visible{outline:2px solid #C4161C; outline-offset:2px}
+@media (max-width:549px){
+  #section_2012878433 #col-1875495416 > .col-inner, #section_2012878433 #col-1980111223 > .col-inner{padding:22px 18px!important; border-radius:16px}
+  #section_2012878433 .wpcf7-form{grid-template-columns:1fr}
+  #section_2012878433 .wpcf7-form > p.ist-f2{grid-column:1 / -1}
+}
+@media (max-width:549px){#section_2012878433 #col-1875495416{margin-bottom:16px}}  /* chỉ khi 2 cột xếp chồng */
+
+/* CHANGE #contact-promise: thẻ trái nền xanh + 5 cam kết */
+#section_2012878433 #col-1875495416 > .col-inner{border:0!important; background:linear-gradient(150deg,#1673DD 0%,#0B4FA8 100%)!important; color:#fff; box-shadow:0 14px 34px rgba(11,79,168,.25)!important}
+.ist-ct-title{margin:0 0 18px; font:700 24px/1.35 Montserrat,sans-serif; color:#fff}
+#section_2012878433 ul.ist-ct-promise{display:grid; gap:12px; margin:0 0 24px; padding:0; list-style:none}
+#section_2012878433 .ist-ct-promise li{display:flex; align-items:center; gap:12px; margin:0; font-size:15px; line-height:1.45; color:#fff; list-style:none}
+/* CHANGE #ct-check: nền tròn trắng + tick xanh thương hiệu, thay tròn vàng cam + tick đôi trắng (user 07/12) */
+.ist-ct-chk{flex:none; display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#fff; box-shadow:0 4px 10px rgba(11,79,168,.25)}
+.ist-ct-chk svg{width:18px; height:18px; fill:none; stroke:var(--c-primary); stroke-width:3; stroke-linecap:round; stroke-linejoin:round}
+#section_2012878433 h3.ist-ct-h{margin:0 0 14px; padding-top:20px; border-top:1px solid rgba(255,255,255,.22); font-size:16px; color:#fff}
+#section_2012878433 #col-1875495416 .ist-ct-row small{color:rgba(255,255,255,.72)}
+#section_2012878433 #col-1875495416 .ist-ct-row a{color:#fff}
+#section_2012878433 #col-1875495416 .ist-ct-row a:hover{color:#DCEFFB; text-decoration:underline}
+#section_2012878433 #col-1875495416 .ist-ct-sep{color:rgba(255,255,255,.6)}
+#section_2012878433 #col-1875495416 .ist-ct-ico{background:rgba(255,255,255,.14)}
+#section_2012878433 #col-1875495416 .ist-ct-ico svg{stroke:#fff}
+#section_2012878433 #col-1875495416 .ist-ct-acts .ist-btn{background:#fff; color:var(--c-dark)!important}
+#section_2012878433 #col-1875495416 .ist-ct-acts .ist-btn svg{stroke:var(--c-primary)}
+#section_2012878433 #col-1875495416 .ist-ct-acts .ist-ct-ghost{border:1.5px solid rgba(255,255,255,.85); background:transparent; color:#fff!important}
+#section_2012878433 #col-1875495416 .ist-ct-acts .ist-ct-ghost svg{stroke:#fff}
+#section_2012878433 #col-1875495416 .ist-ct-acts .ist-ct-ghost:hover{background:rgba(255,255,255,.12)}
+#section_2012878433 #col-1875495416 a:focus-visible{outline:2px solid #fff; outline-offset:2px}
+@media (max-width:549px){.ist-ct-title{font-size:20px}}
+/* CHANGE #contact-compact: thu gọn để cả khối nằm trong 1 màn hình desktop (user 07/12: "hơi to, cho nhỏ gọn lại") */
+#section_2012878433{padding-top:28px!important; padding-bottom:28px!important}
+#section_2012878433 #col-107070583 h2{margin-bottom:10px}
+#section_2012878433 #col-107070583 h2 + p{margin-top:0!important; margin-bottom:16px!important; font-size:15px!important}  /* bỏ margin-top:-10px inline: H2 và mô tả dính nhau (user 07/12) */
+#section_2012878433 #col-1875495416 > .col-inner, #section_2012878433 #col-1980111223 > .col-inner{padding:22px 24px 22px!important; border-radius:18px}
+.ist-ct-title{margin:0 0 12px; font-size:20px; line-height:1.3}
+#section_2012878433 ul.ist-ct-promise{gap:7px; margin:0 0 16px}
+#section_2012878433 .ist-ct-promise li{gap:10px; font-size:14px}
+.ist-ct-chk{width:24px; height:24px}
+.ist-ct-chk svg{width:14px; height:14px}
+#section_2012878433 h3.ist-ct-h{margin:0 0 10px; padding-top:14px; font-size:15px}
+address.ist-ct-list{gap:8px; margin:0 0 16px; padding-top:16px; border-top:1px solid rgba(255,255,255,.22)}  /* đường ngăn thay H3 đã xoá */
+.ist-ct-row{gap:10px}
+.ist-ct-ico{width:32px; height:32px; border-radius:9px}
+.ist-ct-ico svg{width:16px; height:16px}
+.ist-ct-row > span:last-child{font-size:14px; line-height:1.4}
+.ist-ct-row small{font-size:11px}
+.ist-ct-acts .ist-btn{min-height:42px; font-size:14px}
+.ist-ct-acts svg{width:17px; height:17px}
+#section_2012878433 h3.sem-title-form{margin:0 0 4px; font-size:18px}
+#section_2012878433 .wpcf7-form{gap:10px 14px; margin-top:0}
+#section_2012878433 .wpcf7-form label, .ist-ct-flabel{font-size:13px}
+#section_2012878433 .wpcf7-form-control-wrap{margin-top:4px}
+#section_2012878433 .wpcf7-form input.wpcf7-text{height:40px; padding:8px 12px; font-size:14px; border-radius:10px}
+#section_2012878433 .wpcf7-form textarea{height:64px; min-height:64px; padding:8px 12px; font-size:14px; border-radius:10px}
+.ist-ct-file{gap:6px 10px}
+.ist-ct-fbtn{min-height:36px; padding:0 14px; font-size:14px}
+.ist-ct-fhint{font-size:12px}
+#section_2012878433 .wpcf7-submit{min-height:44px; margin-top:2px; font-size:15px}
+/* CHANGE #contact-blue-wrap: 1 nền xanh chung cho cả 2 cột (nội dung trái + thẻ form trắng) (user 07/12).
+   Hàng #row-712739634 còn chứa cột H2 nên tô nền lên 2 cột: cùng 1 gradient kéo 200%, cột trái lấy nửa trái, cột phải nửa phải -> liền mạch */
+#section_2012878433 #col-1875495416, #section_2012878433 #col-1980111223{background:linear-gradient(150deg,#1673DD 0%,#0B4FA8 100%) 0 0 / 200% 100% no-repeat}
+#section_2012878433 #col-1875495416{padding:14px 10px 14px 14px; border-radius:20px 0 0 20px}
+#section_2012878433 #col-1980111223{padding:14px 14px 14px 10px; border-radius:0 20px 20px 0; background-position:100% 0}
+#section_2012878433 #col-1875495416 > .col-inner{background:transparent!important; box-shadow:none!important}
+#section_2012878433 #col-1980111223 > .col-inner{border:0; box-shadow:0 10px 30px rgba(6,22,46,.18)}
+/* CHANGE #contact-center: tiêu đề + cam kết + nút thành 1 cụm, căn giữa dọc bảng xanh (user 07/12) */
+#section_2012878433 #col-1875495416 > .col-inner{justify-content:center}
+#section_2012878433 #col-1875495416 .ist-ct-acts{margin-top:0}
+#section_2012878433 #col-1875495416 ul.ist-ct-promise{margin-bottom:24px}
+@media (max-width:549px){
+  #section_2012878433 #col-1875495416, #section_2012878433 #col-1980111223{background-image:linear-gradient(180deg,#1673DD 0%,#0B4FA8 100%); background-size:100% 200%}
+  #section_2012878433 #col-1875495416{margin-bottom:0; padding:6px 6px 0; border-radius:18px 18px 0 0}
+  #section_2012878433 #col-1980111223{padding:6px 12px 12px; border-radius:0 0 18px 18px; background-position:0 100%}
+}
+/* CHANGE #ct-cyan: nền bảng = cyan logo In Siêu Tốc #00A1E4 (user 07/12). Chữ, viền nút, vòng focus dùng --c-on.
+   Luật cặp màu BRAND.md muốn chữ navy trên cyan; user chọn chữ trắng (2,91:1) sau khi thử navy */
+#section_2012878433{--c-cyan:#00A1E4; --c-on:#FFFFFF}  /* chữ: navy #002E5A → #00152C (user "chữ hơi chìm") → TRẮNG (user 07/12 "text chuyển qua màu trắng"); trắng trên #00A1E4 = 2,91:1, dưới AA — user chọn, đã báo */
+#section_2012878433 #col-1875495416, #section_2012878433 #col-1980111223{background:var(--c-cyan)}
+#section_2012878433 #col-1875495416 > .col-inner{color:var(--c-on)}
+#section_2012878433 .ist-ct-title, #section_2012878433 .ist-ct-promise li{color:var(--c-on)}
+#section_2012878433 .ist-ct-title{font-weight:800}
+#section_2012878433 .ist-ct-promise li{font-weight:500}
+#section_2012878433 .ist-ct-chk{box-shadow:0 3px 8px rgba(0,46,90,.22)}
+#section_2012878433 #col-1875495416 .ist-ct-acts .ist-ct-ghost{border-color:var(--c-on); color:var(--c-on)!important}
+#section_2012878433 #col-1875495416 .ist-ct-acts .ist-ct-ghost svg{stroke:var(--c-on)}
+#section_2012878433 #col-1875495416 .ist-ct-acts .ist-ct-ghost:hover{background:rgba(255,255,255,.14)}
+#section_2012878433 #col-1875495416 a:focus-visible{outline-color:var(--c-on)}
+#section_2012878433 #col-1980111223 > .col-inner{box-shadow:0 10px 30px rgba(0,46,90,.2)}
+/* H2 chữ hoa + mô tả 15/14px như trang chủ (#ist-heading-fix, #ist-desc-css), chỉ trong khối này */
+#section_2012878433 h2.ist-h-up{text-transform:uppercase}
+#section_2012878433 p.ist-sec-desc{font-size:15px!important; line-height:1.7!important}
+@media (max-width:767px){#section_2012878433 p.ist-sec-desc{font-size:14px!important}}
+#section_2012878433 .ist-status{grid-column:1 / -1; margin:0; color:#2B2B2B}
+#section_2012878433 .ist-status.is-err{color:#C4161C}
+#section_2012878433 .ist-status:empty{display:none}
+#section_2012878433 .wpcf7-form input[aria-invalid=true]{border-color:#C4161C}
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-blank page-template-page-blank-php page page-id-2 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
@@ -3191,6 +3345,134 @@ document.addEventListener('focusout',function(e){var t=e.target; if(t.matches &&
 }
 </style>
 	</section>
+<!-- CHANGE #gt-ct: khối liên hệ như trang chủ (user 07/12) -->
+<section class="section" id="section_2012878433" data-ist="contact" aria-labelledby="h-section_2012878433">
+		<div class="section-bg fill" >
+									
+			
+
+		</div>
+
+		
+
+		<div class="section-content relative">
+			
+<div class="row row-small align-equal align-center"  id="row-712739634">
+
+	<div id="col-107070583" class="col small-12 large-12"  >
+				<div class="col-inner text-center"  >
+			
+			
+<h2 id="h-section_2012878433" class="ist-h-up"><span style="color: #079fe0;">Liên hệ và yêu cầu báo giá in ấn</span></h2>
+<p class="ist-sec-desc" style="font-size: 16px; margin-top: -10px; color: #555;">Đội ngũ chúng tôi luôn sẵn sàng lắng nghe và hỗ trợ bạn</p>
+		</div>
+				
+<style>
+#col-107070583 > .col-inner {
+  margin: 0px 0px -31px 0px;
+}
+</style>
+	</div>
+
+	
+
+	<div id="col-1875495416" class="col medium-6 small-12 large-6"  >
+				<div class="col-inner"  >
+			
+			
+<p class="ist-ct-title">Gửi yêu cầu ngay,<br>In Siêu Tốc tư vấn và báo giá miễn phí</p><ul class="ist-ct-promise"><li><span class="ist-ct-chk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Tư vấn &amp; thiết kế miễn phí</li><li><span class="ist-ct-chk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Kiểm tra file, tư vấn chất liệu phù hợp</li><li><span class="ist-ct-chk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Báo giá theo đúng ấn phẩm, chất liệu, số lượng</li><li><span class="ist-ct-chk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Nhận đơn gấp, số lượng ít</li><li><span class="ist-ct-chk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>In lại hoặc hoàn tiền 100% nếu lỗi do xưởng</li></ul>
+<!-- CHANGE #contact-ui -->
+<!-- CHANGE #contact-no-nap: xoá danh sách Địa chỉ / Hotline / Email trong bảng xanh (user 07/12); NAP vẫn ở chân trang -->
+<div class="ist-ct-acts">
+  <!-- CHANGE #contact-no-call: bỏ nút gọi (user 07/12) -->
+  <a class="ist-btn ist-btn-ghost ist-ct-ghost" href="https://maps.app.goo.gl/TiiY1ZoHibLPGK7Q7" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Chỉ đường đến cửa hàng</a>
+</div>
+		</div>
+				
+<style>
+#col-1875495416 > .col-inner {
+  padding: 20px 10px 20px 10px;
+}
+@media (min-width:550px) {
+  #col-1875495416 > .col-inner {
+    padding: 20px;
+  }
+}
+</style>
+	</div>
+
+	
+
+	<div id="col-1980111223" class="col medium-6 small-12 large-6"  >
+				<div class="col-inner"  >
+			
+	<div class="is-border"
+		style="border-color:rgb(7, 159, 224);border-radius:10px;border-width:2px 2px 2px 2px;">
+	</div>
+			
+<div class="wpcf7 no-js" id="wpcf7-f22972-p21687-o1" lang="vi" dir="ltr">
+<div class="screen-reader-response"><p role="status" aria-live="polite" aria-atomic="true"></p> <ul></ul></div>
+<form action="#" method="post" class="wpcf7-form init" enctype="multipart/form-data" aria-label="Form liên hệ" novalidate="novalidate" data-status="init">
+<div style="display: none;">
+<input type="hidden" name="_wpcf7" value="22972" />
+<input type="hidden" name="_wpcf7_version" value="5.9.8" />
+<input type="hidden" name="_wpcf7_locale" value="vi" />
+<input type="hidden" name="_wpcf7_unit_tag" value="wpcf7-f22972-p21687-o1" />
+<input type="hidden" name="_wpcf7_container_post" value="21687" />
+<input type="hidden" name="_wpcf7_posted_data_hash" value="" />
+</div>
+<p class="ist-f2"><label>Họ và tên <span class="ist-req" aria-hidden="true">*</span><br /><span class="wpcf7-form-control-wrap" data-name="your-name"><input class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" type="text" name="your-name" placeholder="Nhập họ và tên" aria-required="true" required autocomplete="name" aria-invalid="false" value="" /></span></label></p>
+<p class="ist-f2"><label>Số điện thoại <span class="ist-req" aria-hidden="true">*</span><br /><span class="wpcf7-form-control-wrap" data-name="your-phone"><input class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" type="tel" name="your-phone" placeholder="Nhập số điện thoại" aria-required="true" required autocomplete="tel" inputmode="tel" aria-invalid="false" value="" /></span></label></p>
+<p class="ist-f1"><label>Sản phẩm cần in<br /><span class="wpcf7-form-control-wrap" data-name="your-product"><input class="wpcf7-form-control wpcf7-text" type="text" name="your-product" placeholder="Nhập sản phẩm" list="ist-ct-svc" aria-invalid="false" value="" /></span></label></p>
+<p class="ist-f2"><label>Số lượng dự kiến<br /><span class="wpcf7-form-control-wrap" data-name="your-qty"><input class="wpcf7-form-control wpcf7-text" type="text" name="your-qty" placeholder="Nhập số lượng" inputmode="numeric" aria-invalid="false" value="" /></span></label></p>
+<p class="ist-f2"><label>Thời gian cần hàng<br /><span class="wpcf7-form-control-wrap" data-name="your-date"><input class="wpcf7-form-control wpcf7-text" type="text" name="your-date" placeholder="Chọn thời gian" data-ist-date aria-invalid="false" value="" /></span></label></p>
+<p class="ist-f1"><label>Ghi chú thêm<br /><span class="wpcf7-form-control-wrap" data-name="your-note"><textarea class="wpcf7-form-control wpcf7-textarea" name="your-note" rows="3" placeholder="Nhập yêu cầu khác nếu có (kích thước, chất liệu, gia công…)" aria-invalid="false"></textarea></span></label></p>
+<p class="ist-ct-file"><span class="ist-ct-flabel" id="ist-ct-fl">Tải lên file thiết kế</span><span class="wpcf7-form-control-wrap" data-name="your-file"><label class="ist-ct-fbtn"><input class="wpcf7-form-control wpcf7-file" type="file" name="your-file" accept=".ai,.pdf,.psd,.cdr,.eps,.svg,.png,.jpg,.jpeg" aria-labelledby="ist-ct-fl" aria-describedby="ist-ct-fh" aria-invalid="false" />Chọn file</label></span><span class="ist-ct-fhint" id="ist-ct-fh">Định dạng hỗ trợ: .ai, .pdf, .psd, .cdr,… (dưới 25MB)</span></p>
+<p class="ist-ct-submit"><input class="wpcf7-form-control wpcf7-submit has-spinner" type="submit" value="Gửi yêu cầu báo giá ngay" /></p><p class="ist-status" id="ist-ct-status" role="status" aria-live="polite"></p><p style="display: none !important;" class="akismet-fields-container" data-prefix="_wpcf7_ak_"><label>&#916;<textarea name="_wpcf7_ak_hp_textarea" cols="45" rows="8" maxlength="100"></textarea></label><input type="hidden" id="ak_js_1" name="_wpcf7_ak_js" value="232"/><script type="text/rocketlazyloadscript">document.getElementById( "ak_js_1" ).setAttribute( "value", ( new Date() ).getTime() );</script></p><div class="wpcf7-response-output" aria-hidden="true"></div>
+</form>
+</div>
+
+		</div>
+				
+<style>
+#col-1980111223 > .col-inner {
+  padding: 15px 20px 15px 20px;
+}
+</style>
+	</div>
+
+	
+</div>
+		</div>
+
+		
+<style>
+#section_2012878433 {
+  padding-top: 40px;
+  padding-bottom: 40px;
+  background-color: rgb(242, 242, 242);
+}
+</style>
+	</section>
+<script id="ist-gt-ct-js">
+/* CHANGE #gt-ct: form liên hệ — kiểm lỗi như popup báo giá, không gửi lead thật (bản sao không có CF7) */
+(function(){
+  var f=document.querySelector('#section_2012878433 form'); if(!f) return;
+  var st=document.getElementById('ist-ct-status'), file=f.querySelector('input[type=file]');
+  file && file.addEventListener('change',function(){ st.className='ist-status'; st.textContent=file.files.length?('Đã chọn file: '+file.files[0].name):''; });
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var miss=[];
+    [['your-name','họ và tên'],['your-phone','số điện thoại']].forEach(function(p){
+      var el=f.elements[p[0]], v=el.value.trim(), ok=v!=='' && (p[0]!=='your-phone' || /^[0-9 +.]{9,15}$/.test(v));
+      el.setAttribute('aria-invalid', ok?'false':'true'); if(!ok) miss.push(p[1]);
+    });
+    if(miss.length){ st.className='ist-status is-err'; st.textContent='Vui lòng điền '+miss.join(', ')+'.'; f.querySelector('[aria-invalid=true]').focus(); return; }
+    st.className='ist-status'; st.textContent='Bản demo: form chưa nối máy chủ nên chưa gửi đi. Gọi 0903 79 68 29 hoặc Chat Zalo để nhận báo giá ngay.';
+  });
+})();
+</script>
+
 	
 </div>
 

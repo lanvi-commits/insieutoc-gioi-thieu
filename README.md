@@ -50,6 +50,7 @@ Kiểm 07/12/2026: chiều cao desktop 1366px = 7.274px, bằng trang thật; mo
 - 07/12: H2 "KHÁCH HÀNG TIÊU BIỂU" → "KHÁCH HÀNG TIÊU BIỂU CỦA CHÚNG TÔI".
 - 07/12: Mobile — rút khoảng CEO → Định hướng (96px → 56px) và logo → Hoạt động (90px → 50px); desktop giữ nguyên.
 - 07/12: Alt ảnh — ảnh 337 khối Tầm nhìn (chỉ alt) + 5 ảnh Các hoạt động alt rỗng → alt mô tả; 6 ảnh Các hoạt động bọc figure + figcaption như trang chủ (alt_fix.py). Đổi tên file ảnh làm trên WordPress live.
+- 07/12: Thêm khối "Liên hệ và yêu cầu báo giá in ấn" như trang chủ, cuối trang sau Các hoạt động (ct_fix.py). Form không gửi lead thật: kiểm Họ tên + SĐT rồi báo "Bản demo".
 
 ## Sửa trang
 
