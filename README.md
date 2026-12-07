@@ -20,6 +20,7 @@ Kiểm 07/12/2026: chiều cao desktop 1366px = 7.274px, bằng trang thật; mo
 - 07/12/2026: bỏ breadcrumb thứ hai (dòng "Trang chủ / Giới thiệu" gõ tay ở đầu nội dung, không có schema, link `/` trỏ nhầm trên GitHub Pages); giữ breadcrumb của theme (có `BreadcrumbList`).
 - 07/12/2026: đổi thứ tự khối theo flow user: Giới thiệu → Sứ mệnh → Tầm nhìn → Giá trị cốt lõi → Hành trình phát triển → Về CEO Phạm Đăng Hưng → Thành tựu đạt được → Định hướng phát triển công ty → Cảm nhận khách hàng → Khách hàng tiêu biểu → Các hoạt động tại In Siêu Tốc. Khối "Dịch vụ của chúng tôi" không có trong flow nên tạm để cuối. Bản gốc có thẻ `<div>` ảnh Hành trình không đóng, làm 4 khối Định hướng → Hoạt động nằm lọt trong nó (rộng 1000px); nay đóng đúng chỗ và bọc 4 khối đó trong khung 1000px để giữ nguyên bề rộng.
 - 07/12/2026: trong khối Sứ mệnh/Tầm nhìn đưa **Tầm nhìn lên trước Sứ mệnh** (flow: Giới thiệu → Tầm nhìn → Sứ mệnh).
+- 07/12/2026: **hero banner** (sketch user duyệt), chèn sau breadcrumb. Nền xanh nhạt #EAF5FE + font/nút theo hero bản sao trang chủ. Nội dung lấy từ chính trang: H1 "Giới thiệu về Công ty In Siêu Tốc VN" (theo thẻ title), câu đầu khối Giới thiệu, 3 chỉ số khối Thành tựu (200.000+ · 50.000+ · 10+ năm), 3 ảnh khối Các hoạt động; điểm Google 5,0/5 (364 lượt) theo số user gửi 06/12. Nút Chat Zalo 0903 79 68 29 + "Xem video giới thiệu" (cuộn tới video khối Giới thiệu). Tiêu đề cũ "Giới thiệu In Siêu Tốc" đổi H1 → H2, giữ nguyên cỡ chữ và in hoa. Mobile chỉ hiện 1 ảnh. Script dựng: `hero_fix.py` (ngoài repo).
 
 ## Sửa trang
 
