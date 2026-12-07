@@ -68,3 +68,4 @@ Kiểm 07/12/2026: chiều cao desktop 1366px = 7.274px, bằng trang thật; mo
 
 Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 07/12: Nền hero xanh nhạt đậm 1 nấc #EAF5FE → #DCEEFC (quầng #CFEAFB → #C6E4FA) như bản trang chủ (hero_fix.py; token trong #ist-gt-popup-css do popup_fix.py chép từ trang chủ — dựng lại với trang chủ mới là ra đúng màu này).
+- 07/12: Mobile (≤767px) rút khoảng Hành trình → Dịch vụ: bỏ đệm dưới 40px của Hành trình, đệm trên Dịch vụ 30 → 20px (thẻ timeline cao nhất → H2: 74 → 24px; thẻ cuối: 176 → 126px — phần còn lại do bậc thang so le 40px/thẻ, giữ để khớp đường SVG). Rule nằm trong khối mobile #ist-gt-tl-css (tl_mobile_fix.py).
