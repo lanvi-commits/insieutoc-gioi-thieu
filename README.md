@@ -45,6 +45,8 @@ Kiểm 07/12/2026: chiều cao desktop 1366px = 7.274px, bằng trang thật; mo
 - 07/12: Về CEO — rút khoảng trống phía trên (100px → 60px); desktop ảnh cao bằng cột chữ, bo 24px, 2 cột cách 40px (ceo_fix.py).
 - 07/12: H2 "HÀNH TRÌNH PHÁT TRIỂN CỦA IN SIÊU TỐC" → "HÀNH TRÌNH PHÁT TRIỂN".
 - 07/12: Định hướng phát triển — gom 3 mảnh rời về 1 section; mô tả canh giữa 760px, 3 ý thành 3 thẻ (icon + 01/02/03), đoạn kết thành hộp nhấn; chữ nguyên văn (dh_fix.py).
+- 07/12: Cảm nhận khách hàng = khối đánh giá trang chủ (tab Đánh giá | Hình ảnh, 9 thẻ, slider), nút Xem thêm dùng onclick (rv_fix.py); rút khoảng cách Định hướng → Cảm nhận 70px → 40px.
+- 07/12: Khách hàng tiêu biểu = 1 dòng logo chạy + mô tả khi rê như trang chủ, giữ vị trí khối (pt_fix.py); rút khoảng cách phía trên 90px → 60px.
 
 ## Sửa trang
 

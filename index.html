@@ -2036,6 +2036,72 @@ html:has(.ist-dlg[open]){overflow:hidden}
   #dinh-huong-phat-trien .ist-dh-close{padding:16px 18px; font-size:15px}
 }
 </style>
+<style id="ist-gt-rv-css">
+/* CHANGE #gt-rv: lọc selector .ist-rv* từ #ist-svc-css + #ist-review-css bản trang chủ */
+.ist-rv{margin:0 0 26px}
+.ist-rv-tabs{display:flex; justify-content:center; gap:8px; margin:0 0 22px}
+.ist-rv-tabs [role=tab]{min-height:0; margin:0; padding:10px 24px; border:1px solid var(--brand-line); border-radius:999px; background:var(--brand-surface); color:var(--brand-primary-dark); font:600 15px/1.2 Montserrat,sans-serif; text-transform:none; letter-spacing:0; cursor:pointer}
+.ist-rv-tabs [role=tab][aria-selected=true]{border-color:var(--brand-primary); background:var(--brand-primary); color:var(--brand-surface)}
+.ist-rv-tabs [role=tab]:focus-visible{outline:2px solid var(--brand-primary); outline-offset:2px}
+.ist-rv-track{display:grid; grid-auto-flow:column; grid-auto-columns:calc((100% - 2*24px)/3); gap:24px; padding:6px 4px 12px; overflow-x:auto; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; overscroll-behavior-x:contain}
+.ist-rv-track::-webkit-scrollbar{display:none}
+.ist-rv-track:focus-visible{outline:2px solid var(--brand-primary); outline-offset:4px}
+.ist-rv-card{position:relative; display:flex; flex-direction:column; padding:26px 24px 20px; border:1px solid var(--brand-line); border-radius:var(--brand-radius-lg); background:var(--brand-surface); box-shadow:0 6px 20px rgba(11,79,168,.08); scroll-snap-align:start; text-align:left}
+.ist-rv-q{position:absolute; top:18px; right:20px; width:40px; height:40px; fill:#DCEFFB}
+.ist-rv .ist-rv-stars{margin:0; color:#F5A623; font-size:18px; letter-spacing:2px; line-height:1}
+.ist-rv .ist-rv-text{flex:1; margin:14px 0 18px; font-size:15px; line-height:1.7; color:#2B2B2B}
+.ist-rv-who{display:flex; align-items:center; gap:12px; padding-top:16px; border-top:1px solid var(--brand-line)}
+.ist-rv-who img{flex:none; width:48px; height:48px; border-radius:50%; object-fit:cover; background:#EEF3FB}
+.ist-rv-who > span{display:flex; flex-direction:column; gap:2px; font-size:13px; line-height:1.4; color:#5B6470}
+.ist-rv-name{font-size:15px; color:#111}
+.ist-rv-track.ist-rv-gal{grid-auto-columns:calc((100% - 2*20px)/3); gap:20px}
+#ist-rv-p2{max-width:900px; margin:0 auto}
+.ist-rv-panel.is-one .ist-svc-nav{display:none}
+.ist-rv-ph{display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; aspect-ratio:9/16; scroll-snap-align:start; border:2px dashed #B9C7D8; border-radius:var(--brand-radius-lg); background:#F7FAFD; color:#5B6470; font-size:14px; line-height:1.5; text-align:center}
+.ist-rv-ph svg{width:40px; height:40px; fill:none; stroke:#7891B0; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round}
+@media (max-width:1023px){
+  .ist-rv-track{grid-auto-columns:calc((100% - 24px)/2)}
+  .ist-rv-track.ist-rv-gal{grid-auto-columns:calc((100% - 2*20px)/3)}
+}
+@media (max-width:767px){
+  .ist-rv-track{grid-auto-columns:calc(100% - 36px); gap:16px}
+  .ist-rv-track.ist-rv-gal{grid-auto-columns:calc((100% - 12px)/2.3); gap:12px}
+  .ist-rv-card{padding:22px 18px 18px}
+}
+.ist-rv blockquote.ist-rv-text{margin:14px 0 18px; padding:0; border:0; background:none; font-style:normal}
+.ist-rv blockquote.ist-rv-text p{margin:0; font-size:15px; line-height:1.7; color:#2B2B2B; font-style:normal}
+.ist-rv cite.ist-rv-name{font-style:normal; font-weight:700; font-size:15px; color:#111}
+#section_2023425463{padding-top:0!important}  /* user 07/12: khoảng cách Định hướng → Cảm nhận hơi xa (70px → 40px) */
+</style>
+<style id="ist-gt-pt-css">
+/* CHANGE #gt-pt: lọc .ist-pt-* từ #ist-partners-css bản trang chủ */
+#section_958943214{--pt-ink:#4A5A70; --pt-line:#E3EAF3; z-index:2; padding-top:0!important}  /* tooltip thò xuống khối sau: nổi trên section-bg của khối đó */
+@keyframes ist-pt-run{to{transform:translateX(-50%)}}
+.ist-pt-view{position:relative; overflow-x:clip; overflow-y:visible}
+.ist-pt-view::before, .ist-pt-view::after{content:""; position:absolute; top:0; bottom:0; z-index:2; width:min(8vw,90px); pointer-events:none}
+.ist-pt-view::before{left:0; background:linear-gradient(90deg,#fff,rgba(255,255,255,0))}
+.ist-pt-view::after{right:0; background:linear-gradient(270deg,#fff,rgba(255,255,255,0))}
+.ist-pt-belt{display:flex; width:max-content; animation:ist-pt-run 48s linear infinite}
+.ist-pt-view:hover .ist-pt-belt, .ist-pt-view:focus-within .ist-pt-belt{animation-play-state:paused}
+.ist-pt-list{display:flex; align-items:center; margin:0; padding:0; list-style:none}
+.ist-pt-item{position:relative; display:flex; align-items:center; justify-content:center; height:76px; margin:0; padding:0 30px; cursor:default; outline:0}
+.ist-pt-item img{width:auto; max-width:140px; height:auto; max-height:52px; filter:grayscale(1); opacity:.5; transition:filter .25s ease-out, opacity .25s ease-out}
+.ist-pt-item:hover img, .ist-pt-item:focus img{filter:none; opacity:1}
+.ist-pt-item:focus-visible{box-shadow:inset 0 0 0 2px #1E73BE; border-radius:10px}
+.ist-pt-tip{position:absolute; top:calc(100% + 4px); left:50%; z-index:5; width:max-content; max-width:220px; padding:9px 12px; border:1px solid var(--pt-line); border-radius:10px; background:#fff; box-shadow:0 8px 22px rgba(11,79,168,.14); color:#5B6470; font-size:13px; line-height:1.45; text-align:center; opacity:0; visibility:hidden; transform:translate(-50%,4px); transition:opacity .2s ease-out, transform .2s ease-out, visibility 0s .2s; pointer-events:none}
+.ist-pt-tip b{display:block; color:#111; font-size:14px}
+.ist-pt-item:hover .ist-pt-tip, .ist-pt-item:focus .ist-pt-tip{opacity:1; visibility:visible; transform:translate(-50%,0); transition:opacity .2s ease-out, transform .2s ease-out, visibility 0s}
+@media (max-width:767px){
+  .ist-pt-item{height:60px; padding:0 20px}
+  .ist-pt-item img{max-width:104px; max-height:40px}
+  .ist-pt-belt{animation-duration:36s}
+}
+@media (prefers-reduced-motion:reduce){
+  .ist-pt-belt{animation:none}
+  .ist-pt-view{overflow-x:auto; overflow-y:visible; scrollbar-width:none}
+  .ist-pt-copy{display:none}
+}
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-blank page-template-page-blank-php page page-id-2 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
@@ -2725,396 +2791,110 @@ document.addEventListener('focusout',function(e){var t=e.target; if(t.matches &&
 	</div>
 	
 <div class="row row-small align-equal align-center"  id="row-2057614609">
-
 	<div id="col-1943628481" class="col small-12 large-12"  >
-				<div class="col-inner"  >
-			
-			
-<div class="slider-wrapper relative hide-for-small" id="slider-90144222" >
-    <div class="slider slider-nav-circle slider-nav-large slider-nav-light slider-style-normal"
-        data-flickity-options='{
-            "cellAlign": "center",
-            "imagesLoaded": true,
-            "lazyLoad": 1,
-            "freeScroll": false,
-            "wrapAround": true,
-            "autoPlay": 6000,
-            "pauseAutoPlayOnHover" : true,
-            "prevNextButtons": true,
-            "contain" : true,
-            "adaptiveHeight" : true,
-            "dragThreshold" : 10,
-            "percentPosition": true,
-            "pageDots": true,
-            "rightToLeft": false,
-            "draggable": true,
-            "selectedAttraction": 0.1,
-            "parallax" : 0,
-            "friction": 0.6        }'
-        >
-        
-<div class="row align-equal"  id="row-895661052">
-
-	<div id="col-848780274" class="col medium-4 small-12 large-4"  >
-				<div class="col-inner box-shadow-1 box-shadow-2-hover" style="background-color:rgb(255, 255, 255);" >
-			
-			
-  <div class="icon-box testimonial-box icon-box-center home-testimonial text-center">
-                <div class="icon-box-img testimonial-image circle" style="width: 80px">
-              <img decoding="async" width="90" height="90" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2090%2090'%3E%3C/svg%3E" class="attachment-thumbnail size-thumbnail" alt="" data-lazy-src="wp-content/uploads/2021/11/testimonial-1.png" /><noscript><img decoding="async" width="90" height="90" src="wp-content/uploads/2021/11/testimonial-1.png" class="attachment-thumbnail size-thumbnail" alt="" /></noscript>        </div>
-                <div class="icon-box-text p-last-0">
-          <div class="star-rating"><span style="width:100%"><strong class="rating"></strong></span></div>  				<div class="testimonial-text line-height-small italic test_text first-reset last-reset is-italic">
-            
-<p style="font-size: 1.2rem; font-weight: bold; margin-bottom: 5px; font-style: normal;">Đậu Thị Kim Nhung</p>
-<p style="font-size: 14px; font-style: normal;">Trưởng phòng marketing bán lẻ tại Vietcombank</p>
-<p style="font-style: normal;">Vietcombank luôn tin tưởng sử dụng dịch vụ in ấn túi giấy, in tờ rơi tại In Siêu Tốc VN. Mặc dù đơn hàng lớn nhưng In Siêu Tốc VN luôn hoàn thành nhanh chóng đúng hẹn, màu sắc đẹp.</p>
-          </div>
-          <div class="testimonial-meta pt-half">
-             <strong class="testimonial-name test_name"></strong>
-                          <span class="testimonial-company test_company"></span>
-          </div>
-        </div>
+		<div class="col-inner"  >
+<!-- CHANGE #gt-rv: khối đánh giá như trang chủ + nút Xem thêm onclick (user 07/12) -->
+<div class="ist-svc ist-rv" id="ist-rv">
+  <div class="ist-rv-tabs" role="tablist" aria-label="Khách hàng nói gì về In Siêu Tốc VN">
+    <button type="button" role="tab" id="ist-rv-t1" aria-selected="true" aria-controls="ist-rv-p1">Đánh giá</button>
+    <button type="button" role="tab" id="ist-rv-t2" aria-selected="false" aria-controls="ist-rv-p2" tabindex="-1">Hình ảnh</button>
   </div>
-
-  
-		</div>
-				
-<style>
-#col-848780274 > .col-inner {
-  padding: 10px 10px 10px 10px;
-}
-</style>
-	</div>
-
-	
-
-	<div id="col-1639442561" class="col medium-4 small-12 large-4"  >
-				<div class="col-inner box-shadow-1 box-shadow-2-hover" style="background-color:rgb(255, 255, 255);" >
-			
-			
-  <div class="icon-box testimonial-box icon-box-center home-testimonial text-center">
-                <div class="icon-box-img testimonial-image circle" style="width: 80px">
-              <img decoding="async" width="90" height="90" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2090%2090'%3E%3C/svg%3E" class="attachment-thumbnail size-thumbnail" alt="" data-lazy-src="wp-content/uploads/2021/11/testimonial-2.png" /><noscript><img decoding="async" width="90" height="90" src="wp-content/uploads/2021/11/testimonial-2.png" class="attachment-thumbnail size-thumbnail" alt="" /></noscript>        </div>
-                <div class="icon-box-text p-last-0">
-          <div class="star-rating"><span style="width:100%"><strong class="rating"></strong></span></div>  				<div class="testimonial-text line-height-small italic test_text first-reset last-reset is-italic">
-            
-<p style="font-size: 1.2rem; font-weight: bold; margin-bottom: 5px; font-style: normal;">Nguyễn Quang Trí</p>
-<p style="font-size: 14px; font-style: normal;">Giám đốc marketing tại Masan Consumer</p>
-<p style="font-style: normal;">Chất lượng hoàn hảo. Đội ngũ kỹ thuật luôn cung cấp bản in tem nhãn, in decal sản phẩm đẹp, sắc nét nhất có thể. Masan luôn tin tưởng sử dụng dịch vụ in ấn của In Siêu Tốc VN.</p>
-          </div>
-          <div class="testimonial-meta pt-half">
-             <strong class="testimonial-name test_name"></strong>
-                          <span class="testimonial-company test_company"></span>
-          </div>
-        </div>
+  <div class="ist-rv-panel" id="ist-rv-p1" role="tabpanel" aria-labelledby="ist-rv-t1">
+    <div class="ist-rv-track" id="ist-rv-track" tabindex="0" role="region" aria-label="9 đánh giá của khách hàng, cuộn ngang để xem thêm">
+      <article class="ist-rv-card"><svg class="ist-rv-q" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6C6.5 7.2 4.5 9.9 4.5 13.3V18h5.6v-5.6H7.4c.1-2 1.3-3.6 3.2-4.4L9.5 6zm9 0c-3 1.2-5 3.9-5 7.3V18h5.6v-5.6h-2.7c.1-2 1.3-3.6 3.2-4.4L18.5 6z"/></svg><p class="ist-rv-stars" aria-label="5 trên 5 sao">★★★★★</p><blockquote class="ist-rv-text"><p>Vietcombank luôn tin tưởng sử dụng dịch vụ in ấn túi giấy, in tờ rơi tại In Siêu Tốc VN. Mặc dù đơn hàng lớn nhưng In Siêu Tốc VN luôn hoàn thành nhanh chóng đúng hẹn, màu sắc đẹp.</p></blockquote><footer class="ist-rv-who"><img src="wp-content/uploads/2021/11/testimonial-1.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span><cite class="ist-rv-name">Đậu Thị Kim Nhung</cite><span>Trưởng phòng marketing bán lẻ tại Vietcombank</span></span></footer></article>
+      <article class="ist-rv-card"><svg class="ist-rv-q" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6C6.5 7.2 4.5 9.9 4.5 13.3V18h5.6v-5.6H7.4c.1-2 1.3-3.6 3.2-4.4L9.5 6zm9 0c-3 1.2-5 3.9-5 7.3V18h5.6v-5.6h-2.7c.1-2 1.3-3.6 3.2-4.4L18.5 6z"/></svg><p class="ist-rv-stars" aria-label="5 trên 5 sao">★★★★★</p><blockquote class="ist-rv-text"><p>Chất lượng hoàn hảo. Đội ngũ kỹ thuật luôn cung cấp bản in tem nhãn, in decal sản phẩm đẹp, sắc nét nhất có thể. Masan luôn tin tưởng sử dụng dịch vụ in ấn của In Siêu Tốc VN.</p></blockquote><footer class="ist-rv-who"><img src="wp-content/uploads/2021/11/testimonial-2.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span><cite class="ist-rv-name">Nguyễn Quang Trí</cite><span>Giám đốc marketing tại Masan Consumer</span></span></footer></article>
+      <article class="ist-rv-card"><svg class="ist-rv-q" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6C6.5 7.2 4.5 9.9 4.5 13.3V18h5.6v-5.6H7.4c.1-2 1.3-3.6 3.2-4.4L9.5 6zm9 0c-3 1.2-5 3.9-5 7.3V18h5.6v-5.6h-2.7c.1-2 1.3-3.6 3.2-4.4L18.5 6z"/></svg><p class="ist-rv-stars" aria-label="5 trên 5 sao">★★★★★</p><blockquote class="ist-rv-text"><p>Tiki rất hài lòng khi hợp tác với In Siêu Tốc VN để hoàn thành đơn đặt hàng in ấn tài liệu quảng cáo. Quá trình đặt hàng cực kỳ đơn giản và chất lượng vượt trội. In Siêu Tốc VN có thể mong đợi nhận được nhiều đơn đặt hàng hơn từ Tiki trong tương lai.</p></blockquote><footer class="ist-rv-who"><img src="wp-content/uploads/2021/11/testimonial-3.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span><cite class="ist-rv-name">Lê Quang Tùng</cite><span>Giám đốc Marketing của Tiki</span></span></footer></article>
+      <article class="ist-rv-card"><svg class="ist-rv-q" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6C6.5 7.2 4.5 9.9 4.5 13.3V18h5.6v-5.6H7.4c.1-2 1.3-3.6 3.2-4.4L9.5 6zm9 0c-3 1.2-5 3.9-5 7.3V18h5.6v-5.6h-2.7c.1-2 1.3-3.6 3.2-4.4L18.5 6z"/></svg><p class="ist-rv-stars" aria-label="5 trên 5 sao">★★★★★</p><blockquote class="ist-rv-text"><p>tôi là cty Dreamchef Vina ở Bình Dương, Insieutoc là nhà cung cấp lâu năm của chúng tôi, các sản phẩm tem nhãn, hộp màu luôn đáp ứng tốt yêu cầu xuất khẩu Mỹ, Nhật, Hàn. Giao hàng đúng hẹn, giám đốc sẵn sàng hỗ trợ khi có phát sinh hàng gấp.</p></blockquote><footer class="ist-rv-who"><img src="wp-content/uploads/2026/03/unnamed.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span><cite class="ist-rv-name">An Nguyen</cite></span></footer></article>
+      <article class="ist-rv-card"><svg class="ist-rv-q" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6C6.5 7.2 4.5 9.9 4.5 13.3V18h5.6v-5.6H7.4c.1-2 1.3-3.6 3.2-4.4L9.5 6zm9 0c-3 1.2-5 3.9-5 7.3V18h5.6v-5.6h-2.7c.1-2 1.3-3.6 3.2-4.4L18.5 6z"/></svg><p class="ist-rv-stars" aria-label="5 trên 5 sao">★★★★★</p><blockquote class="ist-rv-text"><p>In Siêu Tốc luôn cập nhật những công nghệ in ấn mới nhất, mang đến những sản phẩm chất lượng cao và đa dạng cho khách hàng.</p></blockquote><footer class="ist-rv-who"><img src="wp-content/uploads/2026/03/44b69836eac20e0fcb91ac07696f8b28.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span><cite class="ist-rv-name">Thảo Nguyễn</cite></span></footer></article>
+      <article class="ist-rv-card"><svg class="ist-rv-q" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6C6.5 7.2 4.5 9.9 4.5 13.3V18h5.6v-5.6H7.4c.1-2 1.3-3.6 3.2-4.4L9.5 6zm9 0c-3 1.2-5 3.9-5 7.3V18h5.6v-5.6h-2.7c.1-2 1.3-3.6 3.2-4.4L18.5 6z"/></svg><p class="ist-rv-stars" aria-label="5 trên 5 sao">★★★★★</p><blockquote class="ist-rv-text"><p>Bên mình đã in rất nhiều sản phẩm của bên đây và chất lượng thì khỏi phải chê, từ tờ bướm, túi đựng, decal, fomex, bạt hiflex cực kỳ chất lượng đã vậy còn hỗ trợ nhiệt tình</p></blockquote><footer class="ist-rv-who"><img src="wp-content/uploads/2026/03/unnamed-1.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span><cite class="ist-rv-name">Sam Nguyen</cite></span></footer></article>
+      <article class="ist-rv-card"><svg class="ist-rv-q" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6C6.5 7.2 4.5 9.9 4.5 13.3V18h5.6v-5.6H7.4c.1-2 1.3-3.6 3.2-4.4L9.5 6zm9 0c-3 1.2-5 3.9-5 7.3V18h5.6v-5.6h-2.7c.1-2 1.3-3.6 3.2-4.4L18.5 6z"/></svg><p class="ist-rv-stars" aria-label="5 trên 5 sao">★★★★★</p><blockquote class="ist-rv-text"><p>Vật liệu tốt, màu bền đẹp, in sắc nét. Nhân viên hỗ trợ nhiệt tình, hết mình. Điểm 10 cho chất lượng 😀</p></blockquote><footer class="ist-rv-who"><img src="wp-content/uploads/2026/03/10914952.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span><cite class="ist-rv-name">Trương Đình Lựu</cite></span></footer></article>
+      <article class="ist-rv-card"><svg class="ist-rv-q" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6C6.5 7.2 4.5 9.9 4.5 13.3V18h5.6v-5.6H7.4c.1-2 1.3-3.6 3.2-4.4L9.5 6zm9 0c-3 1.2-5 3.9-5 7.3V18h5.6v-5.6h-2.7c.1-2 1.3-3.6 3.2-4.4L18.5 6z"/></svg><p class="ist-rv-stars" aria-label="5 trên 5 sao">★★★★★</p><blockquote class="ist-rv-text"><p>In nhanh, nét, đẹp ưng ý. Anh chị nhân viên hộ trợ nhiệt tình. Có nhu cầu sẽ quay lại ủng hộ tiếp nữa.</p></blockquote><footer class="ist-rv-who"><img src="wp-content/uploads/2026/03/10914952.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span><cite class="ist-rv-name">Tiên Lâm</cite></span></footer></article>
+      <article class="ist-rv-card"><svg class="ist-rv-q" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6C6.5 7.2 4.5 9.9 4.5 13.3V18h5.6v-5.6H7.4c.1-2 1.3-3.6 3.2-4.4L9.5 6zm9 0c-3 1.2-5 3.9-5 7.3V18h5.6v-5.6h-2.7c.1-2 1.3-3.6 3.2-4.4L18.5 6z"/></svg><p class="ist-rv-stars" aria-label="5 trên 5 sao">★★★★★</p><blockquote class="ist-rv-text"><p>Fomex in sắc nét, chất lượng, giao hàng nhanh và còn hỗ trợ hết mức, tiệm quá dễ thương.</p></blockquote><footer class="ist-rv-who"><img src="wp-content/uploads/2026/03/unnamed-2.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span><cite class="ist-rv-name">Trieu Nguyen</cite></span></footer></article>
+    </div>
+    <div class="ist-svc-nav">
+      <button type="button" class="ist-svc-arrow" data-dir="-1" aria-controls="ist-rv-track" aria-label="Xem đánh giá trước"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <div class="ist-svc-dots" aria-hidden="true"></div>
+      <button type="button" class="ist-svc-arrow" data-dir="1" aria-controls="ist-rv-track" aria-label="Xem thêm đánh giá"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
   </div>
-
-  
-		</div>
-				
-<style>
-#col-1639442561 > .col-inner {
-  padding: 10px 10px 10px 10px;
-}
-</style>
-	</div>
-
-	
-
-	<div id="col-1432427360" class="col medium-4 small-12 large-4"  >
-				<div class="col-inner box-shadow-1 box-shadow-2-hover" style="background-color:rgb(255, 255, 255);" >
-			
-			
-  <div class="icon-box testimonial-box icon-box-center home-testimonial text-center">
-                <div class="icon-box-img testimonial-image circle" style="width: 80px">
-              <img decoding="async" width="90" height="90" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2090%2090'%3E%3C/svg%3E" class="attachment-thumbnail size-thumbnail" alt="" data-lazy-src="wp-content/uploads/2021/11/testimonial-3.png" /><noscript><img decoding="async" width="90" height="90" src="wp-content/uploads/2021/11/testimonial-3.png" class="attachment-thumbnail size-thumbnail" alt="" /></noscript>        </div>
-                <div class="icon-box-text p-last-0">
-          <div class="star-rating"><span style="width:100%"><strong class="rating"></strong></span></div>  				<div class="testimonial-text line-height-small italic test_text first-reset last-reset is-italic">
-            
-<p style="font-size: 1.2rem; font-weight: bold; margin-bottom: 5px; font-style: normal;">Lê Quang Tùng</p>
-<p style="font-size: 14px; font-style: normal;">Giám đốc Marketing của Tiki</p>
-<p style="font-style: normal;">Tiki rất hài lòng khi hợp tác với In Siêu Tốc VN để hoàn thành đơn đặt hàng in ấn tài liệu quảng cáo. Quá trình đặt hàng cực kỳ đơn giản và chất lượng vượt trội. In Siêu Tốc VN có thể mong đợi nhận được nhiều đơn đặt hàng hơn từ Tiki trong tương lai.</p>
-          </div>
-          <div class="testimonial-meta pt-half">
-             <strong class="testimonial-name test_name"></strong>
-                          <span class="testimonial-company test_company"></span>
-          </div>
-        </div>
+  <div class="ist-rv-panel" id="ist-rv-p2" role="tabpanel" aria-labelledby="ist-rv-t2" hidden>
+    <div class="ist-rv-track ist-rv-gal" id="ist-rv-gal" tabindex="0" role="region" aria-label="Ảnh khách hàng, cuộn ngang để xem thêm">
+      <div class="ist-rv-ph"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="M21 16l-5-5-8 8"/></svg><span>Ảnh khách hàng<br>chờ bổ sung</span></div>
+      <div class="ist-rv-ph"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="M21 16l-5-5-8 8"/></svg><span>Ảnh khách hàng<br>chờ bổ sung</span></div>
+      <div class="ist-rv-ph"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="M21 16l-5-5-8 8"/></svg><span>Ảnh khách hàng<br>chờ bổ sung</span></div>
+      <div class="ist-rv-ph"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="M21 16l-5-5-8 8"/></svg><span>Ảnh khách hàng<br>chờ bổ sung</span></div>
+      <div class="ist-rv-ph"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="M21 16l-5-5-8 8"/></svg><span>Ảnh khách hàng<br>chờ bổ sung</span></div>
+      <div class="ist-rv-ph"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="M21 16l-5-5-8 8"/></svg><span>Ảnh khách hàng<br>chờ bổ sung</span></div>
+      <div class="ist-rv-ph"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="M21 16l-5-5-8 8"/></svg><span>Ảnh khách hàng<br>chờ bổ sung</span></div>
+      <div class="ist-rv-ph"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="M21 16l-5-5-8 8"/></svg><span>Ảnh khách hàng<br>chờ bổ sung</span></div>
+    </div>
+    <div class="ist-svc-nav">
+      <button type="button" class="ist-svc-arrow" data-dir="-1" aria-controls="ist-rv-gal" aria-label="Xem ảnh trước"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <div class="ist-svc-dots" aria-hidden="true"></div>
+      <button type="button" class="ist-svc-arrow" data-dir="1" aria-controls="ist-rv-gal" aria-label="Xem thêm ảnh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
   </div>
-
-  
-		</div>
-				
-<style>
-#col-1432427360 > .col-inner {
-  padding: 10px 10px 10px 10px;
-}
-</style>
-	</div>
-
-	
 </div>
-<div class="row align-equal"  id="row-1376074414">
-
-	<div id="col-1989236156" class="col medium-4 small-12 large-4"  >
-				<div class="col-inner box-shadow-1 box-shadow-2-hover" style="background-color:rgb(255, 255, 255);" >
-			
-			
-  <div class="icon-box testimonial-box icon-box-center home-testimonial text-center">
-                <div class="icon-box-img testimonial-image circle" style="width: 80px">
-              <img decoding="async" width="90" height="90" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2090%2090'%3E%3C/svg%3E" class="attachment-thumbnail size-thumbnail" alt="" data-lazy-src="wp-content/uploads/2021/11/testimonial-1.png" /><noscript><img decoding="async" width="90" height="90" src="wp-content/uploads/2021/11/testimonial-1.png" class="attachment-thumbnail size-thumbnail" alt="" /></noscript>        </div>
-                <div class="icon-box-text p-last-0">
-          <div class="star-rating"><span style="width:100%"><strong class="rating"></strong></span></div>  				<div class="testimonial-text line-height-small italic test_text first-reset last-reset is-italic">
-            
-<p style="font-size: 1.2rem; font-weight: bold; margin-bottom: 5px;">Đậu Thị Kim Nhung</p>
-<p style="font-size: 14px;">Trưởng phòng marketing bán lẻ tại Vietcombank</p>
-<p>Vietcombank luôn tin tưởng sử dụng dịch vụ in ấn túi giấy, in tờ rơi tại In Siêu Tốc VN. Mặc dù đơn hàng lớn nhưng In Siêu Tốc VN luôn hoàn thành nhanh chóng đúng hẹn, màu sắc đẹp.</p>
-          </div>
-          <div class="testimonial-meta pt-half">
-             <strong class="testimonial-name test_name"></strong>
-                          <span class="testimonial-company test_company"></span>
-          </div>
-        </div>
-  </div>
-
-  
-		</div>
-				
-<style>
-#col-1989236156 > .col-inner {
-  padding: 10px 10px 10px 10px;
-}
-</style>
-	</div>
-
-	
-
-	<div id="col-646122767" class="col medium-4 small-12 large-4"  >
-				<div class="col-inner box-shadow-1 box-shadow-2-hover" style="background-color:rgb(255, 255, 255);" >
-			
-			
-  <div class="icon-box testimonial-box icon-box-center home-testimonial text-center">
-                <div class="icon-box-img testimonial-image circle" style="width: 80px">
-              <img decoding="async" width="90" height="90" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2090%2090'%3E%3C/svg%3E" class="attachment-thumbnail size-thumbnail" alt="" data-lazy-src="wp-content/uploads/2021/11/testimonial-2.png" /><noscript><img decoding="async" width="90" height="90" src="wp-content/uploads/2021/11/testimonial-2.png" class="attachment-thumbnail size-thumbnail" alt="" /></noscript>        </div>
-                <div class="icon-box-text p-last-0">
-          <div class="star-rating"><span style="width:100%"><strong class="rating"></strong></span></div>  				<div class="testimonial-text line-height-small italic test_text first-reset last-reset is-italic">
-            
-<p style="font-size: 1.2rem; font-weight: bold; margin-bottom: 5px;">Nguyễn Quang Trí</p>
-<p style="font-size: 14px;">Giám đốc marketing tại Masan Consumer</p>
-<p>Chất lượng hoàn hảo. Đội ngũ kỹ thuật luôn cung cấp bản in tem nhãn, in decal sản phẩm đẹp, sắc nét nhất có thể. Masan luôn tin tưởng sử dụng dịch vụ in ấn của In Siêu Tốc VN.</p>
-          </div>
-          <div class="testimonial-meta pt-half">
-             <strong class="testimonial-name test_name"></strong>
-                          <span class="testimonial-company test_company"></span>
-          </div>
-        </div>
-  </div>
-
-  
-		</div>
-				
-<style>
-#col-646122767 > .col-inner {
-  padding: 10px 10px 10px 10px;
-}
-</style>
-	</div>
-
-	
-
-	<div id="col-1404916751" class="col medium-4 small-12 large-4"  >
-				<div class="col-inner box-shadow-1 box-shadow-2-hover" style="background-color:rgb(255, 255, 255);" >
-			
-			
-  <div class="icon-box testimonial-box icon-box-center home-testimonial text-center">
-                <div class="icon-box-img testimonial-image circle" style="width: 80px">
-              <img decoding="async" width="90" height="90" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2090%2090'%3E%3C/svg%3E" class="attachment-thumbnail size-thumbnail" alt="" data-lazy-src="wp-content/uploads/2021/11/testimonial-3.png" /><noscript><img decoding="async" width="90" height="90" src="wp-content/uploads/2021/11/testimonial-3.png" class="attachment-thumbnail size-thumbnail" alt="" /></noscript>        </div>
-                <div class="icon-box-text p-last-0">
-          <div class="star-rating"><span style="width:100%"><strong class="rating"></strong></span></div>  				<div class="testimonial-text line-height-small italic test_text first-reset last-reset is-italic">
-            
-<p style="font-size: 1.2rem; font-weight: bold; margin-bottom: 5px;">Lê Quang Tùng</p>
-<p style="font-size: 14px;">Giám đốc Marketing của Tiki</p>
-<p>Tiki rất hài lòng khi hợp tác với In Siêu Tốc VN để hoàn thành đơn đặt hàng in ấn tài liệu quảng cáo. Quá trình đặt hàng cực kỳ đơn giản và chất lượng vượt trội. In Siêu Tốc VN có thể mong đợi nhận được nhiều đơn đặt hàng hơn từ Tiki trong tương lai.</p>
-          </div>
-          <div class="testimonial-meta pt-half">
-             <strong class="testimonial-name test_name"></strong>
-                          <span class="testimonial-company test_company"></span>
-          </div>
-        </div>
-  </div>
-
-  
-		</div>
-				
-<style>
-#col-1404916751 > .col-inner {
-  padding: 10px 10px 10px 10px;
-}
-</style>
-	</div>
-
-	
-</div>
-     </div>
-
-     <div class="loading-spin dark large centered"></div>
-
-	</div>
-
-
-	<div id="stack-1716079130" class="stack stack-row justify-center items-stretch">
+<div id="stack-967703284" class="stack stack-row justify-center items-stretch sm:justify-center">
 		
-<a href="https://insieutoc.vn/danh-gia-cua-khach-hang/" class="button primary is-round lowercase"  style="border-radius:78px;">
+<button type="button" class="button custom is-background-color: #079fe0; is-smaller"  style="border-radius:99px;padding:10px 30px;" onclick="location.href='https://insieutoc.vn/danh-gia-cua-khach-hang/'">
 		<span>Xem thêm</span>
-	</a>
+	</button><!-- CHANGE #more-onclick: link -> onclick (user 07/12) -->
 
 		
 <style>
-#stack-1716079130 > * {
+#stack-967703284 > * {
   --stack-gap: 0rem;
 }
 </style>
 	</div>
-	
-<div class="slider-wrapper relative show-for-small" id="slider-609892302" >
-    <div class="slider slider-nav-circle slider-nav-large slider-nav-light slider-style-normal slider-show-nav"
-        data-flickity-options='{
-            "cellAlign": "center",
-            "imagesLoaded": true,
-            "lazyLoad": 1,
-            "freeScroll": false,
-            "wrapAround": true,
-            "autoPlay": 6000,
-            "pauseAutoPlayOnHover" : true,
-            "prevNextButtons": true,
-            "contain" : true,
-            "adaptiveHeight" : true,
-            "dragThreshold" : 10,
-            "percentPosition": true,
-            "pageDots": true,
-            "rightToLeft": false,
-            "draggable": true,
-            "selectedAttraction": 0.1,
-            "parallax" : 0,
-            "friction": 0.6        }'
-        >
-        
-<div class="row align-equal"  id="row-1007937038">
-
-	<div id="col-345887399" class="col medium-4 small-12 large-4"  >
-				<div class="col-inner box-shadow-1 box-shadow-2-hover" style="background-color:rgb(255, 255, 255);" >
-			
-			
-  <div class="icon-box testimonial-box icon-box-center home-testimonial text-center">
-                <div class="icon-box-img testimonial-image circle" style="width: 80px">
-              <img decoding="async" width="90" height="90" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2090%2090'%3E%3C/svg%3E" class="attachment-thumbnail size-thumbnail" alt="" data-lazy-src="wp-content/uploads/2021/11/testimonial-1.png" /><noscript><img decoding="async" width="90" height="90" src="wp-content/uploads/2021/11/testimonial-1.png" class="attachment-thumbnail size-thumbnail" alt="" /></noscript>        </div>
-                <div class="icon-box-text p-last-0">
-          <div class="star-rating"><span style="width:100%"><strong class="rating"></strong></span></div>  				<div class="testimonial-text line-height-small italic test_text first-reset last-reset is-italic">
-            
-<p style="font-size: 1.2rem; font-weight: bold; margin-bottom: 5px;">Đậu Thị Kim Nhung</p>
-<p style="font-size: 14px;">Trưởng phòng marketing bán lẻ tại Vietcombank</p>
-<p>Vietcombank luôn tin tưởng sử dụng dịch vụ in ấn túi giấy, in tờ rơi tại In Siêu Tốc VN. Mặc dù đơn hàng lớn nhưng In Siêu Tốc VN luôn hoàn thành nhanh chóng đúng hẹn, màu sắc đẹp.</p>
-          </div>
-          <div class="testimonial-meta pt-half">
-             <strong class="testimonial-name test_name"></strong>
-                          <span class="testimonial-company test_company"></span>
-          </div>
-        </div>
-  </div>
-
-  
+<script id="ist-gt-rv-js">
+/* CHANGE #gt-rv: nguyên văn JS tab + slider đánh giá (#ist-svc-js trang chủ) */
+(function(){
+  // CHANGE #reviews: tab Đánh giá | Hình ảnh + slider thẻ review (mũi tên, chấm, trang cuối về đầu, tự trượt 6s)
+  var root=document.getElementById('ist-rv'); if(!root) return;
+  var tabs=[].slice.call(root.querySelectorAll('[role=tab]')), renders=[];
+  function sel(i, focus){ tabs.forEach(function(b,k){ var on=k===i; b.setAttribute('aria-selected', on); b.tabIndex=on?0:-1; document.getElementById(b.getAttribute('aria-controls')).hidden=!on; }); if(focus) tabs[i].focus(); renders.forEach(function(r){ r(); }); }
+  tabs.forEach(function(b,i){
+    b.addEventListener('click',function(){ sel(i); });
+    b.addEventListener('keydown',function(e){ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){ e.preventDefault(); sel((i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length, true); } });
+  });
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)'), hover=false, focus=false;
+  // CHANGE #rv-autoplay: chỉ dừng khi rê chuột lên dãy thẻ hoặc focus bằng bàn phím — bấm mũi tên/chấm xong vẫn tự chạy tiếp (user 07/12)
+  [].forEach.call(root.querySelectorAll('.ist-rv-track'),function(t){ t.addEventListener('mouseenter',function(){ hover=true; }); t.addEventListener('mouseleave',function(){ hover=false; }); });
+  root.addEventListener('focusin',function(e){ focus=e.target.matches(':focus-visible'); }); root.addEventListener('focusout',function(){ focus=false; });
+  // mỗi tab một slider (Đánh giá: thẻ review; Hình ảnh: ô ảnh dọc)
+  [].forEach.call(root.querySelectorAll('.ist-rv-track'), function(t){
+    var panel=t.closest('.ist-rv-panel'), dots=panel.querySelector('.ist-svc-dots'), arrows=panel.querySelectorAll('.ist-svc-arrow'), seen=false, idleUntil=0;
+    function gap(){ return parseFloat(getComputedStyle(t).columnGap)||0; }
+    function step(){ return t.firstElementChild.getBoundingClientRect().width + gap(); }
+    function max(){ return t.scrollWidth - t.clientWidth; }
+    function count(){ return Math.max(1, Math.round(max()/step())+1); }
+    function atEnd(){ return Math.round(t.scrollLeft/step())>=count()-1 || t.scrollLeft>=max()-2; }
+    function render(){
+      if(!t.offsetWidth) return;
+      var n=count(), cur=Math.min(n-1, Math.round(t.scrollLeft/step()));
+      if(dots.children.length!==n){ dots.innerHTML=''; for(var k=0;k<n;k++) dots.appendChild(document.createElement('span')); }
+      for(var k=0;k<n;k++) dots.children[k].className = k===cur ? 'is-on' : '';
+      arrows[0].setAttribute('aria-disabled', t.scrollLeft<=2 ? 'true':'false');
+      panel.classList.toggle('is-one', n<=1);
+    }
+    function rest(){ idleUntil=Date.now()+8000; }
+    renders.push(render);
+    arrows.forEach(function(b){ b.addEventListener('click',function(){ var d=+b.getAttribute('data-dir'); if(d>0 && atEnd()) t.scrollTo({left:0}); else t.scrollBy({left: step()*d}); rest(); }); });
+    var raf; t.addEventListener('scroll',function(){ cancelAnimationFrame(raf); raf=requestAnimationFrame(render); },{passive:true});
+    window.addEventListener('resize',render); render();
+    setInterval(function(){
+      if(!t.offsetWidth || reduce.matches || hover || focus || !seen || document.hidden || Date.now()<idleUntil) return;
+      if(atEnd()) t.scrollTo({left:0}); else t.scrollBy({left:step()});
+    },6000);
+    t.addEventListener('touchstart',rest,{passive:true}); t.addEventListener('wheel',rest,{passive:true});
+    if('IntersectionObserver' in window) new IntersectionObserver(function(es){ seen=es[0].isIntersecting; },{threshold:.4}).observe(t); else seen=true;
+  });
+})();
+</script>
 		</div>
-				
-<style>
-#col-345887399 > .col-inner {
-  padding: 10px 10px 10px 10px;
-}
-</style>
 	</div>
-
-	
-</div>
-<div class="row align-equal"  id="row-205868855">
-
-	<div id="col-757006141" class="col medium-4 small-12 large-4"  >
-				<div class="col-inner box-shadow-1 box-shadow-2-hover" style="background-color:rgb(255, 255, 255);" >
-			
-			
-  <div class="icon-box testimonial-box icon-box-center home-testimonial text-center">
-                <div class="icon-box-img testimonial-image circle" style="width: 80px">
-              <img decoding="async" width="90" height="90" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2090%2090'%3E%3C/svg%3E" class="attachment-thumbnail size-thumbnail" alt="" data-lazy-src="wp-content/uploads/2021/11/testimonial-2.png" /><noscript><img decoding="async" width="90" height="90" src="wp-content/uploads/2021/11/testimonial-2.png" class="attachment-thumbnail size-thumbnail" alt="" /></noscript>        </div>
-                <div class="icon-box-text p-last-0">
-          <div class="star-rating"><span style="width:100%"><strong class="rating"></strong></span></div>  				<div class="testimonial-text line-height-small italic test_text first-reset last-reset is-italic">
-            
-<p style="font-size: 1.2rem; font-weight: bold; margin-bottom: 5px;">Nguyễn Quang Trí</p>
-<p style="font-size: 14px;">Giám đốc marketing tại Masan Consumer</p>
-<p>Chất lượng hoàn hảo. Đội ngũ kỹ thuật luôn cung cấp bản in tem nhãn, in decal sản phẩm đẹp, sắc nét nhất có thể. Masan luôn tin tưởng sử dụng dịch vụ in ấn của In Siêu Tốc VN.</p>
-          </div>
-          <div class="testimonial-meta pt-half">
-             <strong class="testimonial-name test_name"></strong>
-                          <span class="testimonial-company test_company"></span>
-          </div>
-        </div>
-  </div>
-
-  
-		</div>
-				
-<style>
-#col-757006141 > .col-inner {
-  padding: 10px 10px 10px 10px;
-}
-</style>
-	</div>
-
-	
-</div>
-<div class="row align-equal"  id="row-190568776">
-
-	<div id="col-1876146001" class="col medium-4 small-12 large-4"  >
-				<div class="col-inner box-shadow-1 box-shadow-2-hover" style="background-color:rgb(255, 255, 255);" >
-			
-			
-  <div class="icon-box testimonial-box icon-box-center home-testimonial text-center">
-                <div class="icon-box-img testimonial-image circle" style="width: 80px">
-              <img decoding="async" width="90" height="90" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2090%2090'%3E%3C/svg%3E" class="attachment-thumbnail size-thumbnail" alt="" data-lazy-src="wp-content/uploads/2021/11/testimonial-3.png" /><noscript><img decoding="async" width="90" height="90" src="wp-content/uploads/2021/11/testimonial-3.png" class="attachment-thumbnail size-thumbnail" alt="" /></noscript>        </div>
-                <div class="icon-box-text p-last-0">
-          <div class="star-rating"><span style="width:100%"><strong class="rating"></strong></span></div>  				<div class="testimonial-text line-height-small italic test_text first-reset last-reset is-italic">
-            
-<p style="font-size: 1.2rem; font-weight: bold; margin-bottom: 5px;">Lê Quang Tùng</p>
-<p style="font-size: 14px;">Giám đốc Marketing của Tiki</p>
-<p>Tiki rất hài lòng khi hợp tác với In Siêu Tốc VN để hoàn thành đơn đặt hàng in ấn tài liệu quảng cáo. Quá trình đặt hàng cực kỳ đơn giản và chất lượng vượt trội. In Siêu Tốc VN có thể mong đợi nhận được nhiều đơn đặt hàng hơn từ Tiki trong tương lai.</p>
-          </div>
-          <div class="testimonial-meta pt-half">
-             <strong class="testimonial-name test_name"></strong>
-                          <span class="testimonial-company test_company"></span>
-          </div>
-        </div>
-  </div>
-
-  
-		</div>
-				
-<style>
-#col-1876146001 > .col-inner {
-  padding: 10px 10px 10px 10px;
-}
-</style>
-	</div>
-
-	
-</div>
-     </div>
-
-     <div class="loading-spin dark large centered"></div>
-
-	</div>
-
-
-		</div>
-					</div>
-
-	
 </div>
 		</div>
 
@@ -3153,70 +2933,40 @@ document.addEventListener('focusout',function(e){var t=e.target; if(t.matches &&
 			
 <h2><span style="color: #079fe0;">KHÁCH HÀNG TIÊU BIỂU</span></h2>
 <p style="text-align: center; margin-bottom: 30px;">In Siêu Tốc tự hào là đối tác in ấn đáng tin cậy của nhiều thương hiệu và doanh nghiệp lớn, nhỏ trên toàn quốc.</p>
-	<div class="img has-hover hide-for-small x md-x lg-x y md-y lg-y" id="image_2121192744">
-								<div class="img-inner dark" >
-			<img decoding="async" width="1303" height="260" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201303%20260'%3E%3C/svg%3E" class="attachment-large size-large" alt="" data-lazy-srcset="wp-content/uploads/2021/11/partnet-img.png 1303w, wp-content/uploads/2021/11/partnet-img-510x102.png 510w, wp-content/uploads/2021/11/partnet-img-768x153.png 768w" data-lazy-sizes="(max-width: 1303px) 100vw, 1303px" data-lazy-src="wp-content/uploads/2021/11/partnet-img.png" /><noscript><img decoding="async" width="1303" height="260" src="wp-content/uploads/2021/11/partnet-img.png" class="attachment-large size-large" alt="" srcset="wp-content/uploads/2021/11/partnet-img.png 1303w, wp-content/uploads/2021/11/partnet-img-510x102.png 510w, wp-content/uploads/2021/11/partnet-img-768x153.png 768w" sizes="(max-width: 1303px) 100vw, 1303px" /></noscript>						
-					</div>
-								
-<style>
-#image_2121192744 {
-  width: 100%;
-}
-</style>
-	</div>
-	
-<div class="slider-wrapper relative show-for-small" id="slider-212998539" >
-    <div class="slider slider-nav-simple slider-nav-large slider-nav-light slider-nav-outside slider-style-normal"
-        data-flickity-options='{
-            "cellAlign": "center",
-            "imagesLoaded": true,
-            "lazyLoad": 1,
-            "freeScroll": false,
-            "wrapAround": true,
-            "autoPlay": false,
-            "pauseAutoPlayOnHover" : true,
-            "prevNextButtons": false,
-            "contain" : true,
-            "adaptiveHeight" : true,
-            "dragThreshold" : 10,
-            "percentPosition": true,
-            "pageDots": true,
-            "rightToLeft": false,
-            "draggable": true,
-            "selectedAttraction": 0.1,
-            "parallax" : 0,
-            "friction": 0.6        }'
-        >
-        
-	<div class="img has-hover x md-x lg-x y md-y lg-y" id="image_1991739711">
-		<a class="" href="#" >						<div class="img-inner dark" >
-			<img decoding="async" width="630" height="268" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20630%20268'%3E%3C/svg%3E" class="attachment-large size-large" alt="" data-lazy-srcset="wp-content/uploads/2025/02/partnet-mobile.png 630w, wp-content/uploads/2025/02/partnet-mobile-510x217.png 510w" data-lazy-sizes="(max-width: 630px) 100vw, 630px" data-lazy-src="wp-content/uploads/2025/02/partnet-mobile.png" /><noscript><img decoding="async" width="630" height="268" src="wp-content/uploads/2025/02/partnet-mobile.png" class="attachment-large size-large" alt="" srcset="wp-content/uploads/2025/02/partnet-mobile.png 630w, wp-content/uploads/2025/02/partnet-mobile-510x217.png 510w" sizes="(max-width: 630px) 100vw, 630px" /></noscript>						
-					</div>
-						</a>		
-<style>
-#image_1991739711 {
-  width: 100%;
-}
-</style>
-	</div>
-	
-	<div class="img has-hover x md-x lg-x y md-y lg-y" id="image_575892270">
-		<a class="" href="#" >						<div class="img-inner dark" >
-									
-					</div>
-						</a>		
-<style>
-#image_575892270 {
-  width: 100%;
-}
-</style>
-	</div>
-	
-     </div>
+	<!-- CHANGE #gt-pt: 1 dòng logo chạy + mô tả như trang chủ, giữ vị trí khối (user 07/12) -->
+<div class="ist-pt-view">
+    <div class="ist-pt-belt">
+      <ul class="ist-pt-list" role="list">
+        <li class="ist-pt-item" tabindex="0"><img src="wp-content/uploads/2026/12/doi-tac-coca-cola.png" alt="Logo Coca-Cola" width="131" height="43" loading="lazy" decoding="async"><span class="ist-pt-tip"><b>Coca-Cola</b>Thương hiệu nước giải khát toàn cầu</span></li>
+        <li class="ist-pt-item" tabindex="0"><img src="wp-content/uploads/2026/12/doi-tac-everon.png" alt="Logo Everon" width="168" height="82" loading="lazy" decoding="async"><span class="ist-pt-tip"><b>Everon</b>Thương hiệu chăn ga gối đệm Việt Nam</span></li>
+        <li class="ist-pt-item" tabindex="0"><img src="wp-content/uploads/2026/12/doi-tac-lazada.png" alt="Logo Lazada" width="146" height="109" loading="lazy" decoding="async"><span class="ist-pt-tip"><b>Lazada</b>Sàn thương mại điện tử Đông Nam Á</span></li>
+        <li class="ist-pt-item" tabindex="0"><img src="wp-content/uploads/2026/12/doi-tac-tiki.png" alt="Logo Tiki" width="97" height="67" loading="lazy" decoding="async"><span class="ist-pt-tip"><b>Tiki</b>Sàn thương mại điện tử Việt Nam</span></li>
+        <li class="ist-pt-item" tabindex="0"><img src="wp-content/uploads/2026/12/doi-tac-nike.png" alt="Logo Nike" width="167" height="100" loading="lazy" decoding="async"><span class="ist-pt-tip"><b>Nike</b>Thương hiệu giày và trang phục thể thao Mỹ</span></li>
+        <li class="ist-pt-item" tabindex="0"><img src="wp-content/uploads/2026/12/doi-tac-google.png" alt="Logo Google" width="129" height="94" loading="lazy" decoding="async"><span class="ist-pt-tip"><b>Google</b>Công ty công nghệ, công cụ tìm kiếm</span></li>
+        <li class="ist-pt-item" tabindex="0"><img src="wp-content/uploads/2026/12/doi-tac-facebook.png" alt="Logo Facebook" width="145" height="100" loading="lazy" decoding="async"><span class="ist-pt-tip"><b>Facebook</b>Mạng xã hội thuộc Meta</span></li>
+        <li class="ist-pt-item" tabindex="0"><img src="wp-content/uploads/2026/12/doi-tac-vietcombank.png" alt="Logo Vietcombank" width="175" height="70" loading="lazy" decoding="async"><span class="ist-pt-tip"><b>Vietcombank</b>Ngân hàng TMCP Ngoại thương Việt Nam</span></li>
+        <li class="ist-pt-item" tabindex="0"><img src="wp-content/uploads/2026/12/doi-tac-adidas.png" alt="Logo Adidas" width="175" height="118" loading="lazy" decoding="async"><span class="ist-pt-tip"><b>Adidas</b>Thương hiệu đồ thể thao Đức</span></li>
+        <li class="ist-pt-item" tabindex="0"><img src="wp-content/uploads/2026/12/doi-tac-zara.png" alt="Logo Zara" width="119" height="29" loading="lazy" decoding="async"><span class="ist-pt-tip"><b>Zara</b>Thương hiệu thời trang Tây Ban Nha</span></li>
+        <li class="ist-pt-item" tabindex="0"><img src="wp-content/uploads/2026/12/doi-tac-masan-consumer.png" alt="Logo Masan Consumer" width="156" height="62" loading="lazy" decoding="async"><span class="ist-pt-tip"><b>Masan Consumer</b>Công ty hàng tiêu dùng thuộc Masan Group</span></li>
+        <li class="ist-pt-item" tabindex="0"><img src="wp-content/uploads/2026/12/doi-tac-mazzola.png" alt="Logo Mazzola" width="155" height="108" loading="lazy" decoding="async"><span class="ist-pt-tip"><b>Mazzola</b>Thương hiệu thời trang nam Việt Nam</span></li>
+      </ul>
+      <ul class="ist-pt-list ist-pt-copy" role="list" aria-hidden="true">
+        <li class="ist-pt-item"><img src="wp-content/uploads/2026/12/doi-tac-coca-cola.png" alt="" width="131" height="43" loading="lazy" decoding="async"><span class="ist-pt-tip"><b>Coca-Cola</b>Thương hiệu nước giải khát toàn cầu</span></li>
+        <li class="ist-pt-item"><img src="wp-content/uploads/2026/12/doi-tac-everon.png" alt="" width="168" height="82" loading="lazy" decoding="async"><span class="ist-pt-tip"><b>Everon</b>Thương hiệu chăn ga gối đệm Việt Nam</span></li>
+        <li class="ist-pt-item"><img src="wp-content/uploads/2026/12/doi-tac-lazada.png" alt="" width="146" height="109" loading="lazy" decoding="async"><span class="ist-pt-tip"><b>Lazada</b>Sàn thương mại điện tử Đông Nam Á</span></li>
+        <li class="ist-pt-item"><img src="wp-content/uploads/2026/12/doi-tac-tiki.png" alt="" width="97" height="67" loading="lazy" decoding="async"><span class="ist-pt-tip"><b>Tiki</b>Sàn thương mại điện tử Việt Nam</span></li>
+        <li class="ist-pt-item"><img src="wp-content/uploads/2026/12/doi-tac-nike.png" alt="" width="167" height="100" loading="lazy" decoding="async"><span class="ist-pt-tip"><b>Nike</b>Thương hiệu giày và trang phục thể thao Mỹ</span></li>
+        <li class="ist-pt-item"><img src="wp-content/uploads/2026/12/doi-tac-google.png" alt="" width="129" height="94" loading="lazy" decoding="async"><span class="ist-pt-tip"><b>Google</b>Công ty công nghệ, công cụ tìm kiếm</span></li>
+        <li class="ist-pt-item"><img src="wp-content/uploads/2026/12/doi-tac-facebook.png" alt="" width="145" height="100" loading="lazy" decoding="async"><span class="ist-pt-tip"><b>Facebook</b>Mạng xã hội thuộc Meta</span></li>
+        <li class="ist-pt-item"><img src="wp-content/uploads/2026/12/doi-tac-vietcombank.png" alt="" width="175" height="70" loading="lazy" decoding="async"><span class="ist-pt-tip"><b>Vietcombank</b>Ngân hàng TMCP Ngoại thương Việt Nam</span></li>
+        <li class="ist-pt-item"><img src="wp-content/uploads/2026/12/doi-tac-adidas.png" alt="" width="175" height="118" loading="lazy" decoding="async"><span class="ist-pt-tip"><b>Adidas</b>Thương hiệu đồ thể thao Đức</span></li>
+        <li class="ist-pt-item"><img src="wp-content/uploads/2026/12/doi-tac-zara.png" alt="" width="119" height="29" loading="lazy" decoding="async"><span class="ist-pt-tip"><b>Zara</b>Thương hiệu thời trang Tây Ban Nha</span></li>
+        <li class="ist-pt-item"><img src="wp-content/uploads/2026/12/doi-tac-masan-consumer.png" alt="" width="156" height="62" loading="lazy" decoding="async"><span class="ist-pt-tip"><b>Masan Consumer</b>Công ty hàng tiêu dùng thuộc Masan Group</span></li>
+        <li class="ist-pt-item"><img src="wp-content/uploads/2026/12/doi-tac-mazzola.png" alt="" width="155" height="108" loading="lazy" decoding="async"><span class="ist-pt-tip"><b>Mazzola</b>Thương hiệu thời trang nam Việt Nam</span></li>
+      </ul>
+    </div>
+  </div>
 
-     <div class="loading-spin dark large centered"></div>
-
-	</div>
 
 
 		</div>
