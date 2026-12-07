@@ -31,6 +31,7 @@ Kiểm 07/12/2026: chiều cao desktop 1366px = 7.274px, bằng trang thật; mo
 - 07/12/2026: khối Giới thiệu → **"Về chúng tôi"** (H2 canh trái), viết 2 đoạn văn; bỏ câu thành lập 2015 + đoạn năm 2022/3 nguyên tắc vì đã có ở hero; câu "tự tin đáp ứng…" gộp vào đoạn 1; video bo góc 24px + bóng; mobile video lên trên. · H1 hero nhỏ lại 32/28/22px (desktop vừa 1 dòng, hero 549 → 503px).
 - 07/12/2026: breadcrumb gọn 72 → 42px (bớt khoảng trống trên hero) · H1 đổi thành "Giới thiệu Công ty In Siêu Tốc VN", desktop 36px (tablet 28, mobile 22), vừa 1 dòng.
 - 07/12/2026: hero mobile (≤767px) đổi thứ tự: đánh giá → H1 → mô tả → **ảnh** → 3 chỉ số → 2 nút CTA (tablet giữ nguyên).
+- 07/12/2026: H2 "Về chúng tôi" về cỡ H2 chuẩn của theme (25,6px desktop / 19,2px mobile), bằng các H2 khác.
 
 ## Sửa trang
 
