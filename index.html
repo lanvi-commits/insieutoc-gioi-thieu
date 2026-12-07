@@ -1607,12 +1607,12 @@ table th, table td {
 	<style id="rocket-lazyrender-inline-css">[data-wpr-lazyrender] {content-visibility: auto;}</style><meta name="generator" content="WP Rocket 3.21.3" data-wpr-features="wpr_delay_js wpr_defer_js wpr_minify_js wpr_lazyload_images wpr_lazyload_iframes wpr_preconnect_external_domains wpr_automatic_lazy_rendering wpr_oci wpr_image_dimensions wpr_minify_css wpr_preload_links wpr_desktop" /><style id="ist-gt-hero-css">
 /* CHANGE #gt-hero — token theo hero bản sao trang chủ */
 .ist-gt-hero{--brand-primary:#1673DD; --brand-primary-dark:#0B4FA8; --brand-hero-bg:#EAF5FE; --brand-ink:#111111; --brand-text:#2B2B2B; --brand-muted:#5B6470; --brand-line:#D9E2EC; --brand-surface:#FFFFFF; --brand-star:#FBBC04; --brand-zalo:#007FF7; --brand-red:#E53935; --brand-red-dark:#C4161C; --brand-radius:14px; --brand-radius-lg:24px;
-  display:block; margin:0 0 36px; padding:48px 0 52px; background:var(--brand-hero-bg); font-family:Montserrat,Tahoma,Geneva,sans-serif}
-.ist-gt-wrap{display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:48px; align-items:center; max-width:1200px; margin:0 auto; padding:0 15px; box-sizing:border-box}
+  display:block; margin:0 0 28px; padding:32px 0 36px; background:var(--brand-hero-bg); /* CHANGE #gt-compact: hero gọn lại (user 07/12 "hơi lớn") */ font-family:Montserrat,Tahoma,Geneva,sans-serif}
+.ist-gt-wrap{display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,1fr); gap:40px; align-items:center; max-width:1200px; margin:0 auto; padding:0 15px; box-sizing:border-box}
 .ist-gt-hero h1{margin:0 0 16px; font-size:36px; font-weight:700; line-height:1.15; letter-spacing:-.01em; text-transform:none; color:var(--brand-ink)} /* CHANGE #gt-type: cỡ chữ theo hero trang chủ; H1 40/34/26 → 36/31/24 (user 07/12 "H1 hơi to") */
-.ist-gt-lead{margin:0 0 18px; max-width:560px; font-size:15px; line-height:1.7; color:var(--brand-text)}
-.ist-gt-hero ul.ist-gt-stats{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; max-width:560px; margin:0 0 26px; padding:0; list-style:none}
-.ist-gt-hero ul.ist-gt-stats li{display:flex; flex-direction:column; gap:4px; margin:0; padding:14px 16px; border:1px solid var(--brand-line); border-radius:var(--brand-radius); background:var(--brand-surface)}
+.ist-gt-lead{margin:0 0 16px; max-width:none; font-size:15px; line-height:1.7; color:var(--brand-text)}
+.ist-gt-hero ul.ist-gt-stats{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; max-width:600px; margin:0 0 20px; padding:0; list-style:none}
+.ist-gt-hero ul.ist-gt-stats li{display:flex; flex-direction:column; gap:4px; margin:0; padding:10px 14px; border:1px solid var(--brand-line); border-radius:var(--brand-radius); background:var(--brand-surface)}
 .ist-gt-stats strong{font-size:20px; font-weight:800; line-height:1.15; color:var(--brand-primary-dark)}
 .ist-gt-stats span{font-size:13px; line-height:1.4; color:var(--brand-muted)}
 .ist-gt-acts{display:flex; flex-wrap:wrap; gap:12px}
@@ -1631,22 +1631,22 @@ table th, table td {
 .ist-gt-zalo img{width:30px; height:30px; margin:0; padding:3px; border-radius:8px; background:var(--brand-zalo); box-sizing:border-box}
 .ist-gt-zalo:hover, .ist-gt-zalo:focus-visible{background:var(--brand-surface); color:var(--brand-primary-dark)}
 .ist-gt-btn:focus-visible{outline:2px solid var(--brand-primary-dark); outline-offset:2px}
-.ist-gt-media{display:grid; grid-template-columns:minmax(0,1.45fr) minmax(0,1fr); grid-template-rows:minmax(0,1fr) minmax(0,1fr); gap:14px; height:430px}
+.ist-gt-media{display:grid; grid-template-columns:minmax(0,1.45fr) minmax(0,1fr); grid-template-rows:minmax(0,1fr) minmax(0,1fr); gap:12px; height:400px}
 .ist-gt-ph{display:block; min-height:0; overflow:hidden; border-radius:var(--brand-radius-lg); box-shadow:0 10px 30px rgba(11,79,168,.12)} /* khung che để zoom ảnh (CHANGE #gt-zoom) */
 .ist-gt-media img{display:block; width:100%; height:100%; min-height:0; margin:0; object-fit:cover; object-position:0 0}
 .ist-gt-m1{grid-row:1 / span 2}
 .ist-gt-m1 img{object-position:58% 0}
 #ve-cong-ty h2.ist-gt-was-h1{font-size:27.2px; line-height:1.3; margin:0 0 13.6px; text-transform:uppercase}
 @media (prefers-reduced-motion:no-preference){.ist-gt-btn:hover{transform:translateY(-2px)}}
-@media (max-width:1199px){.ist-gt-media{height:380px}}
+@media (max-width:1199px){.ist-gt-media{height:340px}}
 @media (max-width:1023px){
   .ist-gt-wrap{grid-template-columns:1fr; gap:28px}
   .ist-gt-hero h1{font-size:31px}
   .ist-gt-lead, .ist-gt-hero ul.ist-gt-stats{max-width:none}
-  .ist-gt-media{height:340px}
+  .ist-gt-media{height:300px}
 }
 @media (max-width:767px){
-  .ist-gt-hero{padding:28px 0 32px; margin-bottom:24px}
+  .ist-gt-hero{padding:22px 0 26px; margin-bottom:20px}
   .ist-gt-hero h1{font-size:24px}
   .ist-gt-lead{font-size:14px}
   .ist-gt-hero ul.ist-gt-stats{gap:8px}
