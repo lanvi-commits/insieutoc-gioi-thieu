@@ -43,6 +43,7 @@ Kiểm 07/12/2026: chiều cao desktop 1366px = 7.274px, bằng trang thật; mo
 - 07/12: Giá trị cốt lõi — rút khoảng trống phía trên khối (101px → 61px), thẻ ôm sát chữ (đệm 28/24px, bỏ lề dưới đoạn cuối).
 - 07/12: Hành trình trên mobile trình bày ngang như desktop, vuốt ngang từng mốc (tl_mobile_fix.py).
 - 07/12: Về CEO — rút khoảng trống phía trên (100px → 60px); desktop ảnh cao bằng cột chữ, bo 24px, 2 cột cách 40px (ceo_fix.py).
+- 07/12: H2 "HÀNH TRÌNH PHÁT TRIỂN CỦA IN SIÊU TỐC" → "HÀNH TRÌNH PHÁT TRIỂN".
 
 ## Sửa trang
 
