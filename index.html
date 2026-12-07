@@ -1826,6 +1826,35 @@ html:has(.ist-dlg[open]){overflow:hidden}
   #gia-tri-cot-loi .ist-cv-ic svg{width:26px; height:26px}
 }
 </style>
+<style id="ist-gt-tl-css">
+/* CHANGE #gt-tl: Hành trình phát triển dạng section (user 07/12) */
+#hanh-trinh-phat-trien .ist-tl-lead{max-width:760px; margin:12px auto 32px; padding:0 15px; font-size:16px; line-height:1.7; text-align:center; color:#2B2B2B}
+.ist-tl{position:relative; max-width:1000px; margin:0 auto; padding:0 15px}
+.ist-tl-line{position:absolute; top:0; left:15px; width:calc(100% - 30px); height:240px; pointer-events:none}
+#hanh-trinh-phat-trien ol.ist-tl-list{position:relative; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:0; margin:0; padding:0; list-style:none} /* gap 0: tâm cột = 12,5/37,5/62,5/87,5% khớp đường SVG */
+#hanh-trinh-phat-trien ol.ist-tl-list li.ist-tl-step{display:flex; flex-direction:column; align-items:center; margin:0; padding:calc((3 - var(--i)) * 40px) 8px 0; text-align:center}
+#hanh-trinh-phat-trien h3.ist-tl-year{position:relative; display:flex; align-items:center; justify-content:center; width:148px; max-width:100%; height:46px; margin:0 0 56px; border-radius:8px; background:var(--c); color:#FFFFFF; font-size:19px; font-weight:700; line-height:1; letter-spacing:0; text-transform:none; box-shadow:0 1px 2px rgba(0,0,0,.08)}
+#hanh-trinh-phat-trien h3.ist-tl-year::after{content:""; position:absolute; top:100%; left:50%; width:2px; height:56px; margin-left:-1px; background:var(--c)}
+.ist-tl-dot{position:relative; z-index:1; width:16px; height:16px; margin-top:-8px; border-radius:50%; background:var(--c); box-shadow:0 0 0 3px #FFFFFF}
+.ist-tl-text{margin-top:14px}
+.ist-tl-text p{margin:0 0 14px; font-size:15px; line-height:1.5; color:#333333}
+.ist-tl-text p:last-child{margin-bottom:0}
+@media (max-width:1023px){#hanh-trinh-phat-trien h3.ist-tl-year{font-size:16px}.ist-tl-text p{font-size:14px}}
+@media (max-width:767px){
+  #hanh-trinh-phat-trien .ist-tl-lead{margin-bottom:24px; font-size:15px}
+  .ist-tl-line{display:none}
+  .ist-tl::before{content:""; position:absolute; top:0; bottom:0; left:50%; width:2px; margin-left:-1px; background:linear-gradient(#59C5F6,#7ED2F8,#7DC0FF,#15A1E0)}
+  #hanh-trinh-phat-trien ol.ist-tl-list{display:block}
+  #hanh-trinh-phat-trien ol.ist-tl-list li.ist-tl-step{display:grid; grid-template-columns:minmax(0,1fr) 36px minmax(0,1fr); align-items:start; padding:0 0 28px}
+  #hanh-trinh-phat-trien h3.ist-tl-year{grid-row:1; width:100%; height:42px; margin:0 0 12px; font-size:17px}
+  #hanh-trinh-phat-trien h3.ist-tl-year::after{display:none}
+  .ist-tl-dot{grid-column:2; grid-row:1; justify-self:center; margin-top:13px}
+  .ist-tl-text{grid-row:2; margin:0}
+  #hanh-trinh-phat-trien li.ist-tl-step:nth-child(odd) h3.ist-tl-year, #hanh-trinh-phat-trien li.ist-tl-step:nth-child(odd) .ist-tl-text{grid-column:1; text-align:right}
+  #hanh-trinh-phat-trien li.ist-tl-step:nth-child(even) h3.ist-tl-year, #hanh-trinh-phat-trien li.ist-tl-step:nth-child(even) .ist-tl-text{grid-column:3; text-align:left}
+  #hanh-trinh-phat-trien li.ist-tl-step:nth-child(odd) h3.ist-tl-year{justify-content:center}
+}
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-blank page-template-page-blank-php page page-id-2 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
@@ -2248,30 +2277,16 @@ document.addEventListener('focusout',function(e){var t=e.target; if(t.matches &&
 </section>
 <section id="hanh-trinh-phat-trien" style="padding: 40px 0;">
 <h2 style="text-align: center;"><strong><span style="color: #079fe0;">HÀNH TRÌNH PHÁT TRIỂN CỦA IN SIÊU TỐC</span></strong></h2>
-<div style="max-width: 1000px; margin: 30px auto 0;">	<div class="img has-hover hide-for-small x md-x lg-x y md-y lg-y" id="image_526152660">
-								<div class="img-inner dark" >
-			<img decoding="async" width="1999" height="851" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201999%20851'%3E%3C/svg%3E" class="attachment-large size-large" alt="" data-lazy-srcset="wp-content/uploads/2026/03/gioi-thieu-ve-ist.png 1999w, wp-content/uploads/2026/03/gioi-thieu-ve-ist-768x327.png 768w, wp-content/uploads/2026/03/gioi-thieu-ve-ist-1536x654.png 1536w, wp-content/uploads/2026/03/gioi-thieu-ve-ist-510x217.png 510w" data-lazy-sizes="(max-width: 1999px) 100vw, 1999px" data-lazy-src="wp-content/uploads/2026/03/gioi-thieu-ve-ist.png" /><noscript><img decoding="async" width="1999" height="851" src="wp-content/uploads/2026/03/gioi-thieu-ve-ist.png" class="attachment-large size-large" alt="" srcset="wp-content/uploads/2026/03/gioi-thieu-ve-ist.png 1999w, wp-content/uploads/2026/03/gioi-thieu-ve-ist-768x327.png 768w, wp-content/uploads/2026/03/gioi-thieu-ve-ist-1536x654.png 1536w, wp-content/uploads/2026/03/gioi-thieu-ve-ist-510x217.png 510w" sizes="(max-width: 1999px) 100vw, 1999px" /></noscript>						
-					</div>
-								
-<style>
-#image_526152660 {
-  width: 100%;
-}
-</style>
-	</div>
-	</div>
-<div style="max-width: 1000px; margin: 30px auto 0;">	<div class="img has-hover show-for-small x md-x lg-x y md-y lg-y" id="image_61034774">
-								<div class="img-inner dark" >
-			<img decoding="async" width="796" height="1990" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20796%201990'%3E%3C/svg%3E" class="attachment-large size-large" alt="" data-lazy-srcset="wp-content/uploads/2026/03/gioi-thieu-ist.png 796w, wp-content/uploads/2026/03/gioi-thieu-ist-768x1920.png 768w, wp-content/uploads/2026/03/gioi-thieu-ist-614x1536.png 614w, wp-content/uploads/2026/03/gioi-thieu-ist-510x1275.png 510w" data-lazy-sizes="(max-width: 796px) 100vw, 796px" data-lazy-src="wp-content/uploads/2026/03/gioi-thieu-ist.png" /><noscript><img decoding="async" width="796" height="1990" src="wp-content/uploads/2026/03/gioi-thieu-ist.png" class="attachment-large size-large" alt="" srcset="wp-content/uploads/2026/03/gioi-thieu-ist.png 796w, wp-content/uploads/2026/03/gioi-thieu-ist-768x1920.png 768w, wp-content/uploads/2026/03/gioi-thieu-ist-614x1536.png 614w, wp-content/uploads/2026/03/gioi-thieu-ist-510x1275.png 510w" sizes="(max-width: 796px) 100vw, 796px" /></noscript>						
-					</div>
-								
-<style>
-#image_61034774 {
-  width: 100%;
-}
-</style>
-	</div>
-	
+<!-- CHANGE #gt-tl: timeline dạng section thay ảnh, chữ nguyên văn từ ảnh (user 07/12) -->
+<p class="ist-tl-lead">Từ khi thành lập năm 2015, In Siêu Tốc từng bước mở thêm chi nhánh, vượt qua đại dịch Covid-19 và đầu tư nhà xưởng, máy móc hiện đại để đồng hành cùng các doanh nghiệp vừa và nhỏ.</p>
+<div class="ist-tl">
+  <svg class="ist-tl-line" viewBox="0 0 100 240" preserveAspectRatio="none" aria-hidden="true"><polyline points="12.5,222 20.5,182 37.5,182 45.5,142 62.5,142 70.5,102 87.5,102" fill="none" stroke="#111111" stroke-width="1" vector-effect="non-scaling-stroke"/></svg>
+  <ol class="ist-tl-list">
+    <li class="ist-tl-step" style="--i:0; --c:#59C5F6"><h3 class="ist-tl-year">2015</h3><span class="ist-tl-dot" aria-hidden="true"></span><div class="ist-tl-text"><p>Công ty In Siêu Tốc được thành lập vào ngày 15/01/2015 bởi CEO Phạm Đăng Hưng.</p><p>Chúng tôi ra đời với sứ mệnh giải quyết bài toán in ấn linh hoạt, nhanh chóng cho các doanh nghiệp vừa và nhỏ (SME).</p></div></li>
+    <li class="ist-tl-step" style="--i:1; --c:#7ED2F8"><h3 class="ist-tl-year">2017 - 2018</h3><span class="ist-tl-dot" aria-hidden="true"></span><div class="ist-tl-text"><p>Công ty chính thức mở thêm chi nhánh tại quận Tân Phú và tự hào cán mốc 1.000 khách hàng đầu tiên.</p><p>Chúng tôi mở rộng thị trường ra các tỉnh lân cận và đa dạng hóa sản phẩm sang in hộp giấy, tem nhãn, catalog.</p></div></li>
+    <li class="ist-tl-step" style="--i:2; --c:#7DC0FF"><h3 class="ist-tl-year">2019 - 2021</h3><span class="ist-tl-dot" aria-hidden="true"></span><div class="ist-tl-text"><p>Tập thể công ty đã kiên cường duy trì hoạt động và tối ưu hóa chi phí để vượt qua đại dịch Covid-19.</p><p>Ban lãnh đạo cam kết giữ vững đội ngũ nhân sự và không cắt giảm bất kỳ nhân viên nào trong giai đoạn khó khăn.</p></div></li>
+    <li class="ist-tl-step" style="--i:3; --c:#15A1E0"><h3 class="ist-tl-year">2022 - Nay</h3><span class="ist-tl-dot" aria-hidden="true"></span><div class="ist-tl-text"><p>Chúng tôi thực hiện chiến lược mở rộng nhà xưởng và đầu tư toàn diện vào hệ thống máy móc in ấn hiện đại.</p><p>Công ty kiên định với mục tiêu đổi mới công nghệ để đảm bảo chất lượng ổn định và tốc độ phục vụ hàng đầu.</p></div></li>
+  </ol>
 </div>
 </section>
 <!-- CHANGE #gt-svc-move: Dịch vụ ngay dưới Hành trình phát triển (user 07/12) -->
