@@ -1854,6 +1854,13 @@ html:has(.ist-dlg[open]){overflow:hidden}
   .ist-tl-scroll::-webkit-scrollbar{display:none}
   .ist-tl{width:950px; max-width:none}
   #hanh-trinh-phat-trien ol.ist-tl-list li.ist-tl-step{scroll-snap-align:start}
+  /* CHANGE #gt-tl-flat: mobile để ngang bình thường, không bậc thang (user 07/12) — 4 mốc cùng hàng, tâm chấm y=102 (nhãn 46 + vạch 56);
+     đường SVG bậc thang ẩn, thay bằng đường thẳng nối tâm cột 12,5% → 87,5% (cùng hiệu ứng vẽ dần) */
+  #hanh-trinh-phat-trien ol.ist-tl-list li.ist-tl-step{padding-top:0}
+  .ist-tl-line{display:none}
+  .ist-tl::before{content:""; position:absolute; top:101.5px; left:calc(15px + (100% - 30px) * .125); width:calc((100% - 30px) * .75); height:1px; background:#111111; pointer-events:none}
+  .ist-tl-anim::before{transform:scaleX(0); transform-origin:left; transition:transform 1.6s cubic-bezier(.45,0,.25,1) .1s}
+  .ist-tl-anim.is-in::before{transform:none}
 }
 </style>
 <style id="ist-gt-tl-anim-css">
