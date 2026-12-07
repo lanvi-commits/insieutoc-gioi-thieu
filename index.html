@@ -2035,7 +2035,7 @@ html:has(.ist-dlg[open]){overflow:hidden}
   #dinh-huong-phat-trien li.ist-dh-item{padding:20px}
   #dinh-huong-phat-trien .ist-dh-close{padding:16px 18px; font-size:15px}
 }
-@media (max-width:767px){#dinh-huong-phat-trien{padding-top:0!important}}  /* user 07/12: mobile khoảng CEO → Định hướng hơi xa (96px → 56px) */
+@media (max-width:767px){#dinh-huong-phat-trien{padding-top:32px!important; padding-bottom:32px!important}}  /* có nền xám (dhbg_fix) → đệm trong khung; trước đó padding-top:0 để rút khoảng trắng */
 </style>
 <style id="ist-gt-rv-css">
 /* CHANGE #gt-rv: lọc selector .ist-rv* từ #ist-svc-css + #ist-review-css bản trang chủ */
@@ -2072,7 +2072,7 @@ html:has(.ist-dlg[open]){overflow:hidden}
 .ist-rv blockquote.ist-rv-text{margin:14px 0 18px; padding:0; border:0; background:none; font-style:normal}
 .ist-rv blockquote.ist-rv-text p{margin:0; font-size:15px; line-height:1.7; color:#2B2B2B; font-style:normal}
 .ist-rv cite.ist-rv-name{font-style:normal; font-weight:700; font-size:15px; color:#111}
-#section_2023425463{padding-top:0!important}  /* user 07/12: khoảng cách Định hướng → Cảm nhận hơi xa (70px → 40px) */
+#section_2023425463{padding-top:36px!important}  /* user 07/12: trước 0 (khoảng Định hướng → Cảm nhận hơi xa); Định hướng có nền xám (dhbg_fix) nên chừa 36px dưới mép nền */
 </style>
 <style id="ist-gt-pt-css">
 /* CHANGE #gt-pt: lọc .ist-pt-* từ #ist-partners-css bản trang chủ */
@@ -2263,6 +2263,9 @@ address.ist-ct-list{gap:8px; margin:0 0 16px; padding-top:16px; border-top:1px s
 #section_2012878433 .ist-status:empty{display:none}
 #section_2012878433 .wpcf7-form input[aria-invalid=true]{border-color:#C4161C}
 #section_2012878433{box-shadow:0 0 0 100vmax #F4F8FD; clip-path:inset(0 -100vmax)}  /* nền xám tràn 2 bên như trang chủ; khối nằm trong khung 1000px nên kéo nền bằng bóng, không đổi bố cục (user 07/12) */
+/* CF7 styles.css nguyên văn như trang chủ tải (trang này không có): .screen-reader-response thu 1px — thiếu thì <p> bên trong đẩy form xuống 21px */
+.wpcf7 .screen-reader-response{position:absolute;overflow:hidden;clip:rect(1px,1px,1px,1px);clip-path:inset(50%);height:1px;width:1px;margin:-1px;padding:0;border:0;word-wrap:normal!important}.wpcf7 form .wpcf7-response-output{margin:2em .5em 1em;padding:.2em 1em;border:2px solid #00a0d2}.wpcf7 form.init .wpcf7-response-output,.wpcf7 form.resetting .wpcf7-response-output,.wpcf7 form.submitting .wpcf7-response-output{display:none}.wpcf7 form.sent .wpcf7-response-output{border-color:#46b450}.wpcf7 form.failed .wpcf7-response-output,.wpcf7 form.aborted .wpcf7-response-output{border-color:#dc3232}.wpcf7 form.spam .wpcf7-response-output{border-color:#f56e28}.wpcf7 form.invalid .wpcf7-response-output,.wpcf7 form.unaccepted .wpcf7-response-output,.wpcf7 form.payment-required .wpcf7-response-output{border-color:#ffb900}.wpcf7-form-control-wrap{position:relative}.wpcf7-not-valid-tip{color:#dc3232;font-size:1em;font-weight:400;display:block}.use-floating-validation-tip .wpcf7-not-valid-tip{position:relative;top:-2ex;left:1em;z-index:100;border:1px solid #dc3232;background:#fff;padding:.2em .8em;width:24em}.wpcf7-list-item{display:inline-block;margin:0 0 0 1em}.wpcf7-list-item-label::before,.wpcf7-list-item-label::after{content:" "}.wpcf7-spinner{visibility:hidden;display:inline-block;background-color:#23282d;opacity:.75;width:24px;height:24px;border:none;border-radius:100%;padding:0;margin:0 24px;position:relative}form.submitting .wpcf7-spinner{visibility:visible}.wpcf7-spinner::before{content:'';position:absolute;background-color:#fbfbfc;top:4px;left:4px;width:6px;height:6px;border:none;border-radius:100%;transform-origin:8px 8px;animation-name:spin;animation-duration:1000ms;animation-timing-function:linear;animation-iteration-count:infinite}@media (prefers-reduced-motion:reduce){.wpcf7-spinner::before{animation-name:blink;animation-duration:2000ms}}@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}@keyframes blink{from{opacity:0}50%{opacity:1}to{opacity:0}}.wpcf7 [inert]{opacity:.5}.wpcf7 input[type="file"]{cursor:pointer}.wpcf7 input[type="file"]:disabled{cursor:default}.wpcf7 .wpcf7-submit:disabled{cursor:not-allowed}.wpcf7 input[type="url"],.wpcf7 input[type="email"],.wpcf7 input[type="tel"]{direction:ltr}.wpcf7-reflection>output{display:list-item;list-style:none}.wpcf7-reflection>output[hidden]{display:none}
+#section_2012878433 #row-712739634{width:min(1213px,100vw); max-width:none; margin-left:calc(50% - min(1213px,100vw) / 2); margin-right:0}  /* cùng cỡ trang chủ: bảng 1213px desktop, tràn sát mép mobile (khối nằm trong khung 1170px) (user 07/12) */
 </style>
 <style id="ist-gt-bgart-css">
 /* CHANGE #gt-bgart: ảnh chìm dưới nền hero — như .ist-bgart trang chủ, 1 ảnh bên trái, chỉ ≥1200px (user 07/12) */
@@ -2275,6 +2278,19 @@ address.ist-ct-list{gap:8px; margin:0 0 16px; padding-top:16px; border-top:1px s
     -webkit-mask-image:radial-gradient(ellipse 100% 75% at 0% 50%, black 35%, transparent 100%); mask-image:radial-gradient(ellipse 100% 75% at 0% 50%, black 35%, transparent 100%)}  /* elip: tan dần cả trên/dưới/phải, không lộ mép cắt */
   /* CHANGE #gt-bgart-right: thêm ảnh chìm bên phải, đối xứng bên trái (user 07/12) — ảnh chìm đối diện của trang chủ (máy cắt giấy) */
   .ist-gt-bgart img.ist-gt-bgart-r{left:auto; right:0; -webkit-mask-image:radial-gradient(ellipse 100% 75% at 100% 50%, black 35%, transparent 100%); mask-image:radial-gradient(ellipse 100% 75% at 100% 50%, black 35%, transparent 100%)}
+}
+</style>
+<style id="ist-gt-dhbg-css">
+/* CHANGE #gt-dhbg: Định hướng trong khung nền xám tràn 2 bên + ảnh chìm (user 07/12) */
+#dinh-huong-phat-trien{position:relative; background:#F4F8FD; box-shadow:0 0 0 100vmax #F4F8FD; clip-path:inset(0 -100vmax)}
+#dinh-huong-phat-trien > :not(.ist-dh-bgart){position:relative; z-index:1}
+.ist-dh-bgart{display:none}
+@media (min-width:1200px){
+  .ist-dh-bgart{display:block; position:absolute; top:0; bottom:0; left:calc(50% - 50vw); right:calc(50% - 50vw); z-index:0; pointer-events:none}
+  .ist-dh-bgart img{position:absolute; top:0; left:0; width:30vw; max-width:560px; height:100%; object-fit:cover; opacity:.12;
+    -webkit-mask-image:radial-gradient(ellipse 100% 75% at 0% 50%, black 35%, transparent 100%); mask-image:radial-gradient(ellipse 100% 75% at 0% 50%, black 35%, transparent 100%)}
+  .ist-dh-bgart img.ist-dh-bgart-r{left:auto; right:0;
+    -webkit-mask-image:radial-gradient(ellipse 100% 75% at 100% 50%, black 35%, transparent 100%); mask-image:radial-gradient(ellipse 100% 75% at 100% 50%, black 35%, transparent 100%)}
 }
 </style>
 </head>
@@ -2928,6 +2944,8 @@ document.addEventListener('focusout',function(e){var t=e.target; if(t.matches &&
 	
 <div><!-- CHANGE #gt-full: bỏ giới hạn 1000px, 5 khối cuối rộng bằng các khối trên (user 07/12) -->
 <section id="dinh-huong-phat-trien" style="padding: 40px 0;">
+<!-- CHANGE #gt-dhbg: ảnh chìm dưới nền xám (user 07/12) -->
+<div class="ist-dh-bgart" aria-hidden="true"><img src="wp-content/uploads/2026/03/may-in-ky-thuat-so-in-tem-nhan-dan-insieutoc.jpeg" alt="" width="800" height="600" loading="lazy" decoding="async"><img class="ist-dh-bgart-r" src="wp-content/uploads/2026/03/may-in-kts-in-nhan-bao-bi-san-pham-insieutoc.jpeg" alt="" width="800" height="600" loading="lazy" decoding="async"></div>
 <!-- CHANGE #gt-dh: gom 3 mảnh về 1 section, 3 ý thành thẻ, đoạn kết thành hộp nhấn; chữ nguyên văn (user 07/12) -->
 <h2 style="text-align: center;"><strong><span style="color: #079fe0;">ĐỊNH HƯỚNG PHÁT TRIỂN CÔNG TY</span></strong></h2>
 <p class="ist-dh-lead">Ngay từ trước khi In Siêu Tốc chính thức ra mắt, CEO Phạm Đăng Hưng đã hoạch định sẵn một lộ trình phát triển bài bản và chi tiết. Chiến lược này được chia thành hai giai đoạn rõ rệt: 5 năm đầu tiên tập trung xây dựng nền tảng vững chắc và 10 năm tiếp theo hướng tới sự tăng trưởng bền vững. Cụ thể:</p>

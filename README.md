@@ -57,6 +57,8 @@ Kiểm 07/12/2026: chiều cao desktop 1366px = 7.274px, bằng trang thật; mo
 - 07/12: Hero — thêm ảnh chìm bên phải đối xứng bên trái (ảnh máy cắt giấy như trang chủ).
 - 07/12: Hành trình phát triển — timeline bỏ giới hạn 1000px, rộng bằng các khối khác.
 - 07/12: H2 "CẢM NHẬN KHÁCH HÀNG" → "KHÁCH HÀNG NÓI GÌ VỀ CHÚNG TÔI".
+- 07/12: Định hướng — nền xám tràn 2 bên + 2 ảnh chìm (≥1200px) (dhbg_fix.py).
+- 07/12: Form liên hệ cùng cỡ trang chủ: bảng 1213px desktop / tràn mép mobile; thêm CSS CF7 nguyên văn (bỏ 21px dư phía trên form).
 
 ## Sửa trang
 
