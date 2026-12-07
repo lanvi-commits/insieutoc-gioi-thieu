@@ -62,6 +62,7 @@ Kiểm 07/12/2026: chiều cao desktop 1366px = 7.274px, bằng trang thật; mo
 - 07/12: Mô tả dưới H2 khối Khách hàng nói gì + Các hoạt động giới hạn 760px (hết tràn 2 bên).
 - 07/12: Định hướng — hộp nhấn đoạn kết nền trắng như 3 thẻ.
 - 07/12: Form liên hệ đồng bộ lại CSS trang chủ mới nhất (tick cam kết: tròn vàng #FBBC04 + dấu tick trắng).
+- 07/12: Mô tả khối Dịch vụ theo trang chủ mới: "7 dịch vụ in chính … cùng 11 ấn phẩm văn phòng, quảng cáo khác…".
 
 ## Sửa trang
 
