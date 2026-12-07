@@ -55,3 +55,4 @@ Kiểm 07/12/2026: chiều cao desktop 1366px = 7.274px, bằng trang thật; mo
 ## Sửa trang
 
 Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
+- 07/12: Nền hero xanh nhạt đậm 1 nấc #EAF5FE → #DCEEFC (quầng #CFEAFB → #C6E4FA) như bản trang chủ (hero_fix.py; token trong #ist-gt-popup-css do popup_fix.py chép từ trang chủ — dựng lại với trang chủ mới là ra đúng màu này).
