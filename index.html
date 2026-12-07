@@ -1610,18 +1610,18 @@ table th, table td {
   display:block; margin:0 0 36px; padding:48px 0 52px; background:var(--brand-hero-bg); font-family:Montserrat,Tahoma,Geneva,sans-serif}
 .ist-gt-wrap{display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:48px; align-items:center; max-width:1200px; margin:0 auto; padding:0 15px; box-sizing:border-box}
 .ist-gt-eyebrow{margin:0 0 10px; font-size:14px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--brand-primary-dark)}
-.ist-gt-hero h1{margin:0 0 16px; font-size:40px; font-weight:800; line-height:1.2; text-transform:none; color:var(--brand-ink)}
-.ist-gt-lead{margin:0 0 18px; max-width:560px; font-size:17px; line-height:1.65; color:var(--brand-text)}
+.ist-gt-hero h1{margin:0 0 16px; font-size:40px; font-weight:700; line-height:1.15; letter-spacing:-.01em; text-transform:none; color:var(--brand-ink)} /* CHANGE #gt-type: cỡ chữ theo hero trang chủ (user 07/12) */
+.ist-gt-lead{margin:0 0 18px; max-width:560px; font-size:15px; line-height:1.7; color:var(--brand-text)}
 .ist-gt-rating{display:flex; flex-wrap:wrap; align-items:center; gap:6px 10px; margin:0 0 22px; font-size:15px; color:var(--brand-ink)}
 .ist-gt-rating svg{width:26px; height:26px; flex:none}
 .ist-gt-rating strong{font-weight:700}
-.ist-gt-stars{color:var(--brand-star); font-size:17px; letter-spacing:2px}
+.ist-gt-stars{color:var(--brand-star); font-size:18px; line-height:1; letter-spacing:2px}
 .ist-gt-hero ul.ist-gt-stats{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; max-width:560px; margin:0 0 26px; padding:0; list-style:none}
 .ist-gt-hero ul.ist-gt-stats li{display:flex; flex-direction:column; gap:4px; margin:0; padding:14px 16px; border:1px solid var(--brand-line); border-radius:var(--brand-radius); background:var(--brand-surface)}
-.ist-gt-stats strong{font-size:24px; font-weight:800; line-height:1.15; color:var(--brand-primary-dark)}
+.ist-gt-stats strong{font-size:20px; font-weight:800; line-height:1.15; color:var(--brand-primary-dark)}
 .ist-gt-stats span{font-size:13px; line-height:1.4; color:var(--brand-muted)}
 .ist-gt-acts{display:flex; flex-wrap:wrap; gap:12px}
-.ist-gt-btn{display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:50px; padding:0 22px; border:2px solid var(--brand-primary); border-radius:999px; font-size:15px; font-weight:700; line-height:1.2; text-decoration:none; transition:background-color .2s, color .2s, transform .2s}
+.ist-gt-btn{display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:50px; padding:0 22px; border:2px solid var(--brand-primary); border-radius:999px; font-size:16px; font-weight:700; line-height:1.2; text-decoration:none; transition:background-color .2s, color .2s, transform .2s}
 .ist-gt-zalo{background:var(--brand-primary); color:var(--brand-surface)}
 .ist-gt-zalo img{width:30px; height:30px; margin:0; padding:3px; border-radius:8px; background:var(--brand-zalo); box-sizing:border-box}
 .ist-gt-zalo:hover, .ist-gt-zalo:focus-visible{background:var(--brand-primary-dark); border-color:var(--brand-primary-dark); color:var(--brand-surface)}
@@ -1635,20 +1635,21 @@ table th, table td {
 .ist-gt-media img.ist-gt-m1{object-position:58% 0}
 #ve-cong-ty h2.ist-gt-was-h1{font-size:27.2px; line-height:1.3; margin:0 0 13.6px; text-transform:uppercase}
 @media (prefers-reduced-motion:no-preference){.ist-gt-btn:hover{transform:translateY(-2px)}}
-@media (max-width:1199px){.ist-gt-hero h1{font-size:34px}.ist-gt-media{height:380px}}
+@media (max-width:1199px){.ist-gt-media{height:380px}}
 @media (max-width:1023px){
   .ist-gt-wrap{grid-template-columns:1fr; gap:28px}
+  .ist-gt-hero h1{font-size:34px}
   .ist-gt-lead, .ist-gt-hero ul.ist-gt-stats{max-width:none}
   .ist-gt-media{height:340px}
 }
 @media (max-width:767px){
   .ist-gt-hero{padding:28px 0 32px; margin-bottom:24px}
-  .ist-gt-hero h1{font-size:28px}
-  .ist-gt-lead{font-size:16px}
+  .ist-gt-hero h1{font-size:26px}
+  .ist-gt-lead{font-size:14px}
+  .ist-gt-rating{font-size:13px}
+  .ist-gt-stars{font-size:16px}
   .ist-gt-hero ul.ist-gt-stats{gap:8px}
   .ist-gt-hero ul.ist-gt-stats li{padding:12px 10px}
-  .ist-gt-stats strong{font-size:19px}
-  .ist-gt-stats span{font-size:12px}
   .ist-gt-acts{flex-direction:column}
   .ist-gt-btn{width:100%}
   .ist-gt-media{display:block; height:auto}
