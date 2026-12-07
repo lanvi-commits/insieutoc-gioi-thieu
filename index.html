@@ -1606,13 +1606,12 @@ table th, table td {
 }</style><noscript><style id="rocket-lazyload-nojs-css">.rll-youtube-player, [data-lazy-src]{display:none !important;}</style></noscript>	
 	<style id="rocket-lazyrender-inline-css">[data-wpr-lazyrender] {content-visibility: auto;}</style><meta name="generator" content="WP Rocket 3.21.3" data-wpr-features="wpr_delay_js wpr_defer_js wpr_minify_js wpr_lazyload_images wpr_lazyload_iframes wpr_preconnect_external_domains wpr_automatic_lazy_rendering wpr_oci wpr_image_dimensions wpr_minify_css wpr_preload_links wpr_desktop" /><style id="ist-gt-hero-css">
 /* CHANGE #gt-hero — token theo hero bản sao trang chủ */
-.ist-gt-hero{--brand-primary:#1673DD; --brand-primary-dark:#0B4FA8; --brand-hero-bg:#EAF5FE; --brand-ink:#111111; --brand-text:#2B2B2B; --brand-muted:#5B6470; --brand-line:#D9E2EC; --brand-surface:#FFFFFF; --brand-star:#FBBC04; --brand-zalo:#007FF7; --brand-radius:14px; --brand-radius-lg:24px;
+.ist-gt-hero{--brand-primary:#1673DD; --brand-primary-dark:#0B4FA8; --brand-hero-bg:#EAF5FE; --brand-ink:#111111; --brand-text:#2B2B2B; --brand-muted:#5B6470; --brand-line:#D9E2EC; --brand-surface:#FFFFFF; --brand-star:#FBBC04; --brand-zalo:#007FF7; --brand-red:#E53935; --brand-red-dark:#C4161C; --brand-radius:14px; --brand-radius-lg:24px;
   display:block; margin:0 0 36px; padding:48px 0 52px; background:var(--brand-hero-bg); font-family:Montserrat,Tahoma,Geneva,sans-serif}
 .ist-gt-wrap{display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:48px; align-items:center; max-width:1200px; margin:0 auto; padding:0 15px; box-sizing:border-box}
-.ist-gt-eyebrow{margin:0 0 10px; font-size:14px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--brand-primary-dark)}
 .ist-gt-hero h1{margin:0 0 16px; font-size:36px; font-weight:700; line-height:1.15; letter-spacing:-.01em; text-transform:none; color:var(--brand-ink)} /* CHANGE #gt-type: cỡ chữ theo hero trang chủ; H1 40/34/26 → 36/31/24 (user 07/12 "H1 hơi to") */
 .ist-gt-lead{margin:0 0 18px; max-width:560px; font-size:15px; line-height:1.7; color:var(--brand-text)}
-.ist-gt-rating{display:flex; flex-wrap:wrap; align-items:center; gap:6px 10px; margin:0 0 22px; font-size:15px; color:var(--brand-ink)}
+.ist-gt-rating{display:flex; flex-wrap:wrap; align-items:center; gap:6px 10px; margin:0 0 18px; /* CHANGE #gt-rating-top: đánh giá trên H1 như trang chủ, bỏ dòng Về chúng tôi (user 07/12) */ font-size:15px; color:var(--brand-ink)}
 .ist-gt-rating svg{width:26px; height:26px; flex:none}
 .ist-gt-rating strong{font-weight:700}
 .ist-gt-stars{color:var(--brand-star); font-size:18px; line-height:1; letter-spacing:2px}
@@ -1621,18 +1620,26 @@ table th, table td {
 .ist-gt-stats strong{font-size:20px; font-weight:800; line-height:1.15; color:var(--brand-primary-dark)}
 .ist-gt-stats span{font-size:13px; line-height:1.4; color:var(--brand-muted)}
 .ist-gt-acts{display:flex; flex-wrap:wrap; gap:12px}
-.ist-gt-btn{display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:50px; padding:0 22px; border:2px solid var(--brand-primary); border-radius:999px; font-size:16px; font-weight:700; line-height:1.2; text-decoration:none; transition:background-color .2s, color .2s, transform .2s}
-.ist-gt-zalo{background:var(--brand-primary); color:var(--brand-surface)}
+/* CHANGE #gt-tip: tooltip ⓘ 3 chỉ số, như hero trang chủ (user 07/12) */
+.ist-gt-hero ul.ist-gt-stats li{position:relative; padding-right:34px}
+.ist-gt-tip{position:absolute; top:8px; right:8px; display:inline-flex}
+.ist-gt-tip button{display:inline-flex; align-items:center; justify-content:center; width:24px; height:24px; min-height:0; margin:0; padding:0; border:0; border-radius:50%; background:transparent; color:var(--brand-muted); cursor:help; box-shadow:none}
+.ist-gt-tip button:hover{color:var(--brand-primary)}
+.ist-gt-tip button svg{width:15px; height:15px}
+.ist-gt-tip [role=tooltip]{position:absolute; bottom:calc(100% + 8px); left:50%; transform:translateX(calc(-50% + var(--tip-dx, 0px))); width:240px; max-width:calc(100vw - 16px); padding:10px 12px; border-radius:10px; background:var(--brand-ink); color:var(--brand-surface); font-size:13px; font-weight:400; line-height:1.5; text-align:left; opacity:0; visibility:hidden; pointer-events:none; z-index:5}
+.ist-gt-tip:hover [role=tooltip], .ist-gt-tip button:focus-visible + [role=tooltip], .ist-gt-tip.is-open [role=tooltip]{opacity:1; visibility:visible}
+.ist-gt-btn{display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:50px; padding:0 22px; border:2px solid var(--brand-primary); border-radius:12px; /* CHANGE #gt-cta: bo 12px như nút trang chủ */ font-size:16px; font-weight:700; line-height:1.2; text-decoration:none; transition:background-color .2s, color .2s, transform .2s}
+.ist-gt-quote{border-color:transparent; background:linear-gradient(90deg,var(--brand-red),var(--brand-red-dark)); color:var(--brand-surface)}
+.ist-gt-quote:hover, .ist-gt-quote:focus-visible{background:var(--brand-red-dark); color:var(--brand-surface)}
+.ist-gt-zalo{background:transparent; color:var(--brand-primary-dark)}
 .ist-gt-zalo img{width:30px; height:30px; margin:0; padding:3px; border-radius:8px; background:var(--brand-zalo); box-sizing:border-box}
-.ist-gt-zalo:hover, .ist-gt-zalo:focus-visible{background:var(--brand-primary-dark); border-color:var(--brand-primary-dark); color:var(--brand-surface)}
-.ist-gt-ghost{background:var(--brand-surface); color:var(--brand-primary-dark)}
-.ist-gt-ghost svg{width:18px; height:18px; fill:currentColor}
-.ist-gt-ghost:hover, .ist-gt-ghost:focus-visible{background:var(--brand-primary); color:var(--brand-surface)}
+.ist-gt-zalo:hover, .ist-gt-zalo:focus-visible{background:var(--brand-surface); color:var(--brand-primary-dark)}
 .ist-gt-btn:focus-visible{outline:2px solid var(--brand-primary-dark); outline-offset:2px}
 .ist-gt-media{display:grid; grid-template-columns:minmax(0,1.45fr) minmax(0,1fr); grid-template-rows:minmax(0,1fr) minmax(0,1fr); gap:14px; height:430px}
-.ist-gt-media img{width:100%; height:100%; min-height:0; margin:0; object-fit:cover; object-position:0 0; border-radius:var(--brand-radius-lg); box-shadow:0 10px 30px rgba(11,79,168,.12)}
+.ist-gt-ph{display:block; min-height:0; overflow:hidden; border-radius:var(--brand-radius-lg); box-shadow:0 10px 30px rgba(11,79,168,.12)} /* khung che để zoom ảnh (CHANGE #gt-zoom) */
+.ist-gt-media img{display:block; width:100%; height:100%; min-height:0; margin:0; object-fit:cover; object-position:0 0}
 .ist-gt-m1{grid-row:1 / span 2}
-.ist-gt-media img.ist-gt-m1{object-position:58% 0}
+.ist-gt-m1 img{object-position:58% 0}
 #ve-cong-ty h2.ist-gt-was-h1{font-size:27.2px; line-height:1.3; margin:0 0 13.6px; text-transform:uppercase}
 @media (prefers-reduced-motion:no-preference){.ist-gt-btn:hover{transform:translateY(-2px)}}
 @media (max-width:1199px){.ist-gt-media{height:380px}}
@@ -1649,14 +1656,25 @@ table th, table td {
   .ist-gt-rating{font-size:13px}
   .ist-gt-stars{font-size:16px}
   .ist-gt-hero ul.ist-gt-stats{gap:8px}
-  .ist-gt-hero ul.ist-gt-stats li{padding:12px 10px}
+  .ist-gt-hero ul.ist-gt-stats li{padding:26px 10px 12px}
+  .ist-gt-tip{top:4px; right:4px}
   .ist-gt-acts{flex-direction:column}
   .ist-gt-btn{width:100%}
   .ist-gt-media{display:block; height:auto}
-  .ist-gt-media img.ist-gt-m1{height:auto; aspect-ratio:500 / 413}
+  .ist-gt-m1 img{height:auto; aspect-ratio:500 / 413}
   .ist-gt-m2, .ist-gt-m3{display:none}
 }
 @media (max-width:549px){#ve-cong-ty h2.ist-gt-was-h1{font-size:22.4px; margin-bottom:11.2px}}
+</style>
+<style id="ist-gt-zoom-css">
+/* CHANGE #gt-zoom: zoom ảnh khi rê chuột, toàn trang Giới thiệu (user 07/12) */
+#content .ist-zoom{display:block; width:fit-content; max-width:100%; margin:0 auto; overflow:hidden; line-height:0}
+#content .testimonial-image.circle{border-radius:50%; overflow:hidden}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  #content img:not(.ist-gt-btn img){transition:transform .5s ease-out}
+  /* rê vào KHUNG ảnh (nút play video / link phủ lên ảnh vẫn kích hoạt) */
+  #content img:not(.ist-gt-btn img):hover, #content :is(.ist-gt-ph, .ist-zoom, .img-inner, .image-cover, .box-image, .rll-youtube-player, .testimonial-image):hover img{transform:scale(1.06)}
+}
 </style>
 </head>
 
@@ -1894,26 +1912,44 @@ sales.insieutoc@gmail.com
 <section class="ist-gt-hero" aria-labelledby="ist-gt-h1">
   <div class="ist-gt-wrap">
     <div class="ist-gt-text">
-      <p class="ist-gt-eyebrow">Về chúng tôi</p>
-      <h1 id="ist-gt-h1">Giới thiệu về Công ty In Siêu Tốc VN</h1>
-      <p class="ist-gt-lead">In Siêu Tốc được ông Phạm Đăng Hưng thành lập vào ngày 15/1/2015 nhằm giải quyết nhu cầu in ấn cấp thiết của các doanh nghiệp vừa và nhỏ.</p>
       <p class="ist-gt-rating"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg><span>Đánh giá Google <strong>5,0/5</strong> (364 lượt đánh giá)</span><span class="ist-gt-stars" aria-hidden="true">★★★★★</span></p>
+      <h1 id="ist-gt-h1">Giới thiệu về Công ty In Siêu Tốc VN</h1>
+      <p class="ist-gt-lead">In Siêu Tốc được ông Phạm Đăng Hưng thành lập vào ngày 15/1/2015 nhằm giải quyết nhu cầu in ấn cấp thiết của các doanh nghiệp vừa và nhỏ. Từ năm 2022, In Siêu Tốc mở rộng quy mô, đầu tư đồng bộ dây chuyền công nghệ hiện đại và vận hành theo ba nguyên tắc: Tốc độ nhanh, Chất lượng tốt, Chi phí hợp lý. In Siêu Tốc cung cấp dịch vụ in decal, tem nhãn, túi giấy, hộp giấy, catalogue và 12+ ấn phẩm quảng cáo khác cho doanh nghiệp tại TP.HCM.</p>
       <ul class="ist-gt-stats">
-        <li><strong>200.000+</strong><span>Đơn hàng hoàn thành</span></li>
-        <li><strong>50.000+</strong><span>Khách hàng đã phục vụ</span></li>
-        <li><strong>10+</strong><span>Năm kinh nghiệm</span></li>
+        <li><strong>200.000+</strong><span>Đơn hàng hoàn thành</span><span class="ist-gt-tip"><button type="button" aria-describedby="ist-gt-tip-1" aria-label="Chi tiết: 200.000+ đơn hàng"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M12 11v6M12 7.5v.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg></button><span role="tooltip" id="ist-gt-tip-1">Trong suốt 1 thập kỷ, In Siêu Tốc đã hoàn thành xuất sắc hơn 200.000 đơn hàng.</span></span></li>
+        <li><strong>50.000+</strong><span>Khách hàng đã phục vụ</span><span class="ist-gt-tip"><button type="button" aria-describedby="ist-gt-tip-2" aria-label="Chi tiết: 50.000+ khách hàng"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M12 11v6M12 7.5v.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg></button><span role="tooltip" id="ist-gt-tip-2">In Siêu Tốc tự hào đã đồng hành cùng hơn 50.000 khách hàng.</span></span></li>
+        <li><strong>10+</strong><span>Năm kinh nghiệm</span><span class="ist-gt-tip"><button type="button" aria-describedby="ist-gt-tip-3" aria-label="Chi tiết: 10+ năm kinh nghiệm"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M12 11v6M12 7.5v.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg></button><span role="tooltip" id="ist-gt-tip-3">Thành lập ngày 15/1/2015 dưới sự dẫn dắt của ông Phạm Đăng Hưng (GPKD 0313096606 cấp ngày 15/01/2015).</span></span></li>
       </ul>
-      <div class="ist-gt-acts">
+      <div class="ist-gt-acts"><!-- CHANGE #gt-cta: Nhận báo giá nhanh (đỏ, trái) + Chat Zalo (viền), bỏ nút Xem video (user 07/12) -->
+        <a class="ist-gt-btn ist-gt-quote" href="https://insieutoc.vn/bao-gia/">Nhận báo giá nhanh</a>
         <a class="ist-gt-btn ist-gt-zalo" href="https://zalo.me/0903796829" target="_blank" rel="noopener"><img src="wp-content/uploads/2024/12/zalo-1.png" width="30" height="30" alt="">Chat Zalo 0903 79 68 29</a>
-        <a class="ist-gt-btn ist-gt-ghost" href="#ve-cong-ty"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Xem video giới thiệu</a>
       </div>
     </div>
     <div class="ist-gt-media">
-      <img class="ist-gt-m1" src="wp-content/uploads/2026/03/337-e1774862487323.png" width="500" height="413" alt="Đội ngũ In Siêu Tốc kiểm tra bản in tại xưởng" fetchpriority="high">
-      <img class="ist-gt-m2" src="wp-content/uploads/2026/03/20-510x507.png" width="510" height="507" alt="Nhân viên thiết kế kiểm tra file in decal tại văn phòng" loading="lazy">
-      <img class="ist-gt-m3" src="wp-content/uploads/2026/03/336-510x510.png" width="510" height="510" alt="Nhân viên In Siêu Tốc kiểm tra tờ in trên máy in offset" loading="lazy">
+      <span class="ist-gt-ph ist-gt-m1"><img src="wp-content/uploads/2026/03/337-e1774862487323.png" width="500" height="413" alt="Đội ngũ In Siêu Tốc kiểm tra bản in tại xưởng" fetchpriority="high"></span>
+      <span class="ist-gt-ph ist-gt-m2"><img src="wp-content/uploads/2026/03/20-510x507.png" width="510" height="507" alt="Nhân viên thiết kế kiểm tra file in decal tại văn phòng" loading="lazy"></span>
+      <span class="ist-gt-ph ist-gt-m3"><img src="wp-content/uploads/2026/03/336-510x510.png" width="510" height="510" alt="Nhân viên In Siêu Tốc kiểm tra tờ in trên máy in offset" loading="lazy"></span>
     </div>
   </div>
+<script id="ist-gt-tip-js">
+/* CHANGE #gt-tip: căn tooltip không tràn màn hình; chạm để mở trên mobile, Esc / chạm ngoài để đóng */
+(function(){
+  var tips=[].slice.call(document.querySelectorAll('.ist-gt-tip'));
+  function fit(tp){ var b=tp.querySelector('[role=tooltip]'); b.style.setProperty('--tip-dx','0px');
+    var r=b.getBoundingClientRect(), dx=0, m=8;
+    if(r.right>innerWidth-m) dx=innerWidth-m-r.right; if(r.left+dx<m) dx=m-r.left;
+    b.style.setProperty('--tip-dx', dx+'px'); }
+  function closeTips(except){ tips.forEach(function(x){ if(x!==except) x.classList.remove('is-open'); }); }
+  tips.forEach(function(tp){
+    tp.addEventListener('mouseenter',function(){ fit(tp); });
+    var btn=tp.querySelector('button');
+    btn.addEventListener('focus',function(){ fit(tp); });
+    btn.addEventListener('click',function(e){ e.stopPropagation(); closeTips(tp); if(tp.classList.toggle('is-open')) fit(tp); });
+  });
+  document.addEventListener('click',function(){ closeTips(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeTips(); });
+})();
+</script>
 </section>
 			<div style="max-width: 1200px; margin: 0 auto; padding: 0 15px;">
 <!-- CHANGE #flow 07/12: Giới thiệu → Tầm nhìn/Sứ mệnh → Giá trị cốt lõi → Hành trình → CEO → Thành tựu → Định hướng → Cảm nhận → KH tiêu biểu → Hoạt động -->
@@ -1976,7 +2012,7 @@ sales.insieutoc@gmail.com
 				<div class="col-inner"  >
 			
 			
-<p><img fetchpriority="high" decoding="async" class="aligncenter wp-image-33062 size-full" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20413'%3E%3C/svg%3E" alt="" width="500" height="413" data-lazy-src="wp-content/uploads/2026/03/337-e1774862487323.png" /><noscript><img fetchpriority="high" decoding="async" class="aligncenter wp-image-33062 size-full" src="wp-content/uploads/2026/03/337-e1774862487323.png" alt="" width="500" height="413" /></noscript></p>
+<p><span class="ist-zoom"><img fetchpriority="high" decoding="async" class="aligncenter wp-image-33062 size-full" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20413'%3E%3C/svg%3E" alt="" width="500" height="413" data-lazy-src="wp-content/uploads/2026/03/337-e1774862487323.png" /></span><noscript><img fetchpriority="high" decoding="async" class="aligncenter wp-image-33062 size-full" src="wp-content/uploads/2026/03/337-e1774862487323.png" alt="" width="500" height="413" /></noscript></p>
 <div style="text-align: center;"></div>
 		</div>
 					</div>
