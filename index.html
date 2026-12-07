@@ -2016,7 +2016,7 @@ html:has(.ist-dlg[open]){overflow:hidden}
 <style id="ist-gt-dh-css">
 /* CHANGE #gt-dh: Định hướng phát triển công ty (user 07/12) */
 #dinh-huong-phat-trien .ist-dh-lead{max-width:760px; margin:0 auto 32px; text-align:center}
-#dinh-huong-phat-trien ul.ist-dh-list{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; max-width:1000px; margin:0 auto 28px; padding:0; list-style:none}
+#dinh-huong-phat-trien ul.ist-dh-list{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; margin:0 0 28px; padding:0; list-style:none}
 #dinh-huong-phat-trien li.ist-dh-item{margin:0; padding:24px; list-style:none; border:2px solid #079FE0; border-radius:15px; background:#FFFFFF; transition:transform .25s ease-out, box-shadow .25s ease-out}
 .ist-dh-top{display:flex; align-items:center; justify-content:space-between; margin-bottom:14px}
 .ist-dh-ic{display:flex; align-items:center; justify-content:center; width:52px; height:52px; border-radius:50%; background:#EAF5FE; color:#1673DD; transition:background-color .25s ease-out, color .25s ease-out}
@@ -2028,7 +2028,7 @@ html:has(.ist-dlg[open]){overflow:hidden}
   #dinh-huong-phat-trien li.ist-dh-item:hover{transform:translateY(-6px); box-shadow:0 14px 30px rgba(11,79,168,.16)}
 }
 @media (prefers-reduced-motion:reduce){#dinh-huong-phat-trien li.ist-dh-item, .ist-dh-ic{transition:none}}
-#dinh-huong-phat-trien .ist-dh-close{max-width:1000px; margin:0 auto; padding:20px 24px; border-left:4px solid #1673DD; border-radius:12px; background:#EAF5FE; font-size:16px; line-height:1.7; color:#2B2B2B}
+#dinh-huong-phat-trien .ist-dh-close{margin:0; padding:20px 24px; border-left:4px solid #1673DD; border-radius:12px; background:#EAF5FE; font-size:16px; line-height:1.7; color:#2B2B2B}
 @media (max-width:849px){#dinh-huong-phat-trien ul.ist-dh-list{grid-template-columns:minmax(0,1fr); gap:16px}}
 @media (max-width:767px){
   #dinh-huong-phat-trien .ist-dh-lead{margin-bottom:24px}
@@ -2911,7 +2911,7 @@ document.addEventListener('focusout',function(e){var t=e.target; if(t.matches &&
 
 <!-- CHANGE #gt-no-thanh-tuu: bỏ khối Thành tựu đạt được, 3 chỉ số đã có ở hero (user 07/12) -->
 	
-<div style="max-width: 1000px; margin: 0 auto;"><!-- giữ bề rộng 1000px như bản gốc (trước đây do div ảnh Hành trình không đóng) -->
+<div><!-- CHANGE #gt-full: bỏ giới hạn 1000px, 5 khối cuối rộng bằng các khối trên (user 07/12) -->
 <section id="dinh-huong-phat-trien" style="padding: 40px 0;">
 <!-- CHANGE #gt-dh: gom 3 mảnh về 1 section, 3 ý thành thẻ, đoạn kết thành hộp nhấn; chữ nguyên văn (user 07/12) -->
 <h2 style="text-align: center;"><strong><span style="color: #079fe0;">ĐỊNH HƯỚNG PHÁT TRIỂN CÔNG TY</span></strong></h2>
