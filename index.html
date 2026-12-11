@@ -3427,6 +3427,15 @@ if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_c
     var raf; t.addEventListener('scroll', function(){ cancelAnimationFrame(raf); raf=requestAnimationFrame(render); }, {passive:true});
     window.addEventListener('resize', render);
     render();
+    var reduce=window.matchMedia('(prefers-reduced-motion: reduce)'), vis=false, idleUntil=0;
+    if('IntersectionObserver' in window) new IntersectionObserver(function(es){ vis=es[0].isIntersecting; }, {threshold:.4}).observe(t); else vis=true;
+    function rest(){ idleUntil=Date.now()+8000; }
+    t.addEventListener('touchstart', rest, {passive:true}); t.addEventListener('wheel', rest, {passive:true});
+    arrows.forEach(function(b){ b.addEventListener('click', rest); });
+    setInterval(function(){
+      if(!nav.offsetWidth || nav.classList.contains('is-one') || !vis || reduce.matches || document.hidden || Date.now()<idleUntil || t.contains(document.activeElement)) return;
+      if(atEnd()) t.scrollTo({left:0, behavior:'smooth'}); else t.scrollBy({left:step(), behavior:'smooth'});
+    }, 5000);
   });
 })();
 </script>
