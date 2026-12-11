@@ -1902,6 +1902,8 @@ function istZalo(btn){
   #section_1062644557 #row-576616436::-webkit-scrollbar{display:none}
   #section_1062644557 #row-576616436 > .col{flex:0 0 100%; max-width:100%; scroll-snap-align:start}
   #section_1062644557 .ist-gt-slnav{margin-top:4px}
+  #section_1062644557 .ist-gt-slnav .ist-svc-dots{display:none}
+  #section_1062644557 .ist-gt-cnt{display:block; min-width:64px; font-size:14px; font-weight:600; text-align:center; color:#5B6B7F}
 }
 </style>
 </head>
@@ -2937,7 +2939,7 @@ document.addEventListener('focusout',function(e){var t=e.target; if(t.matches &&
 
 	
 </div>
-<div class="ist-svc-nav ist-gt-slnav" data-sl="hd"><button type="button" class="ist-svc-arrow" data-dir="-1" aria-label="Hoạt động trước"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><div class="ist-svc-dots" aria-hidden="true"></div><button type="button" class="ist-svc-arrow" data-dir="1" aria-label="Hoạt động sau"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<div class="ist-svc-nav ist-gt-slnav" data-sl="hd"><button type="button" class="ist-svc-arrow" data-dir="-1" aria-label="Hoạt động trước"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><div class="ist-svc-dots" aria-hidden="true"></div><span class="ist-gt-cnt" aria-live="polite"></span><button type="button" class="ist-svc-arrow" data-dir="1" aria-label="Hoạt động sau"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
 		</div>
 
 		
@@ -3417,7 +3419,7 @@ if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_c
   var T={tl:['#hanh-trinh-phat-trien .ist-tl-scroll','.ist-tl-step'], dh:['#dinh-huong-phat-trien ul.ist-dh-list','.ist-dh-item'], hd:['#row-576616436','#row-576616436 > .col']};
   [].forEach.call(document.querySelectorAll('.ist-gt-slnav'), function(nav){
     var c=T[nav.getAttribute('data-sl')], t=document.querySelector(c[0]); if(!t) return;
-    var dots=nav.querySelector('.ist-svc-dots'), arrows=nav.querySelectorAll('.ist-svc-arrow');
+    var dots=nav.querySelector('.ist-svc-dots'), arrows=nav.querySelectorAll('.ist-svc-arrow'), cnt=nav.querySelector('.ist-gt-cnt');
     function step(){ var it=t.querySelector(c[1]); var g=parseFloat(getComputedStyle(it.parentNode).columnGap)||0; return it.getBoundingClientRect().width+g; }
     function max(){ return t.scrollWidth-t.clientWidth; }
     function atEnd(){ return t.scrollLeft>=max()-2; }
@@ -3427,6 +3429,7 @@ if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_c
       if(dots.children.length!==n){ dots.innerHTML=''; for(var k=0;k<n;k++) dots.appendChild(document.createElement('span')); }
       var cur=atEnd()?n-1:Math.min(n-1, Math.round(t.scrollLeft/step()));
       for(var k=0;k<n;k++) dots.children[k].className = k===cur ? 'is-on' : '';
+      if(cnt) cnt.textContent=(cur+1)+' / '+n;
       arrows[0].setAttribute('aria-disabled', t.scrollLeft<=2 ? 'true':'false');
     }
     arrows.forEach(function(b){ b.addEventListener('click', function(){
