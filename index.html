@@ -2335,6 +2335,14 @@ address.ist-ct-list{gap:8px; margin:0 0 16px; padding-top:16px; border-top:1px s
   #dinh-huong-phat-trien .ist-gt-slnav{margin-bottom:24px}
 }
 </style>
+<style id="ist-gt-zalo-solid-css">
+/* CHANGE #gt-zalo-solid (user 11/12): như nút Zalo hero trang chủ — #0068FF chữ trắng 4,75:1 (AA); #007FF7 (--brand-zalo) chỉ 3,9:1 */
+.ist-gt-hero .ist-gt-zalo.ist-zalo-solid{--zalo-solid:#0068FF; border-color:var(--zalo-solid); background:var(--zalo-solid); color:var(--brand-surface); box-shadow:0 8px 20px rgba(0,104,255,.22)}
+.ist-gt-hero .ist-gt-zalo.ist-zalo-solid:hover, .ist-gt-hero .ist-gt-zalo.ist-zalo-solid:focus-visible{border-color:#0057D6; background:#0057D6; color:var(--brand-surface); box-shadow:0 8px 20px rgba(0,104,255,.3)}
+.ist-gt-hero .ist-gt-zalo.ist-zalo-solid:focus-visible{outline-color:#0057D6}
+.ist-zalo-solid .ist-zalo-ic{flex:none; display:inline-flex; width:32px; height:32px; padding:3px; box-sizing:border-box; border-radius:8px; overflow:hidden; background:var(--brand-zalo); box-shadow:0 0 0 2px var(--brand-surface)}
+.ist-gt-zalo.ist-zalo-solid .ist-zalo-ic img{width:100%; height:100%; margin:0; padding:0; border-radius:0; background:none; display:block}
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-blank page-template-page-blank-php page page-id-2 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
@@ -2583,7 +2591,7 @@ sales.insieutoc@gmail.com
       </ul>
       <div class="ist-gt-acts"><!-- CHANGE #gt-cta: Nhận báo giá nhanh (đỏ, trái) + Chat Zalo (viền), bỏ nút Xem video (user 07/12) -->
         <button type="button" class="ist-gt-btn ist-gt-quote" data-open-quote aria-haspopup="dialog">Nhận báo giá nhanh</button>
-        <button type="button" class="ist-gt-btn ist-gt-zalo" onclick="window.open('https://zalo.me/0903796829','_blank','noopener')">Chat Zalo nhận báo giá<span class="ist-sr"> (mở tab mới)</span></button><!-- CHANGE #gt-zalo-text: như bản In Catalogue (user 08/12); #gt-zalo-onclick: button onclick thay link (user 11/12) -->
+        <button type="button" class="ist-gt-btn ist-gt-zalo ist-zalo-solid" onclick="window.open('https://zalo.me/0903796829','_blank','noopener')"><span class="ist-zalo-ic"><img src="wp-content/uploads/2024/12/zalo-1.png" alt="" width="32" height="32"></span>Chat Zalo nhận báo giá<span class="ist-sr"> (mở tab mới)</span></button><!-- CHANGE #gt-zalo-text: như bản In Catalogue (user 08/12); #gt-zalo-onclick: button onclick thay link (user 11/12) -->
       </div>
     </div>
     <div class="ist-gt-media">
