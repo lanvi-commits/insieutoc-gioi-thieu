@@ -2317,6 +2317,22 @@ address.ist-ct-list{gap:8px; margin:0 0 16px; padding-top:16px; border-top:1px s
 /* CHANGE #lcp-bgart: <picture> không tạo hộp riêng, CSS cũ của ảnh nền giữ nguyên (08/12) */
 .ist-gt-bgart picture{display:contents}
 </style>
+<style id="ist-gt-slide-css">
+/* CHANGE #gt-slide (user 11/12): mobile — slider có mũi tên + chấm cho Hành trình phát triển + Định hướng phát triển */
+.ist-gt-slnav{--brand-primary:#1673DD; --brand-surface:#FFFFFF; --brand-line:#D9E2EC; --brand-dot-off:#7891B0; display:none}
+@media (max-width:767px){
+  .ist-gt-slnav{display:flex; gap:8px; margin-top:14px}
+  .ist-gt-slnav.is-one{display:none}
+  .ist-gt-slnav .ist-svc-dots{gap:5px; padding:8px 9px}
+  .ist-gt-slnav .ist-svc-dots span{width:6px; height:6px}
+  .ist-gt-slnav .ist-svc-dots span.is-on{width:16px}
+  #dinh-huong-phat-trien ul.ist-dh-list{grid-template-columns:none; grid-auto-flow:column; grid-auto-columns:100%; gap:12px; margin-bottom:0;
+    overflow-x:auto; overscroll-behavior-x:contain; scroll-snap-type:x mandatory; scrollbar-width:none; padding:2px}
+  #dinh-huong-phat-trien ul.ist-dh-list::-webkit-scrollbar{display:none}
+  #dinh-huong-phat-trien li.ist-dh-item{scroll-snap-align:start}
+  #dinh-huong-phat-trien .ist-gt-slnav{margin-bottom:24px}
+}
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-blank page-template-page-blank-php page page-id-2 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
@@ -2754,6 +2770,7 @@ document.addEventListener('focusout',function(e){var t=e.target; if(t.matches &&
   </ol>
 </div>
 </div>
+<div class="ist-svc-nav ist-gt-slnav" data-sl="tl"><button type="button" class="ist-svc-arrow" data-dir="-1" aria-label="Mốc trước"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><div class="ist-svc-dots" aria-hidden="true"></div><button type="button" class="ist-svc-arrow" data-dir="1" aria-label="Mốc sau"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
 <script id="ist-gt-tl-js">
 /* CHANGE #gt-tl-anim: hiện dần timeline khi cuộn tới (1 lần) */
 (function(){
@@ -2978,6 +2995,7 @@ document.addEventListener('focusout',function(e){var t=e.target; if(t.matches &&
   <li class="ist-dh-item"><div class="ist-dh-top" aria-hidden="true"><span class="ist-dh-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="ist-dh-no">02</span></div><p>Công ty cam kết duy trì ba giá trị cốt lõi không thay đổi là Chất lượng ổn định, Giá cả phải chăng và Tốc độ nhanh chóng để phục vụ tốt nhất cho các dòng sản phẩm bao bì và tem nhãn.</p></li>
   <li class="ist-dh-item"><div class="ist-dh-top" aria-hidden="true"><span class="ist-dh-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 22V3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M5 4h12l-2.5 4L17 12H5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="ist-dh-no">03</span></div><p>Chúng tôi hướng tới mục tiêu trở thành giải pháp in ấn tối ưu nhất, giúp thương hiệu của khách hàng luôn sẵn sàng và không bao giờ bỏ lỡ bất kỳ cơ hội kinh doanh nào trên thị trường.</p></li>
 </ul>
+<div class="ist-svc-nav ist-gt-slnav" data-sl="dh"><button type="button" class="ist-svc-arrow" data-dir="-1" aria-label="Định hướng trước"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><div class="ist-svc-dots" aria-hidden="true"></div><button type="button" class="ist-svc-arrow" data-dir="1" aria-label="Định hướng sau"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
 <p class="ist-dh-close">Với những bước đi đột phá về năng lực sản xuất sau đại dịch cùng nền tảng quản trị nhân văn, In Siêu Tốc đã tạo dựng được uy tín vững chắc trong lòng đối tác. Chúng tôi tin tưởng rằng, với định hướng đúng đắn này, công ty sẽ tiếp tục là người bạn đồng hành tin cậy, cùng cộng đồng doanh nghiệp Việt Nam phát triển bền vững trong tương lai.</p>
 </section>
 
@@ -3897,6 +3915,34 @@ var wc_cart_fragments_params = {"ajax_url":"\/wp-admin\/admin-ajax.php","wc_ajax
 if(typeof mutation.addedNodes[i].getElementsByClassName!=='function'){continue}
 images=mutation.addedNodes[i].getElementsByTagName('img');is_image=mutation.addedNodes[i].tagName=="IMG";iframes=mutation.addedNodes[i].getElementsByTagName('iframe');is_iframe=mutation.addedNodes[i].tagName=="IFRAME";rocket_lazy=mutation.addedNodes[i].getElementsByClassName('rocket-lazyload');image_count+=images.length;iframe_count+=iframes.length;rocketlazy_count+=rocket_lazy.length;if(is_image){image_count+=1}
 if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_count>0){lazyLoadInstance.update()}});var b=document.getElementsByTagName("body")[0];var config={childList:!0,subtree:!0};observer.observe(b,config)}},!1)</script><script data-no-minify="1" async src="wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js"></script><script>function lazyLoadThumb(e,alt,l){var t='<img data-lazy-src="https://i.ytimg.com/vi/ID/hqdefault.jpg" alt="" width="480" height="360"><noscript><img src="https://i.ytimg.com/vi/ID/hqdefault.jpg" alt="" width="480" height="360"></noscript>',a='<button class="play" aria-label="Play Youtube video"></button>';if(l){t=t.replace('data-lazy-','');t=t.replace('loading="lazy"','');t=t.replace(/<noscript>.*?<\/noscript>/g,'');}t=t.replace('alt=""','alt="'+alt+'"');return t.replace("ID",e)+a}function lazyLoadYoutubeIframe(){var e=document.createElement("iframe"),t="ID?autoplay=1";t+=0===this.parentNode.dataset.query.length?"":"&"+this.parentNode.dataset.query;e.setAttribute("src",t.replace("ID",this.parentNode.dataset.src)),e.setAttribute("frameborder","0"),e.setAttribute("allowfullscreen","1"),e.setAttribute("allow","accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"),this.parentNode.parentNode.replaceChild(e,this.parentNode)}document.addEventListener("DOMContentLoaded",function(){var exclusions=[];var e,t,p,u,l,a=document.getElementsByClassName("rll-youtube-player");for(t=0;t<a.length;t++)(e=document.createElement("div")),(u='https://i.ytimg.com/vi/ID/hqdefault.jpg'),(u=u.replace('ID',a[t].dataset.id)),(l=exclusions.some(exclusion=>u.includes(exclusion))),e.setAttribute("data-id",a[t].dataset.id),e.setAttribute("data-query",a[t].dataset.query),e.setAttribute("data-src",a[t].dataset.src),(e.innerHTML=lazyLoadThumb(a[t].dataset.id,a[t].dataset.alt,l)),a[t].appendChild(e),(p=e.querySelector(".play")),(p.onclick=lazyLoadYoutubeIframe)});</script>
+<script id="ist-gt-slide-js">
+(function(){
+  // CHANGE #gt-slide: mũi tên trượt 1 mục (1 mốc / 1 thẻ), mục cuối bấm tiếp về đầu; chấm theo vị trí cuộn; chỉ chạy khi nav hiện (mobile)
+  var T={tl:['#hanh-trinh-phat-trien .ist-tl-scroll','.ist-tl-step'], dh:['#dinh-huong-phat-trien ul.ist-dh-list','.ist-dh-item']};
+  [].forEach.call(document.querySelectorAll('.ist-gt-slnav'), function(nav){
+    var c=T[nav.getAttribute('data-sl')], t=document.querySelector(c[0]); if(!t) return;
+    var dots=nav.querySelector('.ist-svc-dots'), arrows=nav.querySelectorAll('.ist-svc-arrow');
+    function step(){ var it=t.querySelector(c[1]); var g=parseFloat(getComputedStyle(it.parentNode).columnGap)||0; return it.getBoundingClientRect().width+g; }
+    function max(){ return t.scrollWidth-t.clientWidth; }
+    function atEnd(){ return t.scrollLeft>=max()-2; }
+    function render(){
+      if(!nav.offsetWidth && !nav.classList.contains('is-one')) return;  // máy tính: nav ẩn
+      var n=1+Math.ceil(Math.max(0,max()-2)/step()); nav.classList.toggle('is-one', n<=1);
+      if(dots.children.length!==n){ dots.innerHTML=''; for(var k=0;k<n;k++) dots.appendChild(document.createElement('span')); }
+      var cur=atEnd()?n-1:Math.min(n-1, Math.round(t.scrollLeft/step()));
+      for(var k=0;k<n;k++) dots.children[k].className = k===cur ? 'is-on' : '';
+      arrows[0].setAttribute('aria-disabled', t.scrollLeft<=2 ? 'true':'false');
+    }
+    arrows.forEach(function(b){ b.addEventListener('click', function(){
+      var d=+b.getAttribute('data-dir');
+      if(d>0 && atEnd()) t.scrollTo({left:0, behavior:'smooth'}); else t.scrollBy({left:step()*d, behavior:'smooth'});
+    }); });
+    var raf; t.addEventListener('scroll', function(){ cancelAnimationFrame(raf); raf=requestAnimationFrame(render); }, {passive:true});
+    window.addEventListener('resize', render);
+    render();
+  });
+})();
+</script>
 </body>
 
 </html>
