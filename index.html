@@ -1896,6 +1896,14 @@ function istZalo(btn){
 <style id="ist-rv-css">
 .ist-b{font-weight:bolder}
 </style>
+<style id="ist-gt-hd-slide-css">
+@media (max-width:767px){
+  #section_1062644557 #row-576616436{display:flex; flex-wrap:nowrap; justify-content:flex-start!important; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; overscroll-behavior-x:contain; -webkit-overflow-scrolling:touch; scrollbar-width:none}
+  #section_1062644557 #row-576616436::-webkit-scrollbar{display:none}
+  #section_1062644557 #row-576616436 > .col{flex:0 0 100%; max-width:100%; scroll-snap-align:start}
+  #section_1062644557 .ist-gt-slnav{margin-top:4px}
+}
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-blank page-template-page-blank-php page page-id-2 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
@@ -2929,6 +2937,7 @@ document.addEventListener('focusout',function(e){var t=e.target; if(t.matches &&
 
 	
 </div>
+<div class="ist-svc-nav ist-gt-slnav" data-sl="hd"><button type="button" class="ist-svc-arrow" data-dir="-1" aria-label="Hoạt động trước"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><div class="ist-svc-dots" aria-hidden="true"></div><button type="button" class="ist-svc-arrow" data-dir="1" aria-label="Hoạt động sau"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
 		</div>
 
 		
@@ -3405,7 +3414,7 @@ images=mutation.addedNodes[i].getElementsByTagName('img');is_image=mutation.adde
 if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_count>0){lazyLoadInstance.update()}});var b=document.getElementsByTagName("body")[0];var config={childList:!0,subtree:!0};observer.observe(b,config)}},!1)</script><script data-no-minify="1" async src="wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js"></script><script>function lazyLoadThumb(e,alt,l){var t='<img data-lazy-src="https://i.ytimg.com/vi/ID/hqdefault.jpg" alt="" width="480" height="360"><noscript><img src="https://i.ytimg.com/vi/ID/hqdefault.jpg" alt="" width="480" height="360"></noscript>',a='<button class="play" aria-label="Play Youtube video"></button>';if(l){t=t.replace('data-lazy-','');t=t.replace('loading="lazy"','');t=t.replace(/<noscript>.*?<\/noscript>/g,'');}t=t.replace('alt=""','alt="'+alt+'"');return t.replace("ID",e)+a}function lazyLoadYoutubeIframe(){var e=document.createElement("iframe"),t="ID?autoplay=1";t+=0===this.parentNode.dataset.query.length?"":"&"+this.parentNode.dataset.query;e.setAttribute("src",t.replace("ID",this.parentNode.dataset.src)),e.setAttribute("frameborder","0"),e.setAttribute("allowfullscreen","1"),e.setAttribute("allow","accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"),this.parentNode.parentNode.replaceChild(e,this.parentNode)}document.addEventListener("DOMContentLoaded",function(){var exclusions=[];var e,t,p,u,l,a=document.getElementsByClassName("rll-youtube-player");for(t=0;t<a.length;t++)(e=document.createElement("div")),(u='https://i.ytimg.com/vi/ID/hqdefault.jpg'),(u=u.replace('ID',a[t].dataset.id)),(l=exclusions.some(exclusion=>u.includes(exclusion))),e.setAttribute("data-id",a[t].dataset.id),e.setAttribute("data-query",a[t].dataset.query),e.setAttribute("data-src",a[t].dataset.src),(e.innerHTML=lazyLoadThumb(a[t].dataset.id,a[t].dataset.alt,l)),a[t].appendChild(e),(p=e.querySelector(".play")),(p.onclick=lazyLoadYoutubeIframe)});</script>
 <script id="ist-gt-slide-js">
 (function(){
-  var T={tl:['#hanh-trinh-phat-trien .ist-tl-scroll','.ist-tl-step'], dh:['#dinh-huong-phat-trien ul.ist-dh-list','.ist-dh-item']};
+  var T={tl:['#hanh-trinh-phat-trien .ist-tl-scroll','.ist-tl-step'], dh:['#dinh-huong-phat-trien ul.ist-dh-list','.ist-dh-item'], hd:['#row-576616436','#row-576616436 > .col']};
   [].forEach.call(document.querySelectorAll('.ist-gt-slnav'), function(nav){
     var c=T[nav.getAttribute('data-sl')], t=document.querySelector(c[0]); if(!t) return;
     var dots=nav.querySelector('.ist-svc-dots'), arrows=nav.querySelectorAll('.ist-svc-arrow');
