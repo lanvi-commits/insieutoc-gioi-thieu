@@ -2089,6 +2089,8 @@ html:has(.ist-dlg[open]){overflow:hidden}
 <style id="ist-gt-pt-css">
 /* CHANGE #gt-pt: lọc .ist-pt-* từ #ist-partners-css bản trang chủ */
 #section_958943214{--pt-ink:#4A5A70; --pt-line:#E3EAF3; z-index:2; padding-top:0!important}  /* tooltip thò xuống khối sau: nổi trên section-bg của khối đó */
+#section_958943214{padding-bottom:0!important} #col-1583385567{padding-bottom:0}  /* CHANGE #pt-gap-b (user 11/12): tooltip lên trên logo → thu khoảng trắng dưới dải logo (90 → 40px) */
+@media (max-width:767px){#section_958943214{padding-bottom:40px!important}}  /* mobile: khối Các hoạt động không có đệm trên → giữ 40px ở đây */
 @keyframes ist-pt-run{to{transform:translateX(-50%)}}
 .ist-pt-view{position:relative; overflow-x:clip; overflow-y:visible}
 .ist-pt-view::before, .ist-pt-view::after{content:""; position:absolute; top:0; bottom:0; z-index:2; width:min(8vw,90px); pointer-events:none}
